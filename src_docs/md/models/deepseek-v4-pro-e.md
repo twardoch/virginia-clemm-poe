@@ -12,32 +12,31 @@ this_file: src_docs/md/models/deepseek-v4-pro-e.md
 
 ### API Pricing (USD)
 
-| Type | Cost |
-|------|------|
-| Prompt | $0.0000024242/token |
+| Type       | Cost                |
+| ---------- | ------------------- |
+| Prompt     | $0.0000024242/token |
 | Completion | $0.0000048485/token |
 
 ### Website Pricing
 
-| Type | Cost |
-|------|------|
-| Input Text | 80 points/1k tokens |
-| Bot Message | 167 points/message |
+| Type          | Cost                                   |
+| ------------- | -------------------------------------- |
+| Input Text    | 80 points/1k tokens                    |
+| Bot Message   | 167 points/message                     |
 | Output (Text) | $4.85/1M tokens · 160 points/1k tokens |
 
 All parsed rates (both currencies):
 
-| Service | Currency | Amount | Per |
-|---|---|---|---|
-| Input (text) | USD | 2.42 | 1000000 tokens |
-| Input (text) | POINTS | 80 | 1000 tokens |
-| Output (text) | USD | 4.85 | 1000000 tokens |
-| Output (text) | POINTS | 160 | 1000 tokens |
-| Bot message | USD | 0.0051 | 1 message |
-| Bot message | POINTS | 167 | 1 message |
+| Service       | Currency | Amount | Per            |
+| ------------- | -------- | ------ | -------------- |
+| Input (text)  | USD      | 2.42   | 1000000 tokens |
+| Input (text)  | POINTS   | 80     | 1000 tokens    |
+| Output (text) | USD      | 4.85   | 1000000 tokens |
+| Output (text) | POINTS   | 160    | 1000 tokens    |
+| Bot message   | USD      | 0.0051 | 1 message      |
+| Bot message   | POINTS   | 167    | 1 message      |
 
 **Last Checked:** 2026-11-04T16:55:24.973096
-
 
 ## Bot Information
 
@@ -47,13 +46,13 @@ All parsed rates (both currencies):
 This model is served from Singapore.
 
 Notes:
+
 - Context Window: 1M
 - Supported input modalities: Text, Image (non-native), Documents
 
 This bot supports optional parameters for additional customization.
 
 **Extra:** Powered by a server managed by @empiriolabsai. Learn more
-
 
 ## Architecture
 
@@ -62,7 +61,6 @@ This bot supports optional parameters for additional customization.
 **Output Modalities:** text
 
 **Modality:** text->text
-
 
 ## Technical Details
 

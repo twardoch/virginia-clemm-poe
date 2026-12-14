@@ -12,22 +12,21 @@ this_file: src_docs/md/models/veo-3.1-lite.md
 
 ### Website Pricing
 
-| Type | Cost |
-|------|------|
-| 720P | $0.05/second · 1,500 points/second |
+| Type  | Cost                               |
+| ----- | ---------------------------------- |
+| 720P  | $0.05/second · 1,500 points/second |
 | 1080P | $0.08/second · 2,400 points/second |
 
 All parsed rates (both currencies):
 
-| Service | Currency | Amount | Per |
-|---|---|---|---|
-| 720p | USD | 0.05 | 1 second |
-| 720p | POINTS | 1500 | 1 second |
-| 1080p | USD | 0.08 | 1 second |
-| 1080p | POINTS | 2400 | 1 second |
+| Service | Currency | Amount | Per      |
+| ------- | -------- | ------ | -------- |
+| 720p    | USD      | 0.05   | 1 second |
+| 720p    | POINTS   | 1500   | 1 second |
+| 1080p   | USD      | 0.08   | 1 second |
+| 1080p   | POINTS   | 2400   | 1 second |
 
 **Last Checked:** 2026-11-04T16:43:30.264113
-
 
 ## Bot Information
 
@@ -44,7 +43,6 @@ Please only upload photos that you own or have the right to use. Otherwise, the 
 
 **Extra:** Powered by a server managed by @google. Learn more
 
-
 ## Architecture
 
 **Input Modalities:** text, image
@@ -52,7 +50,6 @@ Please only upload photos that you own or have the right to use. Otherwise, the 
 **Output Modalities:** video
 
 **Modality:** text,image->video
-
 
 ## Technical Details
 

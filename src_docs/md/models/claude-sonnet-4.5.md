@@ -12,32 +12,31 @@ this_file: src_docs/md/models/claude-sonnet-4.5.md
 
 ### API Pricing (USD)
 
-| Type | Cost |
-|------|------|
-| Prompt | $0.0000025758/token |
+| Type       | Cost                |
+| ---------- | ------------------- |
+| Prompt     | $0.0000025758/token |
 | Completion | $0.0000128788/token |
 
 ### Website Pricing
 
-| Type | Cost |
-|------|------|
-| Input Text | 85 points/1k tokens |
+| Type          | Cost                                    |
+| ------------- | --------------------------------------- |
+| Input Text    | 85 points/1k tokens                     |
 | Output (Text) | $12.88/1M tokens · 425 points/1k tokens |
-| Output | $0.010/search · 334 points/search |
+| Output        | $0.010/search · 334 points/search       |
 
 All parsed rates (both currencies):
 
-| Service | Currency | Amount | Per |
-|---|---|---|---|
-| Input | USD | 2.58 | 1000000 tokens |
-| Input | POINTS | 85 | 1000 tokens |
-| Output (text) | USD | 12.88 | 1000000 tokens |
-| Output (text) | POINTS | 425 | 1000 tokens |
-| Output | USD | 0.010 | 1 search |
-| Output | POINTS | 334 | 1 search |
+| Service       | Currency | Amount | Per            |
+| ------------- | -------- | ------ | -------------- |
+| Input         | USD      | 2.58   | 1000000 tokens |
+| Input         | POINTS   | 85     | 1000 tokens    |
+| Output (text) | USD      | 12.88  | 1000000 tokens |
+| Output (text) | POINTS   | 425    | 1000 tokens    |
+| Output        | USD      | 0.010  | 1 search       |
+| Output        | POINTS   | 334    | 1 search       |
 
 **Last Checked:** 2026-11-04T16:41:37.498568
-
 
 ## Bot Information
 
@@ -47,7 +46,6 @@ All parsed rates (both currencies):
 
 **Extra:** Powered by Anthropic: claude-sonnet-4-5-20250929. Learn more
 
-
 ## Architecture
 
 **Input Modalities:** text, image
@@ -55,7 +53,6 @@ All parsed rates (both currencies):
 **Output Modalities:** text
 
 **Modality:** text,image->text
-
 
 ## Technical Details
 

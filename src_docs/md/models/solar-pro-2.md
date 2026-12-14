@@ -12,25 +12,24 @@ this_file: src_docs/md/models/solar-pro-2.md
 
 ### API Pricing (USD)
 
-| Type | Cost |
-|------|------|
+| Type    | Cost            |
+| ------- | --------------- |
 | Request | $0.0021/request |
 
 ### Website Pricing
 
-| Type | Cost |
-|------|------|
+| Type       | Cost              |
+| ---------- | ----------------- |
 | Total Cost | 70 points/message |
 
 All parsed rates (both currencies):
 
-| Service | Currency | Amount | Per |
-|---|---|---|---|
-| Total cost | USD | 0.0021 | 1 message |
-| Total cost | POINTS | 70 | 1 message |
+| Service    | Currency | Amount | Per       |
+| ---------- | -------- | ------ | --------- |
+| Total cost | USD      | 0.0021 | 1 message |
+| Total cost | POINTS   | 70     | 1 message |
 
 **Last Checked:** 2026-11-04T16:49:31.907298
-
 
 ## Bot Information
 
@@ -40,7 +39,6 @@ All parsed rates (both currencies):
 
 **Extra:** Powered by an open source model hosted by Poe. Learn more
 
-
 ## Architecture
 
 **Input Modalities:** text, image
@@ -48,7 +46,6 @@ All parsed rates (both currencies):
 **Output Modalities:** text
 
 **Modality:** text,image->text
-
 
 ## Technical Details
 

@@ -12,25 +12,24 @@ this_file: src_docs/md/models/ideogram-v2a.md
 
 ### API Pricing (USD)
 
-| Type | Cost |
-|------|------|
+| Type    | Cost           |
+| ------- | -------------- |
 | Request | $0.039/request |
 
 ### Website Pricing
 
-| Type | Cost |
-|------|------|
+| Type       | Cost                |
+| ---------- | ------------------- |
 | Total Cost | 1300 points/message |
 
 All parsed rates (both currencies):
 
-| Service | Currency | Amount | Per |
-|---|---|---|---|
-| Total cost | USD | 0.039 | 1 message |
-| Total cost | POINTS | 1300 | 1 message |
+| Service    | Currency | Amount | Per       |
+| ---------- | -------- | ------ | --------- |
+| Total cost | USD      | 0.039  | 1 message |
+| Total cost | POINTS   | 1300   | 1 message |
 
 **Last Checked:** 2026-11-04T16:46:53.181242
-
 
 ## Bot Information
 
@@ -45,7 +44,6 @@ Style to specify a style (one of `GENERAL`, `REALISTIC`, `DESIGN`, `3D RENDER` a
 
 **Extra:** Powered by a server managed by @ideogramai. Learn more
 
-
 ## Architecture
 
 **Input Modalities:** text
@@ -53,7 +51,6 @@ Style to specify a style (one of `GENERAL`, `REALISTIC`, `DESIGN`, `3D RENDER` a
 **Output Modalities:** image
 
 **Modality:** text->image
-
 
 ## Technical Details
 

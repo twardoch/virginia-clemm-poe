@@ -12,31 +12,30 @@ this_file: src_docs/md/models/perplexity-sonar-rsn-pro.md
 
 ### Website Pricing
 
-| Type | Cost |
-|------|------|
-| Base Fee (Low Context) | 480 ($0.015) |
-| Base Fee (Medium Context) | 800 ($0.024) |
-| Base Fee (High Context) | 1120 ($0.034) |
-| Input Tokens | 160 ($0.0048) per 1,000 tokens |
-| Output Tokens | 640 ($0.019) per 1,000 tokens |
+| Type                      | Cost                           |
+| ------------------------- | ------------------------------ |
+| Base Fee (Low Context)    | 480 ($0.015)                   |
+| Base Fee (Medium Context) | 800 ($0.024)                   |
+| Base Fee (High Context)   | 1120 ($0.034)                  |
+| Input Tokens              | 160 ($0.0048) per 1,000 tokens |
+| Output Tokens             | 640 ($0.019) per 1,000 tokens  |
 
 All parsed rates (both currencies):
 
-| Service | Currency | Amount | Per |
-|---|---|---|---|
-| Base Fee (Low Context) | USD | 0.015 | 1 base fee (low context) |
-| Base Fee (Low Context) | POINTS | 480 | 1 base fee (low context) |
-| Base Fee (Medium Context) | USD | 0.024 | 1 base fee (medium context) |
-| Base Fee (Medium Context) | POINTS | 800 | 1 base fee (medium context) |
-| Base Fee (High Context) | USD | 0.034 | 1 base fee (high context) |
-| Base Fee (High Context) | POINTS | 1120 | 1 base fee (high context) |
-| Input Tokens | USD | 0.0048 | 1000 tokens |
-| Input Tokens | POINTS | 160 | 1000 tokens |
-| Output Tokens | USD | 0.019 | 1000 tokens |
-| Output Tokens | POINTS | 640 | 1000 tokens |
+| Service                   | Currency | Amount | Per                         |
+| ------------------------- | -------- | ------ | --------------------------- |
+| Base Fee (Low Context)    | USD      | 0.015  | 1 base fee (low context)    |
+| Base Fee (Low Context)    | POINTS   | 480    | 1 base fee (low context)    |
+| Base Fee (Medium Context) | USD      | 0.024  | 1 base fee (medium context) |
+| Base Fee (Medium Context) | POINTS   | 800    | 1 base fee (medium context) |
+| Base Fee (High Context)   | USD      | 0.034  | 1 base fee (high context)   |
+| Base Fee (High Context)   | POINTS   | 1120   | 1 base fee (high context)   |
+| Input Tokens              | USD      | 0.0048 | 1000 tokens                 |
+| Input Tokens              | POINTS   | 160    | 1000 tokens                 |
+| Output Tokens             | USD      | 0.019  | 1000 tokens                 |
+| Output Tokens             | POINTS   | 640    | 1000 tokens                 |
 
 **Last Checked:** 2026-11-04T16:46:23.837245
-
 
 ## Bot Information
 
@@ -46,7 +45,6 @@ All parsed rates (both currencies):
 
 **Extra:** Powered by a server managed by @empiriolabsai. Learn more
 
-
 ## Architecture
 
 **Input Modalities:** text
@@ -54,7 +52,6 @@ All parsed rates (both currencies):
 **Output Modalities:** text
 
 **Modality:** text->text
-
 
 ## Technical Details
 

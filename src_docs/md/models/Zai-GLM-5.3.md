@@ -12,19 +12,18 @@ this_file: src_docs/md/models/Zai-GLM-5.3.md
 
 ### Website Pricing
 
-| Type | Cost |
-|------|------|
+| Type       | Cost             |
+| ---------- | ---------------- |
 | Total Cost | 0 points/message |
 
 All parsed rates (both currencies):
 
-| Service | Currency | Amount | Per |
-|---|---|---|---|
-| Total cost | USD | 0.00 | 1 message |
-| Total cost | POINTS | 0 | 1 message |
+| Service    | Currency | Amount | Per       |
+| ---------- | -------- | ------ | --------- |
+| Total cost | USD      | 0.00   | 1 message |
+| Total cost | POINTS   | 0      | 1 message |
 
 **Last Checked:** 2026-11-04T16:33:46.368641
-
 
 ## Bot Information
 
@@ -34,7 +33,6 @@ All parsed rates (both currencies):
 
 **Extra:** Powered by a server managed by @togetherai. Learn more
 
-
 ## Architecture
 
 **Input Modalities:** Unknown
@@ -42,7 +40,6 @@ All parsed rates (both currencies):
 **Output Modalities:** Unknown
 
 **Modality:** unknown
-
 
 ## Technical Details
 

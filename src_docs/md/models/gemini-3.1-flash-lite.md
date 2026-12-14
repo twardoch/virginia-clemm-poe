@@ -12,32 +12,31 @@ this_file: src_docs/md/models/gemini-3.1-flash-lite.md
 
 ### API Pricing (USD)
 
-| Type | Cost |
-|------|------|
-| Prompt | $2.525E-7/token |
+| Type       | Cost                |
+| ---------- | ------------------- |
+| Prompt     | $2.525E-7/token     |
 | Completion | $0.0000015152/token |
 
 ### Website Pricing
 
-| Type | Cost |
-|------|------|
-| Input Text | 9 points/1k tokens |
+| Type          | Cost                                  |
+| ------------- | ------------------------------------- |
+| Input Text    | 9 points/1k tokens                    |
 | Output (Text) | $1.52/1M tokens · 50 points/1k tokens |
-| Output | $0.014/search · 467 points/search |
+| Output        | $0.014/search · 467 points/search     |
 
 All parsed rates (both currencies):
 
-| Service | Currency | Amount | Per |
-|---|---|---|---|
-| Input | USD | 0.25 | 1000000 tokens |
-| Input | POINTS | 9 | 1000 tokens |
-| Output (text) | USD | 1.52 | 1000000 tokens |
-| Output (text) | POINTS | 50 | 1000 tokens |
-| Output | USD | 0.014 | 1 search |
-| Output | POINTS | 467 | 1 search |
+| Service       | Currency | Amount | Per            |
+| ------------- | -------- | ------ | -------------- |
+| Input         | USD      | 0.25   | 1000000 tokens |
+| Input         | POINTS   | 9      | 1000 tokens    |
+| Output (text) | USD      | 1.52   | 1000000 tokens |
+| Output (text) | POINTS   | 50     | 1000 tokens    |
+| Output        | USD      | 0.014  | 1 search       |
+| Output        | POINTS   | 467    | 1 search       |
 
 **Last Checked:** 2026-11-04T16:40:45.388761
-
 
 ## Bot Information
 
@@ -49,7 +48,6 @@ This bot supports optional parameters for additional customization.
 
 **Extra:** Powered by Google: gemini-3.1-flash-lite. Learn more
 
-
 ## Architecture
 
 **Input Modalities:** text, image, video, audio
@@ -57,7 +55,6 @@ This bot supports optional parameters for additional customization.
 **Output Modalities:** text
 
 **Modality:** text,image,video,audio->text
-
 
 ## Technical Details
 

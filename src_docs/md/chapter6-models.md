@@ -26,11 +26,13 @@ print(f"Mode: {arch.modality}")              # "multimodal->text"
 ```
 
 **Properties:**
+
 - `input_modalities: list[str]` - Supported input types
-- `output_modalities: list[str]` - Supported output types  
+- `output_modalities: list[str]` - Supported output types
 - `modality: str` - Primary modality description
 
 **Common Modality Types:**
+
 - `"text->text"` - Pure text models (most common)
 - `"multimodal->text"` - Accept text + images, output text
 - `"text->image"` - Text-to-image generators
@@ -56,6 +58,7 @@ print(f"Output cost: {pricing_details.bot_message}")
 ```
 
 **Standard Pricing Fields:**
+
 - `input_text` (alias: "Input (text)") - Cost per text input
 - `input_image` (alias: "Input (image)") - Cost per image input
 - `bot_message` (alias: "Bot message") - Cost per bot response
@@ -63,6 +66,7 @@ print(f"Output cost: {pricing_details.bot_message}")
 - `chat_history_cache_discount` - Caching discount rate
 
 **Alternative Pricing Fields:**
+
 - `total_cost` - Flat rate pricing
 - `image_output` - Cost per generated image
 - `video_output` - Cost per generated video
@@ -99,6 +103,7 @@ print(f"Pricing data is {age.days} days old")
 ```
 
 **Properties:**
+
 - `checked_at: datetime` - UTC timestamp of last scrape
 - `details: PricingDetails` - Complete pricing breakdown
 
@@ -120,6 +125,7 @@ print(f"Description: {bot_info.description}")
 ```
 
 **Properties:**
+
 - `creator: str | None` - Bot creator handle (includes "@" prefix)
 - `description: str | None` - Main bot description text
 - `description_extra: str | None` - Additional details or disclaimers
@@ -147,6 +153,7 @@ model = PoeBot(
 ```
 
 **Core Properties:**
+
 - `id: str` - Unique model identifier
 - `object: str` - Always "model" (API compatibility)
 - `created: int` - Unix timestamp of creation
@@ -156,6 +163,7 @@ model = PoeBot(
 - `architecture: Architecture` - Capability information
 
 **Enhanced Properties:**
+
 - `pricing: Pricing | None` - Scraped pricing data
 - `pricing_error: str | None` - Error if pricing scraping failed
 - `bot_info: BotInfo | None` - Scraped bot metadata
@@ -194,10 +202,12 @@ model = collection.get_by_id("Claude-3-Opus")
 ```
 
 **Properties:**
+
 - `object: str` - Always "list" (API compatibility)
 - `data: list[PoeBot]` - List of all models
 
 **Methods:**
+
 - `get_by_id(model_id)` - Exact ID lookup
 - `search(query)` - Case-insensitive substring search
 
@@ -227,10 +237,12 @@ BotCollection
 ### Data Sources
 
 1. **API Data** (from Poe API):
+
    - `id`, `created`, `owned_by`, `root`, `parent`
    - `architecture` information
 
-2. **Scraped Data** (from Poe website):
+1. **Scraped Data** (from Poe website):
+
    - `pricing` details and timestamp
    - `bot_info` metadata
    - `pricing_error` if scraping failed

@@ -23,7 +23,7 @@ export POE_API_KEY="your_poe_api_key_here"
 ```
 
 !!! tip "Get Your API Key"
-    Visit [Poe.com](https://poe.com) → Settings → API to generate your free API key.
+Visit [Poe.com](https://poe.com) → Settings → API to generate your free API key.
 
 ## Step 2: Initial Data Update
 
@@ -33,12 +33,13 @@ virginia-clemm-poe update --pricing
 ```
 
 This command will:
+
 - Fetch all models from the Poe API
 - Scrape pricing information from the website
 - Save the enriched dataset locally
 
 !!! note "First Run"
-    The first update may take 5-10 minutes as it scrapes data for hundreds of models. Subsequent updates are much faster as they only update changed models.
+The first update may take 5-10 minutes as it scrapes data for hundreds of models. Subsequent updates are much faster as they only update changed models.
 
 ## Step 3: Basic CLI Usage
 
@@ -128,6 +129,7 @@ if __name__ == "__main__":
 ```
 
 Run the script:
+
 ```bash
 python quick_start.py
 ```
@@ -315,13 +317,14 @@ def get_stats():
 Now that you've got the basics down, explore:
 
 1. **[Python API Reference](chapter4-api.md)** - Complete API documentation
-2. **[CLI Commands](chapter5-cli.md)** - All available command-line options
-3. **[Data Models](chapter6-models.md)** - Understanding the data structures
-4. **[Configuration](chapter8-configuration.md)** - Advanced configuration options
+1. **[CLI Commands](chapter5-cli.md)** - All available command-line options
+1. **[Data Models](chapter6-models.md)** - Understanding the data structures
+1. **[Configuration](chapter8-configuration.md)** - Advanced configuration options
 
 ## Quick Reference
 
 ### Essential Commands
+
 ```bash
 # Setup
 virginia-clemm-poe setup
@@ -339,13 +342,14 @@ virginia-clemm-poe diagnose
 ```
 
 ### Essential Python Imports
+
 ```python
 from virginia_clemm_poe import api
 from virginia_clemm_poe.bots import PoeBot, Pricing, BotInfo
 ```
 
 !!! tip "Performance Tips"
-    - Use `--changed-only` for faster updates
-    - Cache search results for repeated queries
-    - Use `--format json` for programmatic processing
-    - Monitor logs with `--verbose` for debugging
+\- Use `--changed-only` for faster updates
+\- Cache search results for repeated queries
+\- Use `--format json` for programmatic processing
+\- Monitor logs with `--verbose` for debugging

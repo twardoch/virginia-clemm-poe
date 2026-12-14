@@ -12,19 +12,18 @@ this_file: src_docs/md/models/seedream-5.0-lite-el.md
 
 ### Website Pricing
 
-| Type | Cost |
-|------|------|
+| Type              | Cost                        |
+| ----------------- | --------------------------- |
 | Seedream 5.0 Lite | $0.0350/img · 1,167 pts/img |
 
 All parsed rates (both currencies):
 
-| Service | Currency | Amount | Per |
-|---|---|---|---|
-| Seedream 5.0 Lite | USD | 0.0350 | 1 image |
-| Seedream 5.0 Lite | POINTS | 1167 | 1 image |
+| Service           | Currency | Amount | Per     |
+| ----------------- | -------- | ------ | ------- |
+| Seedream 5.0 Lite | USD      | 0.0350 | 1 image |
+| Seedream 5.0 Lite | POINTS   | 1167   | 1 image |
 
 **Last Checked:** 2026-11-04T16:48:33.408153
-
 
 ## Bot Information
 
@@ -37,7 +36,6 @@ This bot supports optional parameters for additional customization.
 
 **Extra:** Powered by a server managed by @empiriolabsai. Learn more
 
-
 ## Architecture
 
 **Input Modalities:** text
@@ -45,7 +43,6 @@ This bot supports optional parameters for additional customization.
 **Output Modalities:** image, text
 
 **Modality:** text->image+text
-
 
 ## Technical Details
 

@@ -12,20 +12,19 @@ this_file: src_docs/md/models/elevenlabs-v2.5-turbo.md
 
 ### Website Pricing
 
-| Type | Cost |
-|------|------|
+| Type       | Cost                  |
+| ---------- | --------------------- |
 | Input Text | $0.03 / 1k characters |
 
 All parsed rates (both currencies):
 
-| Service | Currency | Amount | Per |
-|---|---|---|---|
-| Input (text) | USD | 0.11 | 1000 characters |
-| Input (text) | USD | 0.03 | 1000 characters |
-| Input (text) | POINTS | 1 | 1 characters |
+| Service      | Currency | Amount | Per             |
+| ------------ | -------- | ------ | --------------- |
+| Input (text) | USD      | 0.11   | 1000 characters |
+| Input (text) | USD      | 0.03   | 1000 characters |
+| Input (text) | POINTS   | 1      | 1 characters    |
 
 **Last Checked:** 2026-11-04T16:46:40.131207
-
 
 ## Bot Information
 
@@ -34,7 +33,7 @@ All parsed rates (both currencies):
 **Description:** ElevenLabs' leading text-to-speech technology converts your text into natural-sounding speech, using the Turbo v2.5 model. Simply send a text prompt, and the bot will generate audio using your choice of available voices. If you link a URL or a PDF, it will do its best to read it aloud to you. The overall default voice is Jessica, an American-English female.
 
 Optional parameters:
-Voice Name. (e.g. "Hello world --voice Eric") to customize the voice used. 
+Voice Name. (e.g. "Hello world --voice Eric") to customize the voice used.
 Language. Language ISO-639-1 code to your message if you notice pronunciation errors; table of ISO-639-1 codes here: https://en.wikipedia.org/wiki/List_of_ISO_639_language_codes (e.g. zh for Chinese, es for Spanish, hi for Hindi)
 
 The following voices are supported and recommended for each language:
@@ -65,7 +64,6 @@ Prompt input cannot exceed 40,000 characters.
 
 **Extra:** Powered by a server managed by @elevenlabsco. Learn more
 
-
 ## Architecture
 
 **Input Modalities:** text
@@ -73,7 +71,6 @@ Prompt input cannot exceed 40,000 characters.
 **Output Modalities:** audio
 
 **Modality:** text->audio
-
 
 ## Technical Details
 

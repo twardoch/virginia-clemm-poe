@@ -158,7 +158,11 @@ def verify(chrome_binary: str, output: str = "issues/340-poe-owned-pool.json") -
             {
                 "engine": engine,
                 "frontmost": app,
-                "count": sum(1 for sample in samples if sample["engine"] == engine and (sample.get("frontmost") or "unknown") == app),
+                "count": sum(
+                    1
+                    for sample in samples
+                    if sample["engine"] == engine and (sample.get("frontmost") or "unknown") == app
+                ),
             }
             for engine, app in sorted(
                 {

@@ -147,7 +147,6 @@ virginia-clemm-poe list --with-pricing
 
 Use `virginia-clemm-poe COMMAND --help` for current command options.
 
-
 ## Data and API reference
 
 The packaged dataset is `src/virginia_clemm_poe/data/poe_bots.json`.

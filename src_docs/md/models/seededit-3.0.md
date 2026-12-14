@@ -12,19 +12,18 @@ this_file: src_docs/md/models/seededit-3.0.md
 
 ### Website Pricing
 
-| Type | Cost |
-|------|------|
+| Type         | Cost                           |
+| ------------ | ------------------------------ |
 | Image Output | 1000 points ($0.030) / message |
 
 All parsed rates (both currencies):
 
-| Service | Currency | Amount | Per |
-|---|---|---|---|
-| Image Output | USD | 0.030 | 1 message |
-| Image Output | POINTS | 1000 | 1 message |
+| Service      | Currency | Amount | Per       |
+| ------------ | -------- | ------ | --------- |
+| Image Output | USD      | 0.030  | 1 message |
+| Image Output | POINTS   | 1000   | 1 message |
 
 **Last Checked:** 2026-11-04T16:51:49.461718
-
 
 ## Bot Information
 
@@ -34,7 +33,6 @@ All parsed rates (both currencies):
 
 **Extra:** Powered by a server managed by @Bytedance. Learn more
 
-
 ## Architecture
 
 **Input Modalities:** text, image
@@ -42,7 +40,6 @@ All parsed rates (both currencies):
 **Output Modalities:** image
 
 **Modality:** text,image->image
-
 
 ## Technical Details
 

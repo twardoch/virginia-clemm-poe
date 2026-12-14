@@ -12,28 +12,27 @@ this_file: src_docs/md/models/ideogram-v3.md
 
 ### Website Pricing
 
-| Type | Cost |
-|------|------|
+| Type         | Cost                           |
+| ------------ | ------------------------------ |
 | Image Output | 2000 points ($0.061) / message |
 
 All parsed rates (both currencies):
 
-| Service | Currency | Amount | Per |
-|---|---|---|---|
-| Image Output | USD | 0.061 | 1 message |
-| Image Output | POINTS | 2000 | 1 message |
+| Service      | Currency | Amount | Per       |
+| ------------ | -------- | ------ | --------- |
+| Image Output | USD      | 0.061  | 1 message |
+| Image Output | POINTS   | 2000   | 1 message |
 
 **Last Checked:** 2026-11-04T16:45:11.981525
-
 
 ## Bot Information
 
 **Creator:** @fal
 
-**Description:** Generate high-quality images, posters, and logos with Ideogram V3. Features exceptional typography handling and realistic outputs optimized for commercial and creative use. 
+**Description:** Generate high-quality images, posters, and logos with Ideogram V3. Features exceptional typography handling and realistic outputs optimized for commercial and creative use.
 
 Note:
-Send one image with a prompt for image remixing/restyling. 
+Send one image with a prompt for image remixing/restyling.
 Send two images (one an image and the other a black-and-white mask image denoting an area) for image editing.
 
 Optional parameters:
@@ -42,7 +41,6 @@ Set style. Select the desired style preset. No style set as default.
 
 **Extra:** Powered by a server managed by @fal. Learn more
 
-
 ## Architecture
 
 **Input Modalities:** text
@@ -50,7 +48,6 @@ Set style. Select the desired style preset. No style set as default.
 **Output Modalities:** image
 
 **Modality:** text->image
-
 
 ## Technical Details
 

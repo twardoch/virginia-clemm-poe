@@ -12,38 +12,37 @@ this_file: src_docs/md/models/gemini-3.5-flash.md
 
 ### API Pricing (USD)
 
-| Type | Cost |
-|------|------|
-| Prompt | $0.0000015152/token |
+| Type       | Cost                |
+| ---------- | ------------------- |
+| Prompt     | $0.0000015152/token |
 | Completion | $0.0000090909/token |
 
 ### Website Pricing
 
-| Type | Cost |
-|------|------|
-| Input Text | 50 points/1k tokens |
-| Input Image | 50 points/1k tokens |
-| Input (Video) | $0.000088/second · 3 points/second |
+| Type          | Cost                                   |
+| ------------- | -------------------------------------- |
+| Input Text    | 50 points/1k tokens                    |
+| Input Image   | 50 points/1k tokens                    |
+| Input (Video) | $0.000088/second · 3 points/second     |
 | Output (Text) | $9.09/1M tokens · 300 points/1k tokens |
-| Output | $0.014/search · 467 points/search |
+| Output        | $0.014/search · 467 points/search      |
 
 All parsed rates (both currencies):
 
-| Service | Currency | Amount | Per |
-|---|---|---|---|
-| Input (text) | USD | 1.52 | 1000000 tokens |
-| Input (text) | POINTS | 50 | 1000 tokens |
-| Input (image) | USD | 1.52 | 1000000 tokens |
-| Input (image) | POINTS | 50 | 1000 tokens |
-| Input (video) | USD | 0.000088 | 1 second |
-| Input (video) | POINTS | 3 | 1 second |
-| Output (text) | USD | 9.09 | 1000000 tokens |
-| Output (text) | POINTS | 300 | 1000 tokens |
-| Output | USD | 0.014 | 1 search |
-| Output | POINTS | 467 | 1 search |
+| Service       | Currency | Amount   | Per            |
+| ------------- | -------- | -------- | -------------- |
+| Input (text)  | USD      | 1.52     | 1000000 tokens |
+| Input (text)  | POINTS   | 50       | 1000 tokens    |
+| Input (image) | USD      | 1.52     | 1000000 tokens |
+| Input (image) | POINTS   | 50       | 1000 tokens    |
+| Input (video) | USD      | 0.000088 | 1 second       |
+| Input (video) | POINTS   | 3        | 1 second       |
+| Output (text) | USD      | 9.09     | 1000000 tokens |
+| Output (text) | POINTS   | 300      | 1000 tokens    |
+| Output        | USD      | 0.014    | 1 search       |
+| Output        | POINTS   | 467      | 1 search       |
 
 **Last Checked:** 2026-11-04T16:42:29.295000
-
 
 ## Bot Information
 
@@ -53,7 +52,6 @@ All parsed rates (both currencies):
 
 **Extra:** Powered by Google: gemini-3.5-flash. Learn more
 
-
 ## Architecture
 
 **Input Modalities:** text, image, video
@@ -61,7 +59,6 @@ All parsed rates (both currencies):
 **Output Modalities:** text
 
 **Modality:** text,image,video->text
-
 
 ## Technical Details
 

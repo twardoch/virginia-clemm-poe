@@ -216,7 +216,9 @@ def render_database_status(data: dict[str, Any]) -> str:
         for value in (model.get("api_last_updated"), scraped.get("checked_at")):
             if value:
                 observed = datetime.fromisoformat(value.replace("Z", "+00:00"))
-                observations.append(observed.replace(tzinfo=UTC) if observed.tzinfo is None else observed.astimezone(UTC))
+                observations.append(
+                    observed.replace(tzinfo=UTC) if observed.tzinfo is None else observed.astimezone(UTC)
+                )
     date = "Not recorded"
     if observations:
         latest = max(observations).replace(microsecond=0)
@@ -224,8 +226,8 @@ def render_database_status(data: dict[str, Any]) -> str:
     priced = sum(bool((model.get("pricing") or {}).get("scraped")) for model in models)
     return (
         f'<p class="database-status"><strong>Database updated:</strong> {date}'
-        f' · {len(models)} bots · {priced} with website prices.<br>'
-        '<small>Latest saved API or pricing observation; individual checks may be older.</small></p>'
+        f" · {len(models)} bots · {priced} with website prices.<br>"
+        "<small>Latest saved API or pricing observation; individual checks may be older.</small></p>"
     )
 
 
@@ -348,7 +350,11 @@ def main() -> None:
     try:
         # Change to src_docs directory and run mkdocs build
         result = subprocess.run(
-            [sys.executable, "-m", "mkdocs", "build", "--clean", "--strict"], cwd=src_docs_dir, capture_output=True, text=True, check=True
+            [sys.executable, "-m", "mkdocs", "build", "--clean", "--strict"],
+            cwd=src_docs_dir,
+            capture_output=True,
+            text=True,
+            check=True,
         )
         logger.success("✅ MkDocs site built successfully")
         if result.stdout:

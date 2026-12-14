@@ -21,6 +21,7 @@ browser = await manager.get_browser()
 ```
 
 **Key benefits of PlaywrightAuthor:**
+
 - Automatic Chrome for Testing installation
 - Robust browser lifecycle management
 - DevTools Protocol connection handling
@@ -43,6 +44,7 @@ async with pool.get_browser() as browser:
 ```
 
 **Pool Features:**
+
 - **Connection Reuse**: Browsers stay alive between operations
 - **Concurrent Scraping**: Multiple pages can run simultaneously
 - **Resource Management**: Automatic cleanup and memory management
@@ -53,11 +55,11 @@ async with pool.get_browser() as browser:
 ### Data Collection Process
 
 1. **API Data Fetching**: Get basic model information from Poe API
-2. **Browser Launch**: Start Chrome with DevTools Protocol
-3. **Page Navigation**: Visit each model's Poe.com page
-4. **Content Extraction**: Parse pricing tables and bot info cards
-5. **Data Validation**: Validate scraped data with Pydantic models
-6. **Storage**: Save enriched dataset to local JSON file
+1. **Browser Launch**: Start Chrome with DevTools Protocol
+1. **Page Navigation**: Visit each model's Poe.com page
+1. **Content Extraction**: Parse pricing tables and bot info cards
+1. **Data Validation**: Validate scraped data with Pydantic models
+1. **Storage**: Save enriched dataset to local JSON file
 
 ### Scraping Targets
 
@@ -80,6 +82,7 @@ Extracted from pricing tables on model pages:
 ```
 
 **Pricing Fields Scraped:**
+
 - Input costs (text, image)
 - Output costs (messages, images, video)
 - Special rates (cache discounts, fine-tuning)
@@ -99,6 +102,7 @@ Extracted from bot info cards and description sections:
 ```
 
 **Bot Data Scraped:**
+
 - Creator handles (e.g., "@anthropic", "@openai")
 - Main descriptions and capabilities
 - Additional disclaimers or details
@@ -594,22 +598,22 @@ async def monitor_scraping_performance():
 ### Ethical Scraping
 
 1. **Rate Limiting**: Respect server resources with delays between requests
-2. **Error Handling**: Gracefully handle failures without overwhelming the server
-3. **User Agent**: Use appropriate user agent strings
-4. **Retry Logic**: Implement exponential backoff for retries
+1. **Error Handling**: Gracefully handle failures without overwhelming the server
+1. **User Agent**: Use appropriate user agent strings
+1. **Retry Logic**: Implement exponential backoff for retries
 
 ### Resource Management
 
 1. **Browser Pooling**: Reuse browser instances to reduce overhead
-2. **Memory Monitoring**: Track memory usage and trigger cleanup
-3. **Connection Cleanup**: Always close pages and browsers properly
-4. **Timeout Handling**: Set reasonable timeouts to prevent hangs
+1. **Memory Monitoring**: Track memory usage and trigger cleanup
+1. **Connection Cleanup**: Always close pages and browsers properly
+1. **Timeout Handling**: Set reasonable timeouts to prevent hangs
 
 ### Reliability
 
 1. **Error Recovery**: Handle network issues and browser crashes
-2. **Data Validation**: Validate scraped data before storage
-3. **Fallback Strategies**: Have backup selectors for critical elements
-4. **Logging**: Comprehensive logging for debugging and monitoring
+1. **Data Validation**: Validate scraped data before storage
+1. **Fallback Strategies**: Have backup selectors for critical elements
+1. **Logging**: Comprehensive logging for debugging and monitoring
 
 This comprehensive guide to browser management and web scraping provides the foundation for understanding and extending Virginia Clemm Poe's data collection capabilities.

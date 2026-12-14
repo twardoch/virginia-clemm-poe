@@ -12,34 +12,33 @@ this_file: src_docs/md/models/mistral-small-4.md
 
 ### Website Pricing
 
-| Type | Cost |
-|------|------|
-| Input Text | 5 points/1K tokens |
-| Output (Text) | $0.60/1M tokens · 20 points/1K tokens |
-| Standard Web Search | $0.084/call · 2800 points/call |
-| Premium Web Search | $0.140/call · 4667 points/call |
-| Code Interpreter | $0.084/call · 2800 points/call |
-| Image Generation | $0.280/image · 9333 points/image |
+| Type                | Cost                                  |
+| ------------------- | ------------------------------------- |
+| Input Text          | 5 points/1K tokens                    |
+| Output (Text)       | $0.60/1M tokens · 20 points/1K tokens |
+| Standard Web Search | $0.084/call · 2800 points/call        |
+| Premium Web Search  | $0.140/call · 4667 points/call        |
+| Code Interpreter    | $0.084/call · 2800 points/call        |
+| Image Generation    | $0.280/image · 9333 points/image      |
 
 All parsed rates (both currencies):
 
-| Service | Currency | Amount | Per |
-|---|---|---|---|
-| Input | USD | 0.15 | 1000000 tokens |
-| Input | POINTS | 5 | 1000 tokens |
-| Output | USD | 0.60 | 1000000 tokens |
-| Output | POINTS | 20 | 1000 tokens |
-| Standard Web Search | USD | 0.084 | 1 call |
-| Standard Web Search | POINTS | 2800 | 1 call |
-| Premium Web Search | USD | 0.140 | 1 call |
-| Premium Web Search | POINTS | 4667 | 1 call |
-| Code Interpreter | USD | 0.084 | 1 call |
-| Code Interpreter | POINTS | 2800 | 1 call |
-| Image Generation | USD | 0.280 | 1 image |
-| Image Generation | POINTS | 9333 | 1 image |
+| Service             | Currency | Amount | Per            |
+| ------------------- | -------- | ------ | -------------- |
+| Input               | USD      | 0.15   | 1000000 tokens |
+| Input               | POINTS   | 5      | 1000 tokens    |
+| Output              | USD      | 0.60   | 1000000 tokens |
+| Output              | POINTS   | 20     | 1000 tokens    |
+| Standard Web Search | USD      | 0.084  | 1 call         |
+| Standard Web Search | POINTS   | 2800   | 1 call         |
+| Premium Web Search  | USD      | 0.140  | 1 call         |
+| Premium Web Search  | POINTS   | 4667   | 1 call         |
+| Code Interpreter    | USD      | 0.084  | 1 call         |
+| Code Interpreter    | POINTS   | 2800   | 1 call         |
+| Image Generation    | USD      | 0.280  | 1 image        |
+| Image Generation    | POINTS   | 9333   | 1 image        |
 
 **Last Checked:** 2026-11-04T16:46:11.539607
-
 
 ## Bot Information
 
@@ -50,13 +49,13 @@ All parsed rates (both currencies):
 With its multimodal capabilities, efficient architecture, and flexible mode switching, it is a powerful general-purpose model for any task. In a latency-optimized setup, Mistral Small 4 achieves a 40% reduction in end-to-end completion time, and in a throughput-optimized setup, it handles 3x more requests per second compared to Mistral Small 3.
 
 Notes:
+
 - Context Window: 256k
 - Supported input modalities: Text, Image, Documents
 
 This bot supports optional parameters for additional customization.
 
 **Extra:** Powered by a server managed by @empiriolabsai. Learn more
-
 
 ## Architecture
 
@@ -65,7 +64,6 @@ This bot supports optional parameters for additional customization.
 **Output Modalities:** image, text
 
 **Modality:** text->image+text
-
 
 ## Technical Details
 

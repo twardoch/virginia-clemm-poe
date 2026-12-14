@@ -16,7 +16,6 @@ this_file: src_docs/md/models/imgsys.org.md
 
 **Extra:** Powered by a server managed by @fal. Learn more
 
-
 ## Architecture
 
 **Input Modalities:** Unknown
@@ -24,7 +23,6 @@ this_file: src_docs/md/models/imgsys.org.md
 **Output Modalities:** Unknown
 
 **Modality:** unknown
-
 
 ## Technical Details
 

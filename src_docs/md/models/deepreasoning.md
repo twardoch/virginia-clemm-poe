@@ -12,32 +12,31 @@ this_file: src_docs/md/models/deepreasoning.md
 
 ### API Pricing (USD)
 
-| Type | Cost |
-|------|------|
-| Prompt | $0.0000050505/token |
-| Completion | $0.000010101/token |
+| Type       | Cost                |
+| ---------- | ------------------- |
+| Prompt     | $0.0000050505/token |
+| Completion | $0.000010101/token  |
 
 ### Website Pricing
 
-| Type | Cost |
-|------|------|
-| Input Text | 167 points/1k tokens |
-| Bot Message | 334 points/message |
+| Type          | Cost                                    |
+| ------------- | --------------------------------------- |
+| Input Text    | 167 points/1k tokens                    |
+| Bot Message   | 334 points/message                      |
 | Output (Text) | $10.10/1M tokens · 334 points/1k tokens |
 
 All parsed rates (both currencies):
 
-| Service | Currency | Amount | Per |
-|---|---|---|---|
-| Input (text) | USD | 5.05 | 1000000 tokens |
-| Input (text) | POINTS | 167 | 1000 tokens |
-| Output (text) | USD | 10.10 | 1000000 tokens |
-| Output (text) | POINTS | 334 | 1000 tokens |
-| Bot message | USD | 0.010 | 1 message |
-| Bot message | POINTS | 334 | 1 message |
+| Service       | Currency | Amount | Per            |
+| ------------- | -------- | ------ | -------------- |
+| Input (text)  | USD      | 5.05   | 1000000 tokens |
+| Input (text)  | POINTS   | 167    | 1000 tokens    |
+| Output (text) | USD      | 10.10  | 1000000 tokens |
+| Output (text) | POINTS   | 334    | 1000 tokens    |
+| Bot message   | USD      | 0.010  | 1 message      |
+| Bot message   | POINTS   | 334    | 1 message      |
 
 **Last Checked:** 2026-11-04T16:48:46.473773
-
 
 ## Bot Information
 
@@ -51,7 +50,6 @@ This bot supports optional parameters for additional customization.
 
 **Extra:** Powered by a server managed by @empiriolabsai. Learn more
 
-
 ## Architecture
 
 **Input Modalities:** text
@@ -59,7 +57,6 @@ This bot supports optional parameters for additional customization.
 **Output Modalities:** text
 
 **Modality:** text->text
-
 
 ## Technical Details
 

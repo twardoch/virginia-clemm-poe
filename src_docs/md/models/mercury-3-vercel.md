@@ -12,29 +12,28 @@ this_file: src_docs/md/models/mercury-3-vercel.md
 
 ### API Pricing (USD)
 
-| Type | Cost |
-|------|------|
-| Prompt | $1.01E-7/token |
+| Type       | Cost            |
+| ---------- | --------------- |
+| Prompt     | $1.01E-7/token  |
 | Completion | $3.535E-7/token |
 
 ### Website Pricing
 
-| Type | Cost |
-|------|------|
-| Input Text | 4 points/1k tokens |
+| Type          | Cost                                  |
+| ------------- | ------------------------------------- |
+| Input Text    | 4 points/1k tokens                    |
 | Output (Text) | $0.35/1M tokens · 12 points/1k tokens |
 
 All parsed rates (both currencies):
 
-| Service | Currency | Amount | Per |
-|---|---|---|---|
-| Input (text) | USD | 0.10 | 1000000 tokens |
-| Input (text) | POINTS | 4 | 1000 tokens |
-| Output (text) | USD | 0.35 | 1000000 tokens |
-| Output (text) | POINTS | 12 | 1000 tokens |
+| Service       | Currency | Amount | Per            |
+| ------------- | -------- | ------ | -------------- |
+| Input (text)  | USD      | 0.10   | 1000000 tokens |
+| Input (text)  | POINTS   | 4      | 1000 tokens    |
+| Output (text) | USD      | 0.35   | 1000000 tokens |
+| Output (text) | POINTS   | 12     | 1000 tokens    |
 
 **Last Checked:** 2026-11-04T16:58:09.197692
-
 
 ## Bot Information
 
@@ -44,7 +43,6 @@ All parsed rates (both currencies):
 
 **Extra:** Powered by a server managed by @inceptionlabsai. Learn more
 
-
 ## Architecture
 
 **Input Modalities:** text
@@ -52,7 +50,6 @@ All parsed rates (both currencies):
 **Output Modalities:** text
 
 **Modality:** text->text
-
 
 ## Technical Details
 

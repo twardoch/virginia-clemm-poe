@@ -12,25 +12,24 @@ this_file: src_docs/md/models/ideogram-v2.md
 
 ### API Pricing (USD)
 
-| Type | Cost |
-|------|------|
+| Type    | Cost           |
+| ------- | -------------- |
 | Request | $0.058/request |
 
 ### Website Pricing
 
-| Type | Cost |
-|------|------|
+| Type       | Cost                |
+| ---------- | ------------------- |
 | Total Cost | 1900 points/message |
 
 All parsed rates (both currencies):
 
-| Service | Currency | Amount | Per |
-|---|---|---|---|
-| Total cost | USD | 0.058 | 1 message |
-| Total cost | POINTS | 1900 | 1 message |
+| Service    | Currency | Amount | Per       |
+| ---------- | -------- | ------ | --------- |
+| Total cost | USD      | 0.058  | 1 message |
+| Total cost | POINTS   | 1900   | 1 message |
 
 **Last Checked:** 2026-11-04T16:47:18.080370
-
 
 ## Bot Information
 
@@ -46,7 +45,6 @@ Notes: Supported file type: JPEG, WebP and PNG. Powered by Ideogram.
 
 **Extra:** Powered by a server managed by @ideogramai. Learn more
 
-
 ## Architecture
 
 **Input Modalities:** text, image
@@ -54,7 +52,6 @@ Notes: Supported file type: JPEG, WebP and PNG. Powered by Ideogram.
 **Output Modalities:** image
 
 **Modality:** text,image->image
-
 
 ## Technical Details
 

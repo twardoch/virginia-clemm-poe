@@ -22,7 +22,6 @@ This bot supports optional parameters for additional customization.
 
 **Extra:** Runs inside Poe's protected environment. Learn more
 
-
 ## Architecture
 
 **Input Modalities:** text
@@ -30,7 +29,6 @@ This bot supports optional parameters for additional customization.
 **Output Modalities:** text
 
 **Modality:** text->text
-
 
 ## Technical Details
 

@@ -12,25 +12,24 @@ this_file: src_docs/md/models/qwen3.6-plus-t.md
 
 ### API Pricing (USD)
 
-| Type | Cost |
-|------|------|
+| Type    | Cost            |
+| ------- | --------------- |
 | Request | $0.0061/request |
 
 ### Website Pricing
 
-| Type | Cost |
-|------|------|
+| Type       | Cost               |
+| ---------- | ------------------ |
 | Total Cost | 200 points/message |
 
 All parsed rates (both currencies):
 
-| Service | Currency | Amount | Per |
-|---|---|---|---|
-| Total cost | USD | 0.0061 | 1 message |
-| Total cost | POINTS | 200 | 1 message |
+| Service    | Currency | Amount | Per       |
+| ---------- | -------- | ------ | --------- |
+| Total cost | USD      | 0.0061 | 1 message |
+| Total cost | POINTS   | 200    | 1 message |
 
 **Last Checked:** 2026-11-04T16:50:28.515325
-
 
 ## Bot Information
 
@@ -40,7 +39,6 @@ All parsed rates (both currencies):
 
 **Extra:** Powered by a server managed by @togetherai. Learn more
 
-
 ## Architecture
 
 **Input Modalities:** text
@@ -48,7 +46,6 @@ All parsed rates (both currencies):
 **Output Modalities:** text
 
 **Modality:** text->text
-
 
 ## Technical Details
 

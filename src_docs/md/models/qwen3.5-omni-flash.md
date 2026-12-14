@@ -12,31 +12,30 @@ this_file: src_docs/md/models/qwen3.5-omni-flash.md
 
 ### Website Pricing
 
-| Type | Cost |
-|------|------|
-| Text / Image / Video | $0.40/1M tokens · 13 points/1K tokens |
-| Audio | $3.00/1M tokens · 100 points/1K tokens |
-| Text Only | $2.20/1M tokens · 73 points/1K tokens |
-| Text + Audio | $11.90/1M tokens · 397 points/1K tokens |
-| Web Search | $0.015/request · 500 points/request |
+| Type                 | Cost                                    |
+| -------------------- | --------------------------------------- |
+| Text / Image / Video | $0.40/1M tokens · 13 points/1K tokens   |
+| Audio                | $3.00/1M tokens · 100 points/1K tokens  |
+| Text Only            | $2.20/1M tokens · 73 points/1K tokens   |
+| Text + Audio         | $11.90/1M tokens · 397 points/1K tokens |
+| Web Search           | $0.015/request · 500 points/request     |
 
 All parsed rates (both currencies):
 
-| Service | Currency | Amount | Per |
-|---|---|---|---|
-| Text / Image / Video | USD | 0.40 | 1000000 tokens |
-| Text / Image / Video | POINTS | 13 | 1000 tokens |
-| Audio | USD | 3.00 | 1000000 tokens |
-| Audio | POINTS | 100 | 1000 tokens |
-| Text Only | USD | 2.20 | 1000000 tokens |
-| Text Only | POINTS | 73 | 1000 tokens |
-| Text + Audio | USD | 11.90 | 1000000 tokens |
-| Text + Audio | POINTS | 397 | 1000 tokens |
-| Web Search | USD | 0.015 | 1 message |
-| Web Search | POINTS | 500 | 1 message |
+| Service              | Currency | Amount | Per            |
+| -------------------- | -------- | ------ | -------------- |
+| Text / Image / Video | USD      | 0.40   | 1000000 tokens |
+| Text / Image / Video | POINTS   | 13     | 1000 tokens    |
+| Audio                | USD      | 3.00   | 1000000 tokens |
+| Audio                | POINTS   | 100    | 1000 tokens    |
+| Text Only            | USD      | 2.20   | 1000000 tokens |
+| Text Only            | POINTS   | 73     | 1000 tokens    |
+| Text + Audio         | USD      | 11.90  | 1000000 tokens |
+| Text + Audio         | POINTS   | 397    | 1000 tokens    |
+| Web Search           | USD      | 0.015  | 1 message      |
+| Web Search           | POINTS   | 500    | 1 message      |
 
 **Last Checked:** 2026-11-04T16:42:56.961924
-
 
 ## Bot Information
 
@@ -45,10 +44,12 @@ All parsed rates (both currencies):
 **Description:** Qwen3.5-Omni Flash is the cost-efficient variant of Qwen's latest omni-modal model, supporting text, image, audio, and video understanding and interaction. It handles up to 3 hours of audio and 1 hour of video input, with audio input in 90+ languages and speech output in 30+ languages across 55 voice timbres.
 
 Notes:
+
 - Context Window: 256K
 - Recommended: instruct the model to avoid markdown formatting in Text + Audio mode
 
 Input limits:
+
 - Images: up to 2,048 files, ≤20 MB each, min 10×10 px, aspect ratio ≤200:1
 - Audio: up to 2,048 files, ≤2 GB each, up to 3 hrs
 - Video: up to 512 files, ≤2 GB each, up to 1 hr
@@ -56,6 +57,7 @@ Input limits:
 - Audio Input: 92 languages, 21 dialects
 
 Output:
+
 - Modalities: text only, or text + audio (audio-only not available)
 - 55 voice timbres (default: Tina)
 - Audio output: 29 languages, 7 dialects
@@ -64,7 +66,6 @@ This bot supports optional parameters for additional customization.
 
 **Extra:** Powered by a server managed by @empiriolabsai. Learn more
 
-
 ## Architecture
 
 **Input Modalities:** text, video, audio
@@ -72,7 +73,6 @@ This bot supports optional parameters for additional customization.
 **Output Modalities:** image, text, video
 
 **Modality:** text+video+audio->image+text+video
-
 
 ## Technical Details
 

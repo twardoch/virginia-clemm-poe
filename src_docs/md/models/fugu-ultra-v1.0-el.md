@@ -12,29 +12,28 @@ this_file: src_docs/md/models/fugu-ultra-v1.0-el.md
 
 ### API Pricing (USD)
 
-| Type | Cost |
-|------|------|
-| Prompt | $0.0000075758/token |
+| Type       | Cost                |
+| ---------- | ------------------- |
+| Prompt     | $0.0000075758/token |
 | Completion | $0.0000454545/token |
 
 ### Website Pricing
 
-| Type | Cost |
-|------|------|
-| Input Text | 250 points/1k tokens |
+| Type          | Cost                                     |
+| ------------- | ---------------------------------------- |
+| Input Text    | 250 points/1k tokens                     |
 | Output (Text) | $45.45/1M tokens · 1500 points/1k tokens |
 
 All parsed rates (both currencies):
 
-| Service | Currency | Amount | Per |
-|---|---|---|---|
-| Input (text) | USD | 7.58 | 1000000 tokens |
-| Input (text) | POINTS | 250 | 1000 tokens |
-| Output (text) | USD | 45.45 | 1000000 tokens |
-| Output (text) | POINTS | 1500 | 1000 tokens |
+| Service       | Currency | Amount | Per            |
+| ------------- | -------- | ------ | -------------- |
+| Input (text)  | USD      | 7.58   | 1000000 tokens |
+| Input (text)  | POINTS   | 250    | 1000 tokens    |
+| Output (text) | USD      | 45.45  | 1000000 tokens |
+| Output (text) | POINTS   | 1500   | 1000 tokens    |
 
 **Last Checked:** 2026-11-04T16:55:48.342677
-
 
 ## Bot Information
 
@@ -43,14 +42,14 @@ All parsed rates (both currencies):
 **Description:** Fugu Ultra v1.0 is Sakana AI's multi-agent conductor: it coordinates a pool of expert models on every request and composes their work into one answer, built for hard reasoning, coding, and research. It accepts text and image input with a 1M token context.
 
 Notes:
+
 - Responses can take from a few seconds to a few minutes to complete.
 - The full answer arrives at once rather than token by token (ie. streaming is not available), because the model finishes its internal work before it replies.
-- Extra High and Max reasoning levels are aliases. 
+- Extra High and Max reasoning levels are aliases.
 
 This bot supports optional parameters for additional customization.
 
 **Extra:** Powered by a server managed by @empiriolabsai. Learn more
-
 
 ## Architecture
 
@@ -59,7 +58,6 @@ This bot supports optional parameters for additional customization.
 **Output Modalities:** text
 
 **Modality:** text,image->text
-
 
 ## Technical Details
 

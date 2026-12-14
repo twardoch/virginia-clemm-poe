@@ -12,19 +12,18 @@ this_file: src_docs/md/models/flux-dev-finetuner.md
 
 ### Website Pricing
 
-| Type | Cost |
-|------|------|
+| Type       | Cost                           |
+| ---------- | ------------------------------ |
 | Finetuning | 56667 points ($1.72) / message |
 
 All parsed rates (both currencies):
 
-| Service | Currency | Amount | Per |
-|---|---|---|---|
-| Finetuning | USD | 1.72 | 1 message |
-| Finetuning | POINTS | 56667 | 1 message |
+| Service    | Currency | Amount | Per       |
+| ---------- | -------- | ------ | --------- |
+| Finetuning | USD      | 1.72   | 1 message |
+| Finetuning | POINTS   | 56667  | 1 message |
 
 **Last Checked:** 2026-11-04T16:52:21.320955
-
 
 ## Bot Information
 
@@ -34,7 +33,6 @@ All parsed rates (both currencies):
 
 **Extra:** Powered by a server managed by @fal. Learn more
 
-
 ## Architecture
 
 **Input Modalities:** text
@@ -42,7 +40,6 @@ All parsed rates (both currencies):
 **Output Modalities:** text
 
 **Modality:** text->text
-
 
 ## Technical Details
 

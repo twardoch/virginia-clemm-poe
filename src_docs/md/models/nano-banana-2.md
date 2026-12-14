@@ -12,33 +12,32 @@ this_file: src_docs/md/models/nano-banana-2.md
 
 ### API Pricing (USD)
 
-| Type | Cost |
-|------|------|
-| Prompt | $5.051E-7/token |
+| Type       | Cost                |
+| ---------- | ------------------- |
+| Prompt     | $5.051E-7/token     |
 | Completion | $0.0000030303/token |
-| Image | $0.0000606061/image |
+| Image      | $0.0000606061/image |
 
 ### Website Pricing
 
-| Type | Cost |
-|------|------|
-| Input Text | 17 points/1k tokens |
-| Output (Text) | $3.03/1M tokens · 100 points/1k tokens |
+| Type           | Cost                                     |
+| -------------- | ---------------------------------------- |
+| Input Text     | 17 points/1k tokens                      |
+| Output (Text)  | $3.03/1M tokens · 100 points/1k tokens   |
 | Output (Image) | $60.61/1M tokens · 2000 points/1k tokens |
 
 All parsed rates (both currencies):
 
-| Service | Currency | Amount | Per |
-|---|---|---|---|
-| Input (text) | USD | 0.51 | 1000000 tokens |
-| Input (text) | POINTS | 17 | 1000 tokens |
-| Output (text) | USD | 3.03 | 1000000 tokens |
-| Output (text) | POINTS | 100 | 1000 tokens |
-| Output (image) | USD | 60.61 | 1000000 tokens |
-| Output (image) | POINTS | 2000 | 1000 tokens |
+| Service        | Currency | Amount | Per            |
+| -------------- | -------- | ------ | -------------- |
+| Input (text)   | USD      | 0.51   | 1000000 tokens |
+| Input (text)   | POINTS   | 17     | 1000 tokens    |
+| Output (text)  | USD      | 3.03   | 1000000 tokens |
+| Output (text)  | POINTS   | 100    | 1000 tokens    |
+| Output (image) | USD      | 60.61  | 1000000 tokens |
+| Output (image) | POINTS   | 2000   | 1000 tokens    |
 
 **Last Checked:** 2026-11-04T16:42:34.330384
-
 
 ## Bot Information
 
@@ -52,7 +51,6 @@ This bot supports optional parameters for additional customization.
 
 **Extra:** Powered by a server managed by @google. Learn more
 
-
 ## Architecture
 
 **Input Modalities:** text
@@ -60,7 +58,6 @@ This bot supports optional parameters for additional customization.
 **Output Modalities:** image
 
 **Modality:** text->image
-
 
 ## Technical Details
 

@@ -13,23 +13,22 @@ this_file: src_docs/md/models/elevenlabs-music-v2.md
 ### API Pricing (USD)
 
 | Type | Cost |
-|------|------|
+| ---- | ---- |
 
 ### Website Pricing
 
-| Type | Cost |
-|------|------|
+| Type             | Cost                                 |
+| ---------------- | ------------------------------------ |
 | Output (Message) | $1.43/message · 47334 points/message |
 
 All parsed rates (both currencies):
 
-| Service | Currency | Amount | Per |
-|---|---|---|---|
-| Output (message) | USD | 1.43 | 1 message |
-| Output (message) | POINTS | 47334 | 1 message |
+| Service          | Currency | Amount | Per       |
+| ---------------- | -------- | ------ | --------- |
+| Output (message) | USD      | 1.43   | 1 message |
+| Output (message) | POINTS   | 47334  | 1 message |
 
 **Last Checked:** 2026-11-04T16:49:35.184928
-
 
 ## Bot Information
 
@@ -38,6 +37,7 @@ All parsed rates (both currencies):
 **Description:** ElevenLabs Music v2 is an advanced AI music generation model that creates original songs, instrumentals, and tracks with vocals from text prompts. Describe the music you want—genre, mood, tempo, key signature, instruments, or lyrics—and the model composes a royalty-free track tailored to your needs.
 
 Key capabilities:
+
 - Better vocals, instrumentation, and arrangement across every genre
 - Mid-track genre transitions and complex vocal delivery, including fast rap
 - Sound effects embedded within tracks
@@ -47,7 +47,6 @@ Generated tracks are trained on licensed data and cleared for commercial use. Mu
 
 **Extra:** Powered by a server managed by @elevenlabsco. Learn more
 
-
 ## Architecture
 
 **Input Modalities:** text
@@ -55,7 +54,6 @@ Generated tracks are trained on licensed data and cleared for commercial use. Mu
 **Output Modalities:** audio
 
 **Modality:** text->audio
-
 
 ## Technical Details
 

@@ -12,29 +12,28 @@ this_file: src_docs/md/models/seed-2.1-turbo.md
 
 ### API Pricing (USD)
 
-| Type | Cost |
-|------|------|
-| Prompt | $6.364E-7/token |
+| Type       | Cost                |
+| ---------- | ------------------- |
+| Prompt     | $6.364E-7/token     |
 | Completion | $0.0000031616/token |
 
 ### Website Pricing
 
-| Type | Cost |
-|------|------|
-| Input Text | 21 points/1k tokens |
+| Type          | Cost                                   |
+| ------------- | -------------------------------------- |
+| Input Text    | 21 points/1k tokens                    |
 | Output (Text) | $3.16/1M tokens · 105 points/1k tokens |
 
 All parsed rates (both currencies):
 
-| Service | Currency | Amount | Per |
-|---|---|---|---|
-| Input (text) | USD | 0.64 | 1000000 tokens |
-| Input (text) | POINTS | 21 | 1000 tokens |
-| Output (text) | USD | 3.16 | 1000000 tokens |
-| Output (text) | POINTS | 105 | 1000 tokens |
+| Service       | Currency | Amount | Per            |
+| ------------- | -------- | ------ | -------------- |
+| Input (text)  | USD      | 0.64   | 1000000 tokens |
+| Input (text)  | POINTS   | 21     | 1000 tokens    |
+| Output (text) | USD      | 3.16   | 1000000 tokens |
+| Output (text) | POINTS   | 105    | 1000 tokens    |
 
 **Last Checked:** 2026-11-04T16:49:14.197403
-
 
 ## Bot Information
 
@@ -43,13 +42,13 @@ All parsed rates (both currencies):
 **Description:** Seed 2.1 Turbo is ByteDance's next-generation coding and agent model, with engineering-grade code delivery, long-horizon agentic execution, and multimodal understanding across text, image, and video.
 
 Notes:
+
 - Context Window: 256K
 - Supported input modalities: Text, Image, Video
 
 This bot supports optional parameters for additional customization.
 
 **Extra:** Powered by a server managed by @empiriolabsai. Learn more
-
 
 ## Architecture
 
@@ -58,7 +57,6 @@ This bot supports optional parameters for additional customization.
 **Output Modalities:** text
 
 **Modality:** text,image,video->text
-
 
 ## Technical Details
 

@@ -12,22 +12,21 @@ this_file: src_docs/md/models/kling-v3-motion-ctrl.md
 
 ### Website Pricing
 
-| Type | Cost |
-|------|------|
+| Type            | Cost            |
+| --------------- | --------------- |
 | Standard (720P) | 4667 ($0.14) /s |
-| Pro (1080P) | 6000 ($0.18) /s |
+| Pro (1080P)     | 6000 ($0.18) /s |
 
 All parsed rates (both currencies):
 
-| Service | Currency | Amount | Per |
-|---|---|---|---|
-| Video Output (Standard (720p)) | USD | 0.14 | 1 second |
-| Video Output (Standard (720p)) | POINTS | 4667 | 1 second |
-| Video Output (Pro (1080p)) | USD | 0.18 | 1 second |
-| Video Output (Pro (1080p)) | POINTS | 6000 | 1 second |
+| Service                        | Currency | Amount | Per      |
+| ------------------------------ | -------- | ------ | -------- |
+| Video Output (Standard (720p)) | USD      | 0.14   | 1 second |
+| Video Output (Standard (720p)) | POINTS   | 4667   | 1 second |
+| Video Output (Pro (1080p))     | USD      | 0.18   | 1 second |
+| Video Output (Pro (1080p))     | POINTS   | 6000   | 1 second |
 
 **Last Checked:** 2026-11-04T16:46:53.874010
-
 
 ## Bot Information
 
@@ -39,7 +38,6 @@ This bot supports optional parameters for additional customization.
 
 **Extra:** Powered by a server managed by @empiriolabsai. Learn more
 
-
 ## Architecture
 
 **Input Modalities:** text
@@ -47,7 +45,6 @@ This bot supports optional parameters for additional customization.
 **Output Modalities:** video
 
 **Modality:** text->video
-
 
 ## Technical Details
 

@@ -12,29 +12,28 @@ this_file: src_docs/md/models/deepseek-v3.1.md
 
 ### API Pricing (USD)
 
-| Type | Cost |
-|------|------|
-| Prompt | $2.121E-7/token |
-| Completion | $7.98E-7/token |
+| Type       | Cost            |
+| ---------- | --------------- |
+| Prompt     | $2.121E-7/token |
+| Completion | $7.98E-7/token  |
 
 ### Website Pricing
 
-| Type | Cost |
-|------|------|
-| Input Text | 7 points/1k tokens |
+| Type          | Cost                                  |
+| ------------- | ------------------------------------- |
+| Input Text    | 7 points/1k tokens                    |
 | Output (Text) | $0.80/1M tokens · 27 points/1k tokens |
 
 All parsed rates (both currencies):
 
-| Service | Currency | Amount | Per |
-|---|---|---|---|
-| Input (text) | USD | 0.21 | 1000000 tokens |
-| Input (text) | POINTS | 7 | 1000 tokens |
-| Output (text) | USD | 0.80 | 1000000 tokens |
-| Output (text) | POINTS | 27 | 1000 tokens |
+| Service       | Currency | Amount | Per            |
+| ------------- | -------- | ------ | -------------- |
+| Input (text)  | USD      | 0.21   | 1000000 tokens |
+| Input (text)  | POINTS   | 7      | 1000 tokens    |
+| Output (text) | USD      | 0.80   | 1000000 tokens |
+| Output (text) | POINTS   | 27     | 1000 tokens    |
 
 **Last Checked:** 2026-11-04T16:49:40.592613
-
 
 ## Bot Information
 
@@ -44,7 +43,6 @@ All parsed rates (both currencies):
 
 **Extra:** Powered by a server managed by @deepseek. Learn more
 
-
 ## Architecture
 
 **Input Modalities:** text
@@ -52,7 +50,6 @@ All parsed rates (both currencies):
 **Output Modalities:** text
 
 **Modality:** text->text
-
 
 ## Technical Details
 

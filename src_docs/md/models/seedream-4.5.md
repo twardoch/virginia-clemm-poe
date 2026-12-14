@@ -12,28 +12,26 @@ this_file: src_docs/md/models/seedream-4.5.md
 
 ### Website Pricing
 
-| Type | Cost |
-|------|------|
+| Type         | Cost                           |
+| ------------ | ------------------------------ |
 | Image Output | 1334 points ($0.040) / message |
 
 All parsed rates (both currencies):
 
-| Service | Currency | Amount | Per |
-|---|---|---|---|
-| Image Output | USD | 0.040 | 1 message |
-| Image Output | POINTS | 1334 | 1 message |
+| Service      | Currency | Amount | Per       |
+| ------------ | -------- | ------ | --------- |
+| Image Output | USD      | 0.040  | 1 message |
+| Image Output | POINTS   | 1334   | 1 message |
 
 **Last Checked:** 2026-11-04T16:47:25.333659
-
 
 ## Bot Information
 
 **Creator:** @Bytedance
 
-**Description:** Seedream-4.5 is ByteDance's latest and best text-to-image model, capable of impressive high fidelity image generation, with great text-rendering ability. Seedream-4.5 can also take in  multiple images as references and combine them together or edit them to return an output. Pass `--aspect` to set the aspect ratio for the model (One of `16:9`, `4:3`, `1:1`, `3:4`, `9:16`).
+**Description:** Seedream-4.5 is ByteDance's latest and best text-to-image model, capable of impressive high fidelity image generation, with great text-rendering ability. Seedream-4.5 can also take in multiple images as references and combine them together or edit them to return an output. Pass `--aspect` to set the aspect ratio for the model (One of `16:9`, `4:3`, `1:1`, `3:4`, `9:16`).
 
 **Extra:** Powered by a server managed by @Bytedance. Learn more
-
 
 ## Architecture
 
@@ -42,7 +40,6 @@ All parsed rates (both currencies):
 **Output Modalities:** image, text
 
 **Modality:** text->image+text
-
 
 ## Technical Details
 

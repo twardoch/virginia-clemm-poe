@@ -12,32 +12,31 @@ this_file: src_docs/md/models/qwen3.5-plus-el.md
 
 ### API Pricing (USD)
 
-| Type | Cost |
-|------|------|
-| Prompt | $3.636E-7/token |
+| Type       | Cost                |
+| ---------- | ------------------- |
+| Prompt     | $3.636E-7/token     |
 | Completion | $0.0000022303/token |
 
 ### Website Pricing
 
-| Type | Cost |
-|------|------|
-| Input Text | 12 points/1k tokens |
-| Bot Message | 167 points/message |
+| Type          | Cost                                  |
+| ------------- | ------------------------------------- |
+| Input Text    | 12 points/1k tokens                   |
+| Bot Message   | 167 points/message                    |
 | Output (Text) | $2.23/1M tokens · 74 points/1k tokens |
 
 All parsed rates (both currencies):
 
-| Service | Currency | Amount | Per |
-|---|---|---|---|
-| Input (text) | USD | 0.36 | 1000000 tokens |
-| Input (text) | POINTS | 12 | 1000 tokens |
-| Output (text) | USD | 2.23 | 1000000 tokens |
-| Output (text) | POINTS | 74 | 1000 tokens |
-| Bot message | USD | 0.0051 | 1 message |
-| Bot message | POINTS | 167 | 1 message |
+| Service       | Currency | Amount | Per            |
+| ------------- | -------- | ------ | -------------- |
+| Input (text)  | USD      | 0.36   | 1000000 tokens |
+| Input (text)  | POINTS   | 12     | 1000 tokens    |
+| Output (text) | USD      | 2.23   | 1000000 tokens |
+| Output (text) | POINTS   | 74     | 1000 tokens    |
+| Bot message   | USD      | 0.0051 | 1 message      |
+| Bot message   | POINTS   | 167    | 1 message      |
 
 **Last Checked:** 2026-11-04T16:40:56.602409
-
 
 ## Bot Information
 
@@ -48,6 +47,7 @@ Qwen3.5-Plus is a state-of-the-art multimodal model featuring a hybrid architect
 This model is served by Alibaba Cloud Int. from Singapore.
 
 Notes:
+
 - Save 10% on input tokens and 8% on output tokens compared to standard API rates.
 - Pricing is 3x when input tokens >256K
 - Context Window: 1,000,000
@@ -58,7 +58,6 @@ This bot supports optional parameters for additional customization.
 
 **Extra:** Powered by a server managed by @empiriolabsai. Learn more
 
-
 ## Architecture
 
 **Input Modalities:** text, image, video
@@ -66,7 +65,6 @@ This bot supports optional parameters for additional customization.
 **Output Modalities:** text
 
 **Modality:** text,image,video->text
-
 
 ## Technical Details
 

@@ -12,29 +12,28 @@ this_file: src_docs/md/models/glm-5.3-fast.md
 
 ### API Pricing (USD)
 
-| Type | Cost |
-|------|------|
-| Prompt | $0.0000028283/token |
+| Type       | Cost                |
+| ---------- | ------------------- |
+| Prompt     | $0.0000028283/token |
 | Completion | $0.0000088889/token |
 
 ### Website Pricing
 
-| Type | Cost |
-|------|------|
-| Input Text | 94 points/1k tokens |
+| Type          | Cost                                   |
+| ------------- | -------------------------------------- |
+| Input Text    | 94 points/1k tokens                    |
 | Output (Text) | $8.89/1M tokens · 294 points/1k tokens |
 
 All parsed rates (both currencies):
 
-| Service | Currency | Amount | Per |
-|---|---|---|---|
-| Input (text) | USD | 2.83 | 1000000 tokens |
-| Input (text) | POINTS | 94 | 1000 tokens |
-| Output (text) | USD | 8.89 | 1000000 tokens |
-| Output (text) | POINTS | 294 | 1000 tokens |
+| Service       | Currency | Amount | Per            |
+| ------------- | -------- | ------ | -------------- |
+| Input (text)  | USD      | 2.83   | 1000000 tokens |
+| Input (text)  | POINTS   | 94     | 1000 tokens    |
+| Output (text) | USD      | 8.89   | 1000000 tokens |
+| Output (text) | POINTS   | 294    | 1000 tokens    |
 
 **Last Checked:** 2026-11-04T16:51:09.873196
-
 
 ## Bot Information
 
@@ -44,7 +43,6 @@ All parsed rates (both currencies):
 
 **Extra:** Powered by a server managed by @zai. Learn more
 
-
 ## Architecture
 
 **Input Modalities:** text
@@ -52,7 +50,6 @@ All parsed rates (both currencies):
 **Output Modalities:** text
 
 **Modality:** text->text
-
 
 ## Technical Details
 

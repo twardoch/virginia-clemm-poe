@@ -12,22 +12,21 @@ this_file: src_docs/md/models/stable-audio-2.0.md
 
 ### Website Pricing
 
-| Type | Cost |
-|------|------|
-| Base Cost | 19267 ($0.58) points |
-| Per Step Cost | 69 ($0.0021) points |
+| Type          | Cost                 |
+| ------------- | -------------------- |
+| Base Cost     | 19267 ($0.58) points |
+| Per Step Cost | 69 ($0.0021) points  |
 
 All parsed rates (both currencies):
 
-| Service | Currency | Amount | Per |
-|---|---|---|---|
-| Base Cost | USD | 0.58 | 1 base cost |
-| Base Cost | POINTS | 19267 | 1 base cost |
-| Per Step Cost | USD | 0.0021 | 1 step cost |
-| Per Step Cost | POINTS | 69 | 1 step cost |
+| Service       | Currency | Amount | Per         |
+| ------------- | -------- | ------ | ----------- |
+| Base Cost     | USD      | 0.58   | 1 base cost |
+| Base Cost     | POINTS   | 19267  | 1 base cost |
+| Per Step Cost | USD      | 0.0021 | 1 step cost |
+| Per Step Cost | POINTS   | 69     | 1 step cost |
 
 **Last Checked:** 2026-11-04T16:44:18.558778
-
 
 ## Bot Information
 
@@ -38,23 +37,27 @@ All parsed rates (both currencies):
 Note: Audio-to-audio mode requires a prompt alongside an uploaded audio file for generation.
 
 Parameter controls available:
+
 1. Basic
+
 - Generation Mode: Text to Audio, Audio to Audio (Transform)
 - Output format: WAV (high quality), MP3 (Compressed)
 
 2. Timing and Randomness
-- Duration \[1-190 seconds\] controls how long generated audio is
-- Seed \[0-4294967294\]' disables random seed generation. Use random seed must be toggled off to set.
+
+- Duration [1-190 seconds] controls how long generated audio is
+- Seed [0-4294967294]' disables random seed generation. Use random seed must be toggled off to set.
 
 3. Advanced
+
 - Cfg scale \[1-25\]: Higher = closer to prompt (recommended 7-15)
-- Steps \[4-8\]`: Higher = better quality (recommended 6-8)
+- Steps [4-8]\`: Higher = better quality (recommended 6-8)
 
 4. Transformation control (only for audio-to-audio)
-- Strength \[0-1\]`: How much to change/transform (0.3-0.7 typical)
+
+- Strength [0-1]\`: How much to change/transform (0.3-0.7 typical)
 
 **Extra:** Powered by a server managed by @empiriolabsai. Learn more
-
 
 ## Architecture
 
@@ -63,7 +66,6 @@ Parameter controls available:
 **Output Modalities:** audio
 
 **Modality:** text,audio->audio
-
 
 ## Technical Details
 

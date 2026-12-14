@@ -12,32 +12,31 @@ this_file: src_docs/md/models/gemini-3.8-flash.md
 
 ### API Pricing (USD)
 
-| Type | Cost |
-|------|------|
-| Prompt | $7.576E-7/token |
+| Type       | Cost                |
+| ---------- | ------------------- |
+| Prompt     | $7.576E-7/token     |
 | Completion | $0.0000037879/token |
 
 ### Website Pricing
 
-| Type | Cost |
-|------|------|
-| Input Text | 25 points/1k tokens |
+| Type          | Cost                                   |
+| ------------- | -------------------------------------- |
+| Input Text    | 25 points/1k tokens                    |
 | Output (Text) | $3.79/1M tokens · 125 points/1k tokens |
-| Output | $0.014/search · 467 points/search |
+| Output        | $0.014/search · 467 points/search      |
 
 All parsed rates (both currencies):
 
-| Service | Currency | Amount | Per |
-|---|---|---|---|
-| Input | USD | 0.76 | 1000000 tokens |
-| Input | POINTS | 25 | 1000 tokens |
-| Output (text) | USD | 3.79 | 1000000 tokens |
-| Output (text) | POINTS | 125 | 1000 tokens |
-| Output | USD | 0.014 | 1 search |
-| Output | POINTS | 467 | 1 search |
+| Service       | Currency | Amount | Per            |
+| ------------- | -------- | ------ | -------------- |
+| Input         | USD      | 0.76   | 1000000 tokens |
+| Input         | POINTS   | 25     | 1000 tokens    |
+| Output (text) | USD      | 3.79   | 1000000 tokens |
+| Output (text) | POINTS   | 125    | 1000 tokens    |
+| Output        | USD      | 0.014  | 1 search       |
+| Output        | POINTS   | 467    | 1 search       |
 
 **Last Checked:** 2026-11-04T16:41:36.846566
-
 
 ## Bot Information
 
@@ -47,7 +46,6 @@ All parsed rates (both currencies):
 
 **Extra:** Powered by a server managed by @google. Learn more
 
-
 ## Architecture
 
 **Input Modalities:** text, image, video, audio
@@ -55,7 +53,6 @@ All parsed rates (both currencies):
 **Output Modalities:** text
 
 **Modality:** text,image,video,audio->text
-
 
 ## Technical Details
 

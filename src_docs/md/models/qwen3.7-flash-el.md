@@ -12,29 +12,28 @@ this_file: src_docs/md/models/qwen3.7-flash-el.md
 
 ### API Pricing (USD)
 
-| Type | Cost |
-|------|------|
-| Prompt | $3.03E-8/token |
+| Type       | Cost            |
+| ---------- | --------------- |
+| Prompt     | $3.03E-8/token  |
 | Completion | $1.313E-7/token |
 
 ### Website Pricing
 
-| Type | Cost |
-|------|------|
-| Input Text | $0.030/1M tokens |
+| Type          | Cost                                 |
+| ------------- | ------------------------------------ |
+| Input Text    | $0.030/1M tokens                     |
 | Output (Text) | $0.13/1M tokens · 5 points/1k tokens |
 
 All parsed rates (both currencies):
 
-| Service | Currency | Amount | Per |
-|---|---|---|---|
-| Input (text) | USD | 0.030 | 1000000 tokens |
-| Input (text) | POINTS | 1 | 1000 tokens |
-| Output (text) | USD | 0.13 | 1000000 tokens |
-| Output (text) | POINTS | 5 | 1000 tokens |
+| Service       | Currency | Amount | Per            |
+| ------------- | -------- | ------ | -------------- |
+| Input (text)  | USD      | 0.030  | 1000000 tokens |
+| Input (text)  | POINTS   | 1      | 1000 tokens    |
+| Output (text) | USD      | 0.13   | 1000000 tokens |
+| Output (text) | POINTS   | 5      | 1000 tokens    |
 
 **Last Checked:** 2026-11-04T16:51:21.208606
-
 
 ## Bot Information
 
@@ -43,12 +42,12 @@ All parsed rates (both currencies):
 **Description:** Qwen3.7 Flash is a fast vision-language model for text, image, and video input, built for multimodal reasoning, agentic tool use, and long-context work.
 
 Notes:
+
 - Context Window: 1,000,000
 
 This bot supports optional parameters for additional customization.
 
 **Extra:** Powered by a server managed by @empiriolabsai. Learn more
-
 
 ## Architecture
 
@@ -57,7 +56,6 @@ This bot supports optional parameters for additional customization.
 **Output Modalities:** text
 
 **Modality:** text,image,video->text
-
 
 ## Technical Details
 

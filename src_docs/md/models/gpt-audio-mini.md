@@ -12,28 +12,27 @@ this_file: src_docs/md/models/gpt-audio-mini.md
 
 ### Website Pricing
 
-| Type | Cost |
-|------|------|
-| Input Text | 34 ($0.0010) points / 1K tokens |
-| Output (Text) | 133 ($0.0040) points / 1K tokens |
-| Input (Audio) | 550 ($0.017) points / 1K tokens |
+| Type           | Cost                             |
+| -------------- | -------------------------------- |
+| Input Text     | 34 ($0.0010) points / 1K tokens  |
+| Output (Text)  | 133 ($0.0040) points / 1K tokens |
+| Input (Audio)  | 550 ($0.017) points / 1K tokens  |
 | Output (Audio) | 1100 ($0.033) points / 1K tokens |
 
 All parsed rates (both currencies):
 
-| Service | Currency | Amount | Per |
-|---|---|---|---|
-| Input (text) | USD | 0.0010 | 1000 tokens |
-| Input (text) | POINTS | 34 | 1000 tokens |
-| Output (text) | USD | 0.0040 | 1000 tokens |
-| Output (text) | POINTS | 133 | 1000 tokens |
-| Input (audio) | USD | 0.017 | 1000 tokens |
-| Input (audio) | POINTS | 550 | 1000 tokens |
-| Output (audio) | USD | 0.033 | 1000 tokens |
-| Output (audio) | POINTS | 1100 | 1000 tokens |
+| Service        | Currency | Amount | Per         |
+| -------------- | -------- | ------ | ----------- |
+| Input (text)   | USD      | 0.0010 | 1000 tokens |
+| Input (text)   | POINTS   | 34     | 1000 tokens |
+| Output (text)  | USD      | 0.0040 | 1000 tokens |
+| Output (text)  | POINTS   | 133    | 1000 tokens |
+| Input (audio)  | USD      | 0.017  | 1000 tokens |
+| Input (audio)  | POINTS   | 550    | 1000 tokens |
+| Output (audio) | USD      | 0.033  | 1000 tokens |
+| Output (audio) | POINTS   | 1100   | 1000 tokens |
 
 **Last Checked:** 2026-11-04T16:44:14.459880
-
 
 ## Bot Information
 
@@ -44,13 +43,13 @@ All parsed rates (both currencies):
 When audio output is on, responses include both a voice recording and a text transcript. When audio output is off, one of the messages in the conversation must include an audio file attachment (audio in previous messages from either you or the bot is fine).
 
 Optional parameters:
+
 - enable_audio_output: either true or false to control whether responses are spoken aloud (default: true)
 - voice: the name of a voice for voice outputs: "alloy", "ash", "ballad", "cedar", "coral", "echo", "fable", "marin", "nova", "onyx", "sage", or "shimmer" (default: marin)
--  model_snapshot: select a specific model version
+- model_snapshot: select a specific model version
 - auto_max_tokens: Let the model decide the max number of tokens to output (enabled by default). Disable this option to manually specify a token limit between 10 and 16,384 using the max_tokens parameter.
 
 **Extra:** Powered by a server managed by @binaai. Learn more
-
 
 ## Architecture
 
@@ -59,7 +58,6 @@ Optional parameters:
 **Output Modalities:** audio
 
 **Modality:** text->audio
-
 
 ## Technical Details
 

@@ -9,9 +9,11 @@ This document describes the implementation of the Poe account balance checking f
 ### 1. Core Components
 
 #### PoeSessionManager (`src/virginia_clemm_poe/poe_session.py`)
+
 Manages Poe session cookies and authentication. Stores cookies persistently in the local data directory.
 
 Key methods:
+
 - `extract_cookies_from_browser()`: Extract cookies from browser sessions
 - `login_with_browser()`: Interactive browser login
 - `extract_from_existing_playwright_session()`: Extract from PlaywrightAuthor sessions
@@ -20,7 +22,9 @@ Key methods:
 - `clear_cookies()`: Logout functionality
 
 #### API Module Updates (`src/virginia_clemm_poe/api.py`)
+
 Added public API functions:
+
 - `get_account_balance()`: Get compute points balance
 - `login_to_poe()`: Interactive browser login
 - `extract_poe_cookies()`: Extract cookies from existing browser sessions
@@ -28,7 +32,9 @@ Added public API functions:
 - `clear_poe_session()`: Clear stored cookies
 
 #### CLI Commands (`src/virginia_clemm_poe/__main__.py`)
+
 New commands:
+
 - `virginia-clemm-poe balance [--login]`: Check account balance
 - `virginia-clemm-poe login`: Interactive Poe login
 - `virginia-clemm-poe logout`: Clear session cookies
@@ -36,17 +42,20 @@ New commands:
 ### 2. Authentication Flow
 
 1. **Initial Login**:
+
    - User runs `virginia-clemm-poe login`
    - Browser opens to Poe.com login page
    - User logs in manually (2FA supported)
    - Cookies are extracted and stored locally
 
-2. **Cookie Storage**:
+1. **Cookie Storage**:
+
    - Extracts essential cookies: p-b, p-lat, m-b, cf_clearance
    - Stores in `~/Library/Application Support/virginia-clemm-poe/cookies/poe_cookies.json`
    - Cookies persist between sessions
 
-3. **Balance Checking**:
+1. **Balance Checking**:
+
    - Uses stored cookies to query Poe's internal API
    - Endpoint: `https://www.quora.com/poe_api/settings`
    - Returns compute points, subscription status, daily points
@@ -54,6 +63,7 @@ New commands:
 ### 3. PlaywrightAuthor Integration
 
 Works with PlaywrightAuthor:
+
 - Extracts cookies from existing PlaywrightAuthor sessions
 - Uses the same browser pool for login operations
 - Compatible with CDP sessions
@@ -69,6 +79,7 @@ Works with PlaywrightAuthor:
 ## Usage Examples
 
 ### Check Balance
+
 ```bash
 # If already logged in
 virginia-clemm-poe balance
@@ -78,6 +89,7 @@ virginia-clemm-poe balance --login
 ```
 
 ### Login/Logout
+
 ```bash
 # Interactive login
 virginia-clemm-poe login
@@ -87,6 +99,7 @@ virginia-clemm-poe logout
 ```
 
 ### Python API
+
 ```python
 import asyncio
 from virginia_clemm_poe import api
@@ -106,18 +119,22 @@ asyncio.run(check_balance())
 ## Technical Details
 
 ### Cookie Extraction
+
 Extracts essential cookies:
+
 - `p-b`: Primary session token
-- `p-lat`: Session latitude token  
+- `p-lat`: Session latitude token
 - `m-b`: Message token
 - `__cf_bm`: Cloudflare bot management
 - `cf_clearance`: Cloudflare clearance
 
 ### API Endpoints
+
 - Login: `https://poe.com/login`
 - Settings/Balance: `https://www.quora.com/poe_api/settings`
 
 ### Data Storage
+
 - Cookies: `{data_dir}/cookies/poe_cookies.json`
 - Data directory by platform:
   - macOS: `~/Library/Application Support/virginia-clemm-poe/`
@@ -127,10 +144,10 @@ Extracts essential cookies:
 ## Future Enhancements
 
 1. **Automatic Token Refresh**: Detect expired cookies and prompt for re-login
-2. **Enhanced Integration**: Use poe-api-wrapper for model details
-3. **Multi-Account Support**: Switch between multiple Poe accounts
-4. **Balance History**: Store and display balance history
-5. **Usage Analytics**: Track compute point usage patterns
+1. **Enhanced Integration**: Use poe-api-wrapper for model details
+1. **Multi-Account Support**: Switch between multiple Poe accounts
+1. **Balance History**: Store and display balance history
+1. **Usage Analytics**: Track compute point usage patterns
 
 ## Testing
 
@@ -141,6 +158,7 @@ python test_balance.py
 ```
 
 Tests:
+
 - Session manager functionality
 - Cookie storage and retrieval
 - Balance checking (if authenticated)

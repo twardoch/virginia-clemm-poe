@@ -12,19 +12,18 @@ this_file: src_docs/md/models/kling-avatar-pro.md
 
 ### Website Pricing
 
-| Type | Cost |
-|------|------|
+| Type             | Cost                         |
+| ---------------- | ---------------------------- |
 | Video Generation | 3834 points ($0.12) / second |
 
 All parsed rates (both currencies):
 
-| Service | Currency | Amount | Per |
-|---|---|---|---|
-| Video Generation | USD | 0.12 | 1 second |
-| Video Generation | POINTS | 3834 | 1 second |
+| Service          | Currency | Amount | Per      |
+| ---------------- | -------- | ------ | -------- |
+| Video Generation | USD      | 0.12   | 1 second |
+| Video Generation | POINTS   | 3834   | 1 second |
 
 **Last Checked:** 2026-11-04T16:46:23.196873
-
 
 ## Bot Information
 
@@ -38,7 +37,6 @@ Audio: MP3, WAV
 
 **Extra:** Powered by a server managed by @fal. Learn more
 
-
 ## Architecture
 
 **Input Modalities:** text, image, audio
@@ -46,7 +44,6 @@ Audio: MP3, WAV
 **Output Modalities:** text, video
 
 **Modality:** text+image+audio->text+video
-
 
 ## Technical Details
 

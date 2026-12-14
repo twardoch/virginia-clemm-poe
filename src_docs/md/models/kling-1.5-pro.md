@@ -12,30 +12,28 @@ this_file: src_docs/md/models/kling-1.5-pro.md
 
 ### Website Pricing
 
-| Type | Cost |
-|------|------|
+| Type         | Cost                          |
+| ------------ | ----------------------------- |
 | Video Output | 2834 points ($0.086) / second |
 
 All parsed rates (both currencies):
 
-| Service | Currency | Amount | Per |
-|---|---|---|---|
-| Video Output | USD | 0.086 | 1 second |
-| Video Output | POINTS | 2834 | 1 second |
+| Service      | Currency | Amount | Per      |
+| ------------ | -------- | ------ | -------- |
+| Video Output | USD      | 0.086  | 1 second |
+| Video Output | POINTS   | 2834   | 1 second |
 
 **Last Checked:** 2026-11-04T16:47:03.422251
-
 
 ## Bot Information
 
 **Creator:** @fal
 
-**Description:** Kling-1.5-Pro video generation bot, hosted by fal.ai. For best results, upload an image attachment. 
+**Description:** Kling-1.5-Pro video generation bot, hosted by fal.ai. For best results, upload an image attachment.
 
 This bot supports optional parameters for additional customization.
 
 **Extra:** Powered by a server managed by @fal. Learn more
-
 
 ## Architecture
 
@@ -44,7 +42,6 @@ This bot supports optional parameters for additional customization.
 **Output Modalities:** text, video
 
 **Modality:** text+image->text+video
-
 
 ## Technical Details
 

@@ -12,31 +12,30 @@ this_file: src_docs/md/models/perplexity-deep-research.md
 
 ### Website Pricing
 
-| Type | Cost |
-|------|------|
-| Input Tokens | 160 ($0.0048) per 1,000 tokens |
-| Output Tokens | 640 ($0.019) per 1,000 tokens |
-| Citation Tokens | 160 ($0.0048) per 1,000 tokens |
+| Type             | Cost                           |
+| ---------------- | ------------------------------ |
+| Input Tokens     | 160 ($0.0048) per 1,000 tokens |
+| Output Tokens    | 640 ($0.019) per 1,000 tokens  |
+| Citation Tokens  | 160 ($0.0048) per 1,000 tokens |
 | Reasoning Tokens | 240 ($0.0073) per 1,000 tokens |
-| Search Queries | 400 ($0.012) per query |
+| Search Queries   | 400 ($0.012) per query         |
 
 All parsed rates (both currencies):
 
-| Service | Currency | Amount | Per |
-|---|---|---|---|
-| Input Tokens | USD | 0.0048 | 1000 tokens |
-| Input Tokens | POINTS | 160 | 1000 tokens |
-| Output Tokens | USD | 0.019 | 1000 tokens |
-| Output Tokens | POINTS | 640 | 1000 tokens |
-| Citation Tokens | USD | 0.0048 | 1000 tokens |
-| Citation Tokens | POINTS | 160 | 1000 tokens |
-| Reasoning Tokens | USD | 0.0073 | 1000 tokens |
-| Reasoning Tokens | POINTS | 240 | 1000 tokens |
-| Search Queries | USD | 0.012 | 1 query |
-| Search Queries | POINTS | 400 | 1 query |
+| Service          | Currency | Amount | Per         |
+| ---------------- | -------- | ------ | ----------- |
+| Input Tokens     | USD      | 0.0048 | 1000 tokens |
+| Input Tokens     | POINTS   | 160    | 1000 tokens |
+| Output Tokens    | USD      | 0.019  | 1000 tokens |
+| Output Tokens    | POINTS   | 640    | 1000 tokens |
+| Citation Tokens  | USD      | 0.0048 | 1000 tokens |
+| Citation Tokens  | POINTS   | 160    | 1000 tokens |
+| Reasoning Tokens | USD      | 0.0073 | 1000 tokens |
+| Reasoning Tokens | POINTS   | 240    | 1000 tokens |
+| Search Queries   | USD      | 0.012  | 1 query     |
+| Search Queries   | POINTS   | 400    | 1 query     |
 
 **Last Checked:** 2026-11-04T16:49:29.491208
-
 
 ## Bot Information
 
@@ -48,7 +47,6 @@ This bot supports optional parameters for additional customization.
 
 **Extra:** Powered by a server managed by @empiriolabsai. Learn more
 
-
 ## Architecture
 
 **Input Modalities:** text
@@ -56,7 +54,6 @@ This bot supports optional parameters for additional customization.
 **Output Modalities:** text
 
 **Modality:** text->text
-
 
 ## Technical Details
 

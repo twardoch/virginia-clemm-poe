@@ -12,19 +12,18 @@ this_file: src_docs/md/models/omnihuman.md
 
 ### Website Pricing
 
-| Type | Cost |
-|------|------|
+| Type             | Cost                         |
+| ---------------- | ---------------------------- |
 | Video Generation | 4667 points ($0.14) / second |
 
 All parsed rates (both currencies):
 
-| Service | Currency | Amount | Per |
-|---|---|---|---|
-| Video Generation | USD | 0.14 | 1 second |
-| Video Generation | POINTS | 4667 | 1 second |
+| Service          | Currency | Amount | Per      |
+| ---------------- | -------- | ------ | -------- |
+| Video Generation | USD      | 0.14   | 1 second |
+| Video Generation | POINTS   | 4667   | 1 second |
 
 **Last Checked:** 2026-11-04T16:48:10.527768
-
 
 ## Bot Information
 
@@ -34,7 +33,6 @@ All parsed rates (both currencies):
 
 **Extra:** Powered by a server managed by @Bytedance. Learn more
 
-
 ## Architecture
 
 **Input Modalities:** text
@@ -42,7 +40,6 @@ All parsed rates (both currencies):
 **Output Modalities:** video
 
 **Modality:** text->video
-
 
 ## Technical Details
 

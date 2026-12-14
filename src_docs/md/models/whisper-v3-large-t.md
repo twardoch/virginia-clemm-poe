@@ -12,25 +12,24 @@ this_file: src_docs/md/models/whisper-v3-large-t.md
 
 ### API Pricing (USD)
 
-| Type | Cost |
-|------|------|
+| Type    | Cost            |
+| ------- | --------------- |
 | Request | $0.0030/request |
 
 ### Website Pricing
 
-| Type | Cost |
-|------|------|
+| Type       | Cost               |
+| ---------- | ------------------ |
 | Total Cost | 100 points/message |
 
 All parsed rates (both currencies):
 
-| Service | Currency | Amount | Per |
-|---|---|---|---|
-| Total cost | USD | 0.0030 | 1 message |
-| Total cost | POINTS | 100 | 1 message |
+| Service    | Currency | Amount | Per       |
+| ---------- | -------- | ------ | --------- |
+| Total cost | USD      | 0.0030 | 1 message |
+| Total cost | POINTS   | 100    | 1 message |
 
 **Last Checked:** 2026-11-04T16:46:34.781599
-
 
 ## Bot Information
 
@@ -40,7 +39,6 @@ All parsed rates (both currencies):
 
 **Extra:** Powered by a server managed by @togetherai. Learn more
 
-
 ## Architecture
 
 **Input Modalities:** text, audio
@@ -48,7 +46,6 @@ All parsed rates (both currencies):
 **Output Modalities:** audio
 
 **Modality:** text,audio->audio
-
 
 ## Technical Details
 

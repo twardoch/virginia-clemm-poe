@@ -12,29 +12,28 @@ this_file: src_docs/md/models/muse-wonder-1.0.md
 
 ### API Pricing (USD)
 
-| Type | Cost |
-|------|------|
-| Prompt | $0.0000040404/token |
-| Completion | $0.000020202/token |
+| Type       | Cost                |
+| ---------- | ------------------- |
+| Prompt     | $0.0000040404/token |
+| Completion | $0.000020202/token  |
 
 ### Website Pricing
 
-| Type | Cost |
-|------|------|
-| Input Text | 134 points/1k tokens |
+| Type          | Cost                                    |
+| ------------- | --------------------------------------- |
+| Input Text    | 134 points/1k tokens                    |
 | Output (Text) | $20.20/1M tokens · 667 points/1k tokens |
 
 All parsed rates (both currencies):
 
-| Service | Currency | Amount | Per |
-|---|---|---|---|
-| Input | USD | 4.04 | 1000000 tokens |
-| Input | POINTS | 134 | 1000 tokens |
-| Output (text) | USD | 20.20 | 1000000 tokens |
-| Output (text) | POINTS | 667 | 1000 tokens |
+| Service       | Currency | Amount | Per            |
+| ------------- | -------- | ------ | -------------- |
+| Input         | USD      | 4.04   | 1000000 tokens |
+| Input         | POINTS   | 134    | 1000 tokens    |
+| Output (text) | USD      | 20.20  | 1000000 tokens |
+| Output (text) | POINTS   | 667    | 1000 tokens    |
 
 **Last Checked:** 2026-11-04T16:45:17.535902
-
 
 ## Bot Information
 
@@ -44,7 +43,6 @@ All parsed rates (both currencies):
 
 **Extra:** Powered by a server managed by @meta. Learn more
 
-
 ## Architecture
 
 **Input Modalities:** text, image
@@ -52,7 +50,6 @@ All parsed rates (both currencies):
 **Output Modalities:** text
 
 **Modality:** text,image->text
-
 
 ## Technical Details
 

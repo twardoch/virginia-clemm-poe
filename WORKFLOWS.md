@@ -5,12 +5,12 @@ Step-by-step workflows for common Virginia Clemm Poe use cases. Each includes co
 ## Table of Contents
 
 1. [First-Time Setup](#first-time-setup)
-2. [Regular Maintenance](#regular-maintenance)
-3. [Data Discovery Workflows](#data-discovery-workflows)
-4. [CI/CD Integration](#cicd-integration)
-5. [Automation Scripts](#automation-scripts)
-6. [Troubleshooting Common Issues](#troubleshooting-common-issues)
-7. [Performance Optimization](#performance-optimization)
+1. [Regular Maintenance](#regular-maintenance)
+1. [Data Discovery Workflows](#data-discovery-workflows)
+1. [CI/CD Integration](#cicd-integration)
+1. [Automation Scripts](#automation-scripts)
+1. [Troubleshooting Common Issues](#troubleshooting-common-issues)
+1. [Performance Optimization](#performance-optimization)
 
 ## First-Time Setup
 
@@ -37,6 +37,7 @@ virginia-clemm-poe doctor
 ```
 
 Expected output:
+
 ```
 Virginia Clemm Poe Doctor
 
@@ -55,9 +56,9 @@ Browser:
 ### Step 3: Get Your Poe API Key
 
 1. Visit https://poe.com/api_key
-2. Log in to your Poe account
-3. Copy your API key
-4. Set it as an environment variable:
+1. Log in to your Poe account
+1. Copy your API key
+1. Set it as an environment variable:
 
 ```bash
 # Temporary (current session only)
@@ -76,6 +77,7 @@ virginia-clemm-poe setup
 ```
 
 Expected output:
+
 ```
 Setting up browser for Virginia Clemm Poe...
 ✓ Chrome is available!
@@ -96,6 +98,7 @@ virginia-clemm-poe update --verbose
 ```
 
 Expected progress:
+
 ```
 Updating all data (bot info + pricing)...
 Fetching models from Poe API...
@@ -578,12 +581,12 @@ asyncio.run(analyze_models_parallel())
 ## Best Practices
 
 1. **Check status before updates**: Run `virginia-clemm-poe status` to avoid unnecessary updates
-2. **Use selective updates**: Use `--pricing` or `--info` flags for faster partial updates
-3. **Monitor cache performance**: Regular `cache --stats` checks ensure optimal performance
-4. **Automate maintenance**: Set up weekly cron jobs or CI pipelines for data freshness
-5. **Handle errors gracefully**: Always check for None values in pricing and bot_info fields
-6. **Batch operations**: Process models in batches for memory efficiency
-7. **Use verbose mode for debugging**: Add `--verbose` when troubleshooting issues
+1. **Use selective updates**: Use `--pricing` or `--info` flags for faster partial updates
+1. **Monitor cache performance**: Regular `cache --stats` checks ensure optimal performance
+1. **Automate maintenance**: Set up weekly cron jobs or CI pipelines for data freshness
+1. **Handle errors gracefully**: Always check for None values in pricing and bot_info fields
+1. **Batch operations**: Process models in batches for memory efficiency
+1. **Use verbose mode for debugging**: Add `--verbose` when troubleshooting issues
 
 ## Next Steps
 

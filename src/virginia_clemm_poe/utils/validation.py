@@ -21,10 +21,7 @@ def get_bot_schema() -> dict[str, Any]:
         "type": "object",
         "required": ["object", "data"],
         "properties": {
-            "object": {
-                "type": "string",
-                "const": "list"
-            },
+            "object": {"type": "string", "const": "list"},
             "data": {
                 "type": "array",
                 "items": {
@@ -42,18 +39,10 @@ def get_bot_schema() -> dict[str, Any]:
                             "type": "object",
                             "required": ["input_modalities", "output_modalities", "modality"],
                             "properties": {
-                                "input_modalities": {
-                                    "type": "array",
-                                    "items": {"type": "string"},
-                                    "minItems": 0
-                                },
-                                "output_modalities": {
-                                    "type": "array",
-                                    "items": {"type": "string"},
-                                    "minItems": 0
-                                },
-                                "modality": {"type": "string", "minLength": 1}
-                            }
+                                "input_modalities": {"type": "array", "items": {"type": "string"}, "minItems": 0},
+                                "output_modalities": {"type": "array", "items": {"type": "string"}, "minItems": 0},
+                                "modality": {"type": "string", "minLength": 1},
+                            },
                         },
                         "pricing": {
                             "type": ["object", "null"],
@@ -64,17 +53,14 @@ def get_bot_schema() -> dict[str, Any]:
                                         "prompt": {"type": ["string", "null"]},
                                         "completion": {"type": ["string", "null"]},
                                         "image": {"type": ["string", "null"]},
-                                        "request": {"type": ["string", "null"]}
-                                    }
+                                        "request": {"type": ["string", "null"]},
+                                    },
                                 },
                                 "scraped": {
                                     "type": ["object", "null"],
-                                    "properties": {
-                                        "checked_at": {"type": "string"},
-                                        "details": {"type": "object"}
-                                    }
-                                }
-                            }
+                                    "properties": {"checked_at": {"type": "string"}, "details": {"type": "object"}},
+                                },
+                            },
                         },
                         "api_last_updated": {"type": ["string", "null"]},
                         "vendor_profile": {"type": ["string", "null"]},
@@ -84,13 +70,13 @@ def get_bot_schema() -> dict[str, Any]:
                             "properties": {
                                 "creator": {"type": ["string", "null"]},
                                 "description": {"type": ["string", "null"]},
-                                "description_extra": {"type": ["string", "null"]}
-                            }
-                        }
-                    }
-                }
-            }
-        }
+                                "description_extra": {"type": ["string", "null"]},
+                            },
+                        },
+                    },
+                },
+            },
+        },
     }
 
 

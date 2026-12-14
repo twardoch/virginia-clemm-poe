@@ -12,29 +12,28 @@ this_file: src_docs/md/models/mistral-medium.md
 
 ### API Pricing (USD)
 
-| Type | Cost |
-|------|------|
-| Prompt | $0.0000027273/token |
+| Type       | Cost                |
+| ---------- | ------------------- |
+| Prompt     | $0.0000027273/token |
 | Completion | $0.0000081818/token |
 
 ### Website Pricing
 
-| Type | Cost |
-|------|------|
-| Input Text | 90 points/1k tokens |
+| Type          | Cost                                   |
+| ------------- | -------------------------------------- |
+| Input Text    | 90 points/1k tokens                    |
 | Output (Text) | $8.18/1M tokens · 270 points/1k tokens |
 
 All parsed rates (both currencies):
 
-| Service | Currency | Amount | Per |
-|---|---|---|---|
-| Input (text) | USD | 2.73 | 1000000 tokens |
-| Input (text) | POINTS | 90 | 1000 tokens |
-| Output (text) | USD | 8.18 | 1000000 tokens |
-| Output (text) | POINTS | 270 | 1000 tokens |
+| Service       | Currency | Amount | Per            |
+| ------------- | -------- | ------ | -------------- |
+| Input (text)  | USD      | 2.73   | 1000000 tokens |
+| Input (text)  | POINTS   | 90     | 1000 tokens    |
+| Output (text) | USD      | 8.18   | 1000000 tokens |
+| Output (text) | POINTS   | 270    | 1000 tokens    |
 
 **Last Checked:** 2026-11-04T16:43:39.409680
-
 
 ## Bot Information
 
@@ -44,7 +43,6 @@ All parsed rates (both currencies):
 
 **Extra:** Powered by Mistral. Learn more
 
-
 ## Architecture
 
 **Input Modalities:** text, image
@@ -52,7 +50,6 @@ All parsed rates (both currencies):
 **Output Modalities:** text
 
 **Modality:** text,image->text
-
 
 ## Technical Details
 

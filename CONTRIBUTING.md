@@ -29,7 +29,7 @@ Be respectful and professional. We welcome contributions from developers of all 
 ### Fork and Clone
 
 1. Fork the repository on GitHub
-2. Clone your fork locally:
+1. Clone your fork locally:
    ```bash
    git clone https://github.com/your-username/virginia-clemm-poe.git
    cd virginia-clemm-poe
@@ -40,11 +40,13 @@ Be respectful and professional. We welcome contributions from developers of all 
 ### Environment Setup
 
 1. Install dependencies using `uv`:
+
    ```bash
    uv sync
    ```
 
-2. Set environment variables:
+1. Set environment variables:
+
    ```bash
    export POE_API_KEY=your_poe_api_key_here
    ```
@@ -77,22 +79,26 @@ Follow standard Python practices:
 ### Code Quality Requirements
 
 #### Docstrings
+
 - All public functions, classes, and methods require docstrings
 - Include purpose, parameters, return values, and examples
 - Document complex logic clearly
 
 #### Error Handling
+
 - Use exception chaining with `raise ... from e`
 - Implement graceful fallbacks
 - Provide clear error messages with context
 
 #### Function Design
+
 - Keep functions under 50 lines when possible
 - Use the Extract Method pattern for complex operations
 - Follow Single Responsibility Principle
 - Avoid repetition with DRY principle
 
 #### Variable Naming
+
 - Use descriptive names: `collection_data` instead of `data`
 - Avoid single-letter variables: `model` instead of `m`
 - Use constants for magic numbers
@@ -100,12 +106,14 @@ Follow standard Python practices:
 ### File Organization
 
 #### File Path Tracking
+
 - Every source file must include a `this_file` comment near the top:
   ```python
   # this_file: src/virginia_clemm_poe/module_name.py
   ```
 
 #### Module Structure
+
 ```
 src/virginia_clemm_poe/
 ├── __main__.py          # CLI entry point
@@ -168,37 +176,43 @@ def test_search_bots_returns_matching_results():
 ### Before Submitting
 
 1. **Code Quality**: Run linting and formatting:
+
    ```bash
    uvx ruff check --fix src/
    uvx ruff format src/
    uvx mypy src/
    ```
 
-2. **Tests**: Ensure all tests pass:
+1. **Tests**: Ensure all tests pass:
+
    ```bash
    python -m pytest
    ```
 
-3. **Documentation**: Update relevant documentation files
+1. **Documentation**: Update relevant documentation files
 
 ### Pull Request Guidelines
 
 1. **Title**: Use clear, descriptive titles
+
    - ✅ "Add comprehensive docstrings for complex parsing logic"
    - ❌ "Fix stuff"
 
-2. **Description**: Include:
+1. **Description**: Include:
+
    - Summary of changes
-   - Motivation for the change  
+   - Motivation for the change
    - Any breaking changes
    - Test coverage notes
 
-3. **Commits**: 
+1. **Commits**:
+
    - Use meaningful commit messages
    - Keep commits atomic and focused
    - Squash related commits before submitting
 
-4. **Size**: Keep PRs focused and reasonably sized
+1. **Size**: Keep PRs focused and reasonably sized
+
    - Prefer multiple small PRs over one large PR
    - Split unrelated changes into separate PRs
 
@@ -214,6 +228,7 @@ def test_search_bots_returns_matching_results():
 ### Bug Reports
 
 Include:
+
 - Clear description of the issue
 - Steps to reproduce
 - Expected vs actual behavior
@@ -223,6 +238,7 @@ Include:
 ### Feature Requests
 
 Include:
+
 - Clear description of the desired functionality
 - Use cases and motivation
 - Potential implementation approach
@@ -231,6 +247,7 @@ Include:
 ### Labels
 
 Use appropriate labels:
+
 - `bug` - Something isn't working
 - `enhancement` - New feature or improvement
 - `documentation` - Documentation improvements

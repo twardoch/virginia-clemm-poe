@@ -12,33 +12,32 @@ this_file: src_docs/md/models/nano-banana-2.1.md
 
 ### API Pricing (USD)
 
-| Type | Cost |
-|------|------|
-| Prompt | $0.0000015152/token |
+| Type       | Cost                |
+| ---------- | ------------------- |
+| Prompt     | $0.0000015152/token |
 | Completion | $0.0000075758/token |
-| Image | $0.000030303/image |
+| Image      | $0.000030303/image  |
 
 ### Website Pricing
 
-| Type | Cost |
-|------|------|
-| Input Text | 50 points/1k tokens |
-| Output (Text) | $7.58/1M tokens · 250 points/1k tokens |
+| Type           | Cost                                     |
+| -------------- | ---------------------------------------- |
+| Input Text     | 50 points/1k tokens                      |
+| Output (Text)  | $7.58/1M tokens · 250 points/1k tokens   |
 | Output (Image) | $30.30/1M tokens · 1000 points/1k tokens |
 
 All parsed rates (both currencies):
 
-| Service | Currency | Amount | Per |
-|---|---|---|---|
-| Input | USD | 1.52 | 1000000 tokens |
-| Input | POINTS | 50 | 1000 tokens |
-| Output (text) | USD | 7.58 | 1000000 tokens |
-| Output (text) | POINTS | 250 | 1000 tokens |
-| Output (image) | USD | 30.30 | 1000000 tokens |
-| Output (image) | POINTS | 1000 | 1000 tokens |
+| Service        | Currency | Amount | Per            |
+| -------------- | -------- | ------ | -------------- |
+| Input          | USD      | 1.52   | 1000000 tokens |
+| Input          | POINTS   | 50     | 1000 tokens    |
+| Output (text)  | USD      | 7.58   | 1000000 tokens |
+| Output (text)  | POINTS   | 250    | 1000 tokens    |
+| Output (image) | USD      | 30.30  | 1000000 tokens |
+| Output (image) | POINTS   | 1000   | 1000 tokens    |
 
 **Last Checked:** 2026-11-04T16:45:29.205784
-
 
 ## Bot Information
 
@@ -48,7 +47,6 @@ All parsed rates (both currencies):
 
 **Extra:** Powered by a server managed by @google. Learn more
 
-
 ## Architecture
 
 **Input Modalities:** text, image
@@ -56,7 +54,6 @@ All parsed rates (both currencies):
 **Output Modalities:** text, image
 
 **Modality:** text,image->text,image
-
 
 ## Technical Details
 

@@ -13,23 +13,22 @@ this_file: src_docs/md/models/mistral-small-3.1.md
 ### API Pricing (USD)
 
 | Type | Cost |
-|------|------|
+| ---- | ---- |
 
 ### Website Pricing
 
-| Type | Cost |
-|------|------|
+| Type        | Cost              |
+| ----------- | ----------------- |
 | Bot Message | 67 points/message |
 
 All parsed rates (both currencies):
 
-| Service | Currency | Amount | Per |
-|---|---|---|---|
-| Bot message | USD | 0.0020 | 1 message |
-| Bot message | POINTS | 67 | 1 message |
+| Service     | Currency | Amount | Per       |
+| ----------- | -------- | ------ | --------- |
+| Bot message | USD      | 0.0020 | 1 message |
+| Bot message | POINTS   | 67     | 1 message |
 
 **Last Checked:** 2026-11-04T16:44:07.466460
-
 
 ## Bot Information
 
@@ -39,7 +38,6 @@ All parsed rates (both currencies):
 
 **Extra:** Powered by a server managed by @empiriolabsai. Learn more
 
-
 ## Architecture
 
 **Input Modalities:** text, image
@@ -47,7 +45,6 @@ All parsed rates (both currencies):
 **Output Modalities:** text
 
 **Modality:** text,image->text
-
 
 ## Technical Details
 

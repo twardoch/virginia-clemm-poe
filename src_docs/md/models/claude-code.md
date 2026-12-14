@@ -12,12 +12,11 @@ this_file: src_docs/md/models/claude-code.md
 
 **Creator:** @poe_tools
 
-**Description:** A powerful assistant that can read, write, and analyze files across many formats.  It can also delegate to other Poe bots to handle complex, multi-step tasks.
+**Description:** A powerful assistant that can read, write, and analyze files across many formats. It can also delegate to other Poe bots to handle complex, multi-step tasks.
 
 Built on the Claude Agent SDK from Anthropic.
 
 **Extra:** Runs inside Poe's protected environment. Learn more
-
 
 ## Architecture
 
@@ -26,7 +25,6 @@ Built on the Claude Agent SDK from Anthropic.
 **Output Modalities:** text
 
 **Modality:** text->text
-
 
 ## Technical Details
 

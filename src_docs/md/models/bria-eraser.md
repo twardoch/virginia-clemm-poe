@@ -12,19 +12,18 @@ this_file: src_docs/md/models/bria-eraser.md
 
 ### Website Pricing
 
-| Type | Cost |
-|------|------|
+| Type         | Cost                           |
+| ------------ | ------------------------------ |
 | Image Output | 1334 points ($0.040) / message |
 
 All parsed rates (both currencies):
 
-| Service | Currency | Amount | Per |
-|---|---|---|---|
-| Image Output | USD | 0.040 | 1 message |
-| Image Output | POINTS | 1334 | 1 message |
+| Service      | Currency | Amount | Per       |
+| ------------ | -------- | ------ | --------- |
+| Image Output | USD      | 0.040  | 1 message |
+| Image Output | POINTS   | 1334   | 1 message |
 
 **Last Checked:** 2026-11-04T16:52:26.899426
-
 
 ## Bot Information
 
@@ -34,7 +33,6 @@ All parsed rates (both currencies):
 
 **Extra:** Powered by a server managed by @fal. Learn more
 
-
 ## Architecture
 
 **Input Modalities:** text
@@ -42,7 +40,6 @@ All parsed rates (both currencies):
 **Output Modalities:** image
 
 **Modality:** text->image
-
 
 ## Technical Details
 

@@ -12,19 +12,18 @@ this_file: src_docs/md/models/seedream-3.0.md
 
 ### Website Pricing
 
-| Type | Cost |
-|------|------|
+| Type         | Cost                           |
+| ------------ | ------------------------------ |
 | Image Output | 1000 points ($0.030) / message |
 
 All parsed rates (both currencies):
 
-| Service | Currency | Amount | Per |
-|---|---|---|---|
-| Image Output | USD | 0.030 | 1 message |
-| Image Output | POINTS | 1000 | 1 message |
+| Service      | Currency | Amount | Per       |
+| ------------ | -------- | ------ | --------- |
+| Image Output | USD      | 0.030  | 1 message |
+| Image Output | POINTS   | 1000   | 1 message |
 
 **Last Checked:** 2026-11-04T16:45:03.031573
-
 
 ## Bot Information
 
@@ -36,7 +35,6 @@ This bot supports optional parameters for additional customization.
 
 **Extra:** Powered by a server managed by @Bytedance. Learn more
 
-
 ## Architecture
 
 **Input Modalities:** text
@@ -44,7 +42,6 @@ This bot supports optional parameters for additional customization.
 **Output Modalities:** image
 
 **Modality:** text->image
-
 
 ## Technical Details
 

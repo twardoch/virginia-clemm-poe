@@ -12,22 +12,21 @@ this_file: src_docs/md/models/minimax-h3-el.md
 
 ### Website Pricing
 
-| Type | Cost |
-|------|------|
+| Type | Cost                      |
+| ---- | ------------------------- |
 | 768P | $0.18/sec · 6,000 pts/sec |
-| 2K | $0.26/sec · 8,667 pts/sec |
+| 2K   | $0.26/sec · 8,667 pts/sec |
 
 All parsed rates (both currencies):
 
-| Service | Currency | Amount | Per |
-|---|---|---|---|
-| 768p | USD | 0.18 | 1 second |
-| 768p | POINTS | 6000 | 1 second |
-| 2K | USD | 0.26 | 1 second |
-| 2K | POINTS | 8667 | 1 second |
+| Service | Currency | Amount | Per      |
+| ------- | -------- | ------ | -------- |
+| 768p    | USD      | 0.18   | 1 second |
+| 768p    | POINTS   | 6000   | 1 second |
+| 2K      | USD      | 0.26   | 1 second |
+| 2K      | POINTS   | 8667   | 1 second |
 
 **Last Checked:** 2026-11-04T16:50:34.678243
-
 
 ## Bot Information
 
@@ -36,6 +35,7 @@ All parsed rates (both currencies):
 **Description:** MiniMax H3 is a multimodal video generation model that produces 4 to 15 second clips at 768p or 2K, 24 fps, each with a native stereo audio track. It supports Text-to-Video, Image-to-Video, First/Last Frame, and Reference-to-Video, auto-detected from your attachments or set manually.
 
 Input Limits & Requirements
+
 - Prompt: up to 7,000 characters. Can describe action, camera work, dialogue, sound effects, and on-screen text
 - Images: JPEG, PNG, WEBP, or HEIC. 256 to 5760px per side, aspect ratio within 1:2.5-2.5:1, max 30MB each
 - Videos: MP4, MOV, MKV, or WEBM. 2 to 15 seconds each, max 50MB each
@@ -47,7 +47,6 @@ This bot supports optional parameters for additional customization.
 
 **Extra:** Powered by a server managed by @empiriolabsai. Learn more
 
-
 ## Architecture
 
 **Input Modalities:** text
@@ -55,7 +54,6 @@ This bot supports optional parameters for additional customization.
 **Output Modalities:** text, video
 
 **Modality:** text->text+video
-
 
 ## Technical Details
 

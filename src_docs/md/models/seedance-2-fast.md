@@ -12,19 +12,18 @@ this_file: src_docs/md/models/seedance-2-fast.md
 
 ### Website Pricing
 
-| Type | Cost |
-|------|------|
+| Type         | Cost                                  |
+| ------------ | ------------------------------------- |
 | Video Output | 374 points ($0.011) / 1k video tokens |
 
 All parsed rates (both currencies):
 
-| Service | Currency | Amount | Per |
-|---|---|---|---|
-| Video Output | USD | 0.011 | 1000 tokens |
-| Video Output | POINTS | 374 | 1000 tokens |
+| Service      | Currency | Amount | Per         |
+| ------------ | -------- | ------ | ----------- |
+| Video Output | USD      | 0.011  | 1000 tokens |
+| Video Output | POINTS   | 374    | 1000 tokens |
 
 **Last Checked:** 2026-11-04T16:41:09.808455
-
 
 ## Bot Information
 
@@ -32,10 +31,9 @@ All parsed rates (both currencies):
 
 **Description:** Seedance 2.0 Fast supports the text and image inputs but is optimized for speed, making it ideal for rapid iteration, quick concept testing, and high‑volume creative workflows.
 
-Cost estimate - $0.115 per second (10300 tokens per second) at 480p, $0.24752 per second (22100 tokens per second) at 720p, at a rate of $0.0112  per 1000 tokens.
+Cost estimate - $0.115 per second (10300 tokens per second) at 480p, $0.24752 per second (22100 tokens per second) at 720p, at a rate of $0.0112 per 1000 tokens.
 
 **Extra:** Powered by a server managed by @Bytedance. Learn more
-
 
 ## Architecture
 
@@ -44,7 +42,6 @@ Cost estimate - $0.115 per second (10300 tokens per second) at 480p, $0.24752 pe
 **Output Modalities:** video
 
 **Modality:** text->video
-
 
 ## Technical Details
 

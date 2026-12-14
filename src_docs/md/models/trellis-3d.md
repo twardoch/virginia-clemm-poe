@@ -12,19 +12,18 @@ this_file: src_docs/md/models/trellis-3d.md
 
 ### Website Pricing
 
-| Type | Cost |
-|------|------|
+| Type      | Cost                          |
+| --------- | ----------------------------- |
 | 3D Output | 567 points ($0.017) / message |
 
 All parsed rates (both currencies):
 
-| Service | Currency | Amount | Per |
-|---|---|---|---|
-| 3D Output | USD | 0.017 | 1 message |
-| 3D Output | POINTS | 567 | 1 message |
+| Service   | Currency | Amount | Per       |
+| --------- | -------- | ------ | --------- |
+| 3D Output | USD      | 0.017  | 1 message |
+| 3D Output | POINTS   | 567    | 1 message |
 
 **Last Checked:** 2026-11-04T16:48:35.160126
-
 
 ## Bot Information
 
@@ -34,7 +33,6 @@ All parsed rates (both currencies):
 
 **Extra:** Powered by a server managed by @fal. Learn more
 
-
 ## Architecture
 
 **Input Modalities:** text
@@ -42,7 +40,6 @@ All parsed rates (both currencies):
 **Output Modalities:** image
 
 **Modality:** text->image
-
 
 ## Technical Details
 

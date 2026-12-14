@@ -12,36 +12,34 @@ this_file: src_docs/md/models/llama-3.1-8b-di.md
 
 ### API Pricing (USD)
 
-| Type | Cost |
-|------|------|
+| Type    | Cost             |
+| ------- | ---------------- |
 | Request | $0.00030/request |
 
 ### Website Pricing
 
-| Type | Cost |
-|------|------|
+| Type       | Cost              |
+| ---------- | ----------------- |
 | Total Cost | 10 points/message |
 
 All parsed rates (both currencies):
 
-| Service | Currency | Amount | Per |
-|---|---|---|---|
-| Total cost | USD | 0.00030 | 1 message |
-| Total cost | POINTS | 10 | 1 message |
+| Service    | Currency | Amount  | Per       |
+| ---------- | -------- | ------- | --------- |
+| Total cost | USD      | 0.00030 | 1 message |
+| Total cost | POINTS   | 10      | 1 message |
 
 **Last Checked:** 2026-11-04T16:49:01.645047
-
 
 ## Bot Information
 
 **Creator:** @deepinfra
 
-**Description:** The smallest and fastest model from Meta's Llama 3.1 family. This open-source language model excels in multilingual dialogue, outperforming numerous industry benchmarks for both closed and open-source conversational AI systems.  All data you submit to this bot is governed by the Poe privacy policy and is only sent to DeepInfra, a US-based company.
+**Description:** The smallest and fastest model from Meta's Llama 3.1 family. This open-source language model excels in multilingual dialogue, outperforming numerous industry benchmarks for both closed and open-source conversational AI systems. All data you submit to this bot is governed by the Poe privacy policy and is only sent to DeepInfra, a US-based company.
 
 Input token limit 128k, output token limit 8k. Quantization: FP16 (official).
 
 **Extra:** Powered by a server managed by @deepinfra. Learn more
-
 
 ## Architecture
 
@@ -50,7 +48,6 @@ Input token limit 128k, output token limit 8k. Quantization: FP16 (official).
 **Output Modalities:** text
 
 **Modality:** text->text
-
 
 ## Technical Details
 

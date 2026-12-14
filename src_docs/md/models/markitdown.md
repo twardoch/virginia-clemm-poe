@@ -12,19 +12,18 @@ this_file: src_docs/md/models/markitdown.md
 
 ### Website Pricing
 
-| Type | Cost |
-|------|------|
+| Type                | Cost                                  |
+| ------------------- | ------------------------------------- |
 | Markdown Conversion | 100 ($0.0030) per Markdown conversion |
 
 All parsed rates (both currencies):
 
-| Service | Currency | Amount | Per |
-|---|---|---|---|
-| Markdown conversion | USD | 0.0030 | 1 markdown conversion |
-| Markdown conversion | POINTS | 100 | 1 markdown conversion |
+| Service             | Currency | Amount | Per                   |
+| ------------------- | -------- | ------ | --------------------- |
+| Markdown conversion | USD      | 0.0030 | 1 markdown conversion |
+| Markdown conversion | POINTS   | 100    | 1 markdown conversion |
 
 **Last Checked:** 2026-11-04T16:49:47.222394
-
 
 ## Bot Information
 
@@ -34,7 +33,6 @@ All parsed rates (both currencies):
 
 **Extra:** Powered by a server managed by @opentools. Learn more
 
-
 ## Architecture
 
 **Input Modalities:** text
@@ -42,7 +40,6 @@ All parsed rates (both currencies):
 **Output Modalities:** text
 
 **Modality:** text->text
-
 
 ## Technical Details
 

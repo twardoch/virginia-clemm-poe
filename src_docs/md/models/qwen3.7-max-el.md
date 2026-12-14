@@ -12,32 +12,31 @@ this_file: src_docs/md/models/qwen3.7-max-el.md
 
 ### API Pricing (USD)
 
-| Type | Cost |
-|------|------|
-| Prompt | $0.0000025253/token |
+| Type       | Cost                |
+| ---------- | ------------------- |
+| Prompt     | $0.0000025253/token |
 | Completion | $0.0000075758/token |
 
 ### Website Pricing
 
-| Type | Cost |
-|------|------|
-| Input Text | 84 points/1k tokens |
-| Bot Message | 134 points/message |
+| Type          | Cost                                   |
+| ------------- | -------------------------------------- |
+| Input Text    | 84 points/1k tokens                    |
+| Bot Message   | 134 points/message                     |
 | Output (Text) | $7.58/1M tokens · 250 points/1k tokens |
 
 All parsed rates (both currencies):
 
-| Service | Currency | Amount | Per |
-|---|---|---|---|
-| Input (text) | USD | 2.53 | 1000000 tokens |
-| Input (text) | POINTS | 84 | 1000 tokens |
-| Output (text) | USD | 7.58 | 1000000 tokens |
-| Output (text) | POINTS | 250 | 1000 tokens |
-| Bot message | USD | 0.0041 | 1 message |
-| Bot message | POINTS | 134 | 1 message |
+| Service       | Currency | Amount | Per            |
+| ------------- | -------- | ------ | -------------- |
+| Input (text)  | USD      | 2.53   | 1000000 tokens |
+| Input (text)  | POINTS   | 84     | 1000 tokens    |
+| Output (text) | USD      | 7.58   | 1000000 tokens |
+| Output (text) | POINTS   | 250    | 1000 tokens    |
+| Bot message   | USD      | 0.0041 | 1 message      |
+| Bot message   | POINTS   | 134    | 1 message      |
 
 **Last Checked:** 2026-11-04T16:50:39.307977
-
 
 ## Bot Information
 
@@ -47,13 +46,13 @@ All parsed rates (both currencies):
 This model is served by Alibaba Cloud Int. from Singapore.
 
 Notes:
+
 - Context Window: 1,000,000
 - Text only input
 
 This bot supports optional parameters for additional customization.
 
 **Extra:** Powered by a server managed by @empiriolabsai. Learn more
-
 
 ## Architecture
 
@@ -62,7 +61,6 @@ This bot supports optional parameters for additional customization.
 **Output Modalities:** text
 
 **Modality:** text->text
-
 
 ## Technical Details
 

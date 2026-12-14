@@ -22,11 +22,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   handles: 14 additions, 33 unavailable/private removals and two duplicate aliases.
   Record fresh numeric website prices for 456 bots; review the remaining 15
   missing numeric rates. Rebuild all canonical model pages and site data.
+
 - Package explicit discovery exceptions, including G5-LM, Qwen3.8-27B and two
   still-public MiMo bots. Use hydrated canonical handles for profile display names.
+
 - Prefer complete public Markdown rate cards over partial HTML tables, preserving
   USD prices, video durations and variable-call lower bounds. Keep account points
   out of rates and use neutral wording when numeric pricing is absent.
+
 - Verification: 236 Python and 18 JavaScript tests pass; vendor coverage 100%.
   Strict MkDocs, full package/site rate parity, real scraper smoke and rendered
   catalogue checks pass. Global coverage remains below its existing gate:
@@ -43,10 +46,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   the homepage and model catalogue. Derive freshness from saved API/pricing
   observations so rebuilding the website never invents a new update date.
 
-
 - Correct six case-only generated model-page paths in Git so all current model
   IDs resolve on case-sensitive website hosting.
-
 
 ## [1.0.38] — 2026-10-22
 
@@ -59,7 +60,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Restore the native search UI using MaterialX's namespaced search plugin and
   verify catalogue counts against the current data instead of a fixed 501.
 
-
 ### Issue 340 — final verification scope (2026-10-22)
 
 - VCP340-5: Complete the user-selected live verification and direct review gate.
@@ -71,20 +71,20 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   added bots have prices. Temporary verification output preserves the original
   dataset; no site deployment or package publication is performed.
 
-
 - Final direct regression: PlaywrightAuthor 159 passed / 24 skipped; Poe 228
   passed. Seven new PlaywrightAuthor modules and five Poe integration modules
   pass targeted type checks. Pricing JavaScript tests pass; all 31 browser
   examples skip without their explicit live opt-in.
+
 - Full headless Poe verification saved 497 valid unique bot records: 476 scraped
   prices, 20 undisclosed rates and one rendering timeout. The three-bot headless
   sample updated two bots and repeated the timeout for `glm-5.3-zai`.
+
 - The user selected traditional headed fallback on sample failure, then commit
   and push. The fallback uses the complete headless catalogue as input to a
   normal incremental update, retrying its 21 entries without scraped prices.
   Full forced headed/headless parity and unmeasured provider/hardware coverage
   remain separate follow-up work; no universal browser/provider claim is made.
-
 
 ### Issue 340 — live signed-in compatibility (2026-10-22)
 
@@ -99,7 +99,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Issue 340 — verified Poe session integration (2026-10-22)
 
-- Expose engine/profile/mode settings and command flags with VCP_BROWSER_*
+- Expose engine/profile/mode settings and command flags with VCP_BROWSER\_\*
   environment defaults; unattended commands default to chrome/poe-primary/auto.
   Setup verifies or installs CfT without launching it. Missing session-capable
   PlaywrightAuthor reports ENGINE_UNAVAILABLE; the paired checkout is required
@@ -149,6 +149,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   separate Hatch run fails the existing 85% total-coverage gate at 56.52%.
 
 ### Theme, point estimates and tiers — 2026-10-05
+
 - Switch to MaterialX with FontLab theme 2026 CDN assets and native project navigation/search without FontLab menu/footer.
 - Expand the catalogue to the right edge; replace empty model headings with compact links and hide its ToC.
 - Normalize saved rates to points per message/image, 1,000 total tokens, 4,000 characters, 1024×1024 image, or 10 seconds of video. Label USD conversion and media assumptions; preserve original observations and zeros.
@@ -157,6 +158,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Share estimates/tiers between pages, exported site JSON and the browser. Lock the build dependencies and verify desktop/mobile interactions.
 
 ### Pricing correction — 2026-10-05
+
 - Refreshed all 501 public rate cards; numeric website prices now cover 483 bots. The previous table displayed numeric prices for only 159.
 - Parse all tables, Markdown cards, explicit prose fees, USD/points pairs, decimal and scientific values, ranges, denominators, image quality matrices, and Poe milli-cent markers. Exclude discounts, obsolete prices, and promotional free allowances.
 - Default to cheapest-first numeric sorting, preserve zero prices, keep undisclosed prices last in both directions, and group currencies without inventing conversion rates.
@@ -165,6 +167,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Fix generated filename casing so model links work on case-sensitive deployments.
 
 ### Issue 330
+
 - Refreshed and rebuilt the published catalog: 501 unique bots, all 28 vendor profiles, and updated zero-point website rates for the 17 requested bots. Strict documentation build passes.
 - Corrected stale API-rate retention and escaped bot-description brackets in generated Markdown.
 - Added a packaged list of 28 curated vendor profiles and complete Created-list discovery during normal updates.
@@ -174,13 +177,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Validation: 159 regression tests pass; discovery coverage is 100%; live checks, package builds, and wheel resource checks pass. The existing overall 85% coverage gate remains unmet (53.61%).
 - Repaired stale regression test fixtures and isolated CLI unit tests from real browser/network activity; added missing Hatch test dependencies.
 
-
 ### Changed
+
 - Renamed public APIs, data classes, and CLI messaging from *model* to *bot* for consistency with Poe terminology, including renaming the persisted dataset to `poe_bots.json`.
 - `BotUpdater` now records an `api_last_updated` timestamp for every bot, processes updates starting with the stalest entries, removes bots missing from the Poe API, and persists progress after each bot update to avoid repeating work on subsequent runs.
 
 ### Quality Improvements
+
 - **Test Suite Status** (2025-10-15 19:00): Current test health assessment
+
   - ✅ 128 tests passing (89.5% pass rate)
   - ⚠️ 15 tests failing (mostly CLI and API-related)
   - Test coverage: 45.48% (target: 85%)
@@ -188,12 +193,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   - Core functionality confirmed working (imports, data loading, search)
 
 - **Code Quality Improvements** (2025-10-15): Phase 10.1 completed
+
   - ✅ Cleaned up commented-out code (ERA001 violations already resolved)
   - ✅ Preserved intentional conditional imports in utils/paths.py (soft dependency pattern)
   - ✅ Fixed bare except block in debug_login.py (E722 violation resolved)
   - All error handling now uses specific exception types
 
 ### Documentation
+
 - **Documentation Updates** (2025-10-15): Updated all documentation to reflect new JSON structure
   - ✅ Updated all references from `poe_models.json` to `poe_bots.json` across documentation
   - ✅ Updated Chapter 6 (Data Models) with new dual pricing structure example
@@ -203,6 +210,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   - ✅ Fixed all documentation file paths in installation, CLI, configuration, and troubleshooting guides
 
 ### Added
+
 - **Dual Pricing Model Support** (2025-10-15): Comprehensive refactoring to support new Poe API pricing format
   - ✅ **API Pricing Model**: Created `ApiPricing` model for dollar-based pricing with Decimal precision
     - Support for prompt, completion, image, and request pricing fields
@@ -232,13 +240,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
     - All tests passing with 100% coverage of new code
 
 ### Fixed
+
 - **Issue #302: Browser Error Dialogs** (2025-08-06): Fixed error dialogs appearing after balance checks
+
   - Added graceful browser shutdown with `wait_for_load_state('networkidle')` before closing pages
   - Implemented automatic dialog suppression handlers during page/context close operations
   - Improved cleanup sequence: close pages → close context → close browser with proper delays
   - Added 0.3-0.5 second delays for JavaScript cleanup to prevent async operation errors
 
 - **Issue #303: API Balance Retrieval** (2025-08-06): Fixed balance API returning null/empty data
+
   - Enhanced cookie extraction to capture m-b cookie (required for internal API access)
   - Implemented GraphQL method using SettingsPageQuery for most reliable balance retrieval
   - Fixed direct API endpoint with proper headers (Origin, Referer, Sec-Fetch headers)
@@ -247,6 +258,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   - Cookie validation now accepts either m-b (internal) or p-b (external) as valid
 
 - **PlaywrightAuthor API Compatibility** (2025-08-06): Updated to work with latest PlaywrightAuthor package
+
   - Fixed import errors from non-existent `get_browser` function
   - Updated `__main__.py` to use `Browser` class directly instead of deprecated `ensure_browser` function
   - Browser status checks now use the `Browser` context manager for proper validation (sync, not async)
@@ -257,6 +269,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   - Fixed API key validation to use correct endpoint (`/v1/models` not `/v2/models`)
 
 ### Added
+
 - **PlaywrightAuthor Session Reuse Integration** (2025-08-05): Optimized browser automation with Chrome for Testing
   - ✅ **Chrome for Testing Support**: Now exclusively uses Chrome for Testing via PlaywrightAuthor for reliable automation
   - ✅ **Session Reuse Workflow**: Implemented PlaywrightAuthor's `get_page()` method for maintaining authenticated sessions
@@ -275,12 +288,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   - **Benefits**: Faster scraping, better reliability, one-time authentication, avoids bot detection
 
 ### Improved
+
 - **Phase 4 Production Excellence Achieved** (Current Status - 2025-08-04): All core development phases completed
+
   - ✅ **Complete Phase 4 Success**: All code quality standards, documentation excellence, and advanced maintainability patterns implemented
   - ✅ **Enterprise-Grade Codebase**: Production-ready package with comprehensive automation, testing infrastructure, and documentation
   - ✅ **Ready for Next Phase**: With Phase 4 complete, package is prepared for advanced testing infrastructure and scalability enhancements
   - **Status**: Virginia Clemm Poe has successfully achieved enterprise-grade production readiness
+
 - **Phase 4.3 Advanced Code Standards Completed** (Session 6 - 2025-08-04): Enterprise-grade maintainability and code quality
+
   - ✅ **Function Decomposition Excellence**: Refactored 7 complex functions using Extract Method pattern for improved maintainability
     - `_scrape_model_info_uncached`: Reduced from 235 to 69 lines with comprehensive error handling workflow
     - `search` CLI method: Reduced from 173 to 34 lines with 6 helper methods for table creation and formatting
@@ -332,6 +349,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   - **Result**: Codebase now meets enterprise maintainability standards with comprehensive documentation and automated quality controls
 
 - **Documentation Excellence Completed** (Session 5 - 2025-01-04): Comprehensive user and developer documentation
+
   - ✅ **Enhanced CLI Help Text**: Added one-line summaries and "When to Use" sections to all commands
     - Improved main CLI docstring with Quick Start guide and Common Workflows
     - Added contextual guidance for command selection
@@ -360,6 +378,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   - **Result**: Users can integrate within 10 minutes, troubleshoot independently, and contribute confidently
 
 ### Added
+
 - **Documentation Files**: Comprehensive guides for users and developers
   - `WORKFLOWS.md` - Step-by-step guides for all common use cases
   - `ARCHITECTURE.md` - Technical architecture documentation
@@ -367,27 +386,31 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [1.1.0] - 2025-01-04
 
 ### Overview
+
 This major release completes Phase 4: Code Quality Standards, transforming virginia-clemm-poe into a production-ready, enterprise-grade package. The release delivers comprehensive performance optimizations achieving 50%+ speed improvements, enterprise reliability features ensuring zero hanging operations, and extensive code quality enhancements meeting modern Python 3.12+ standards.
 
 ### Key Achievements
+
 - **50%+ Faster Bulk Operations**: Browser connection pooling combined with intelligent caching
 - **80%+ Cache Hit Rate**: Dramatically reduces redundant API calls and web scraping operations
-- **<200MB Steady-State Memory**: Automatic memory management prevents resource exhaustion
+- **\<200MB Steady-State Memory**: Automatic memory management prevents resource exhaustion
 - **Zero Hanging Operations**: Comprehensive timeout protection with predictable failure modes
 - **Automatic Crash Recovery**: Browser failures recovered with intelligent exponential backoff
 - **100% Type Safety**: Full mypy validation with strict configuration across entire codebase
 - **Enterprise Code Standards**: Modern Python 3.12+ patterns with comprehensive documentation
 
 ### Fixed
+
 - **CRITICAL RESOLVED**: PyPI publishing failure due to local file dependency on playwrightauthor package
   - ✅ Updated pyproject.toml to use official PyPI `playwrightauthor>=1.0.6` package
-  - ✅ Removed entire `external/playwrightauthor` directory from codebase  
+  - ✅ Removed entire `external/playwrightauthor` directory from codebase
   - ✅ Verified all functionality works with PyPI version of playwrightauthor
   - ✅ Package now builds successfully and can be published to PyPI
   - ✅ Clean installation flow tested and confirmed working
   - **Impact**: Package can now be distributed publicly via `pip install virginia-clemm-poe`
 
 ### Improved
+
 - **Production-Grade Performance & Reliability** (Session 4 - 2025-01-04): Enterprise-grade performance optimization and resource management
   - ✅ **Comprehensive Timeout Handling**: Production-grade timeout management system
     - Created `utils/timeout.py` with comprehensive timeout utilities
@@ -405,7 +428,7 @@ This major release completes Phase 4: Code Quality Standards, transforming virgi
     - Integrated memory monitoring into browser pool and model updating workflows
     - Added periodic memory cleanup (every 10 models processed) with proactive GC
     - Enhanced browser pool with memory-aware connection management and statistics
-    - **Result**: Steady-state memory usage <200MB with automatic cleanup and leak prevention
+    - **Result**: Steady-state memory usage \<200MB with automatic cleanup and leak prevention
   - ✅ **Browser Crash Recovery**: Automatic resilience with intelligent exponential backoff
     - Created `utils/crash_recovery.py` with sophisticated crash detection and recovery
     - Implemented `CrashDetector` with 7 crash type classifications (CONNECTION_LOST, BROWSER_CRASHED, PAGE_UNRESPONSIVE, etc.)
@@ -457,7 +480,7 @@ This major release completes Phase 4: Code Quality Standards, transforming virgi
   - ✅ **Production Logging Infrastructure**: Leveraged existing comprehensive structured logging system
     - Context managers for operation tracking (`log_operation`, `log_api_request`, `log_browser_operation`)
     - Performance metrics logging with `log_performance_metric` for optimization insights
-    - User action tracking via `log_user_action` for CLI usage analytics  
+    - User action tracking via `log_user_action` for CLI usage analytics
     - Centralized logger configuration in `utils/logger.py` with verbose mode support
     - **Verification**: Confirmed all logging patterns already implemented and actively used in updater.py
   - ✅ **Enterprise Code Standards**: Professional code quality and consistency improvements
@@ -550,9 +573,10 @@ This major release completes Phase 4: Code Quality Standards, transforming virgi
 - **Rich UI**: Color-coded console output with formatting for enhanced user experience
 
 ### Added
-  - Removed ~500+ lines of browser-related code
-  - Simplified architecture by delegating complex browser operations to proven external package
-  - Maintained API compatibility while dramatically reducing maintenance burden
+
+- Removed ~500+ lines of browser-related code
+- Simplified architecture by delegating complex browser operations to proven external package
+- Maintained API compatibility while dramatically reducing maintenance burden
 - **BREAKING**: CLI class renamed from `CLI` to `Cli` following PlaywrightAuthor naming conventions
 - **Browser Management**: Complete rewrite of browser orchestration:
   - `browser_manager.py` now uses PlaywrightAuthor's `ensure_browser()` for setup
@@ -570,6 +594,7 @@ This major release completes Phase 4: Code Quality Standards, transforming virgi
   - Graceful degradation for non-critical failures
 
 ### Removed
+
 - **Internal Browser System**: Eliminated entire `browser/` module hierarchy:
   - `browser/finder.py` - Chrome executable detection (now in PlaywrightAuthor)
   - `browser/installer.py` - Chrome for Testing installation (now in PlaywrightAuthor)
@@ -579,10 +604,11 @@ This major release completes Phase 4: Code Quality Standards, transforming virgi
 - **Dependencies**: No longer directly depends on `psutil` and `platformdirs` (provided by PlaywrightAuthor)
 
 ### Technical Improvements
+
 - **Performance Breakthrough** (Session 4 - 2025-01-04): Enterprise-grade performance and reliability achievements
   - **50%+ Faster Bulk Operations**: Browser connection pooling combined with intelligent caching
   - **80%+ Expected Cache Hit Rate**: Reduces redundant API calls and web scraping operations
-  - **<200MB Steady-State Memory**: Automatic memory management prevents resource exhaustion
+  - **\<200MB Steady-State Memory**: Automatic memory management prevents resource exhaustion
   - **Zero Hanging Operations**: Comprehensive timeout protection with predictable failure modes
   - **Automatic Crash Recovery**: Browser failures recovered with intelligent exponential backoff
   - **Production-Ready Observability**: Detailed performance metrics and health monitoring
@@ -593,6 +619,7 @@ This major release completes Phase 4: Code Quality Standards, transforming virgi
 - **Maintenance Reduction**: Browser management complexity delegated to external, well-maintained package
 
 ### Changed
+
 - **BREAKING**: Replaced entire internal browser management system with external PlaywrightAuthor package
   - Removed ~500+ lines of browser-related code
   - Simplified architecture by delegating complex browser operations to proven external package
@@ -614,6 +641,7 @@ This major release completes Phase 4: Code Quality Standards, transforming virgi
   - Graceful degradation for non-critical failures
 
 ### Removed
+
 - **Internal Browser System**: Eliminated entire `browser/` module hierarchy:
   - `browser/finder.py` - Chrome executable detection (now in PlaywrightAuthor)
   - `browser/installer.py` - Chrome for Testing installation (now in PlaywrightAuthor)
@@ -623,10 +651,11 @@ This major release completes Phase 4: Code Quality Standards, transforming virgi
 - **Dependencies**: No longer directly depends on `psutil` and `platformdirs` (provided by PlaywrightAuthor)
 
 ### Technical Improvements
+
 - **Performance Breakthrough** (Session 4 - 2025-01-04): Enterprise-grade performance and reliability achievements
   - **50%+ Faster Bulk Operations**: Browser connection pooling combined with intelligent caching
   - **80%+ Expected Cache Hit Rate**: Reduces redundant API calls and web scraping operations
-  - **<200MB Steady-State Memory**: Automatic memory management prevents resource exhaustion
+  - **\<200MB Steady-State Memory**: Automatic memory management prevents resource exhaustion
   - **Zero Hanging Operations**: Comprehensive timeout protection with predictable failure modes
   - **Automatic Crash Recovery**: Browser failures recovered with intelligent exponential backoff
   - **Production-Ready Observability**: Detailed performance metrics and health monitoring
@@ -641,7 +670,9 @@ This major release completes Phase 4: Code Quality Standards, transforming virgi
 ## [0.1.1] - 2025-01-03
 
 ### From Previous Release
+
 ### Added
+
 - Enhanced bot information capture from Poe.com bot info cards
 - New `bot_info` field in PoeBot with BotInfo model containing:
   - `creator`: Bot creator handle (e.g., "@openai")
@@ -657,6 +688,7 @@ This major release completes Phase 4: Code Quality Standards, transforming virgi
 - Test results documentation in TEST_RESULTS.md
 
 ### Changed
+
 - **BREAKING**: CLI `update` command now defaults to `--all` (updates both bot info and pricing)
 - **BREAKING**: Previous `--pricing` flag now only updates pricing (use `--all` or no flags for full update)
 - **BREAKING**: New `--info` flag updates only bot information
@@ -671,6 +703,7 @@ This major release completes Phase 4: Code Quality Standards, transforming virgi
 ## [0.1.0] - 2025-08-03
 
 ### Added
+
 - Initial release of Virginia Clemm Poe
 - Python API for querying Poe.com model data
 - CLI interface for updating and searching models
@@ -684,6 +717,7 @@ This major release completes Phase 4: Code Quality Standards, transforming virgi
 - Comprehensive README with examples and documentation
 
 ### Technical Details
+
 - Built with Python 3.12+ support
 - Uses httpx for API requests
 - Uses playwright for web scraping
@@ -694,6 +728,7 @@ This major release completes Phase 4: Code Quality Standards, transforming virgi
 - Automatic versioning with hatch-vcs
 
 ### Data
+
 - Includes initial dataset of 240 Poe.com models
 - Pricing data for 238 models (98% coverage)
 - Support for various pricing structures (standard, total cost, image/video output, etc.)

@@ -12,19 +12,18 @@ this_file: src_docs/md/models/reka-research.md
 
 ### Website Pricing
 
-| Type | Cost |
-|------|------|
+| Type       | Cost                          |
+| ---------- | ----------------------------- |
 | Total Cost | 334 ($0.010) points / message |
 
 All parsed rates (both currencies):
 
-| Service | Currency | Amount | Per |
-|---|---|---|---|
-| Total Cost | USD | 0.010 | 1 message |
-| Total Cost | POINTS | 334 | 1 message |
+| Service    | Currency | Amount | Per       |
+| ---------- | -------- | ------ | --------- |
+| Total Cost | USD      | 0.010  | 1 message |
+| Total Cost | POINTS   | 334    | 1 message |
 
 **Last Checked:** 2026-11-04T16:49:17.456977
-
 
 ## Bot Information
 
@@ -34,7 +33,6 @@ All parsed rates (both currencies):
 
 **Extra:** Powered by a server managed by @reka. Learn more
 
-
 ## Architecture
 
 **Input Modalities:** text
@@ -42,7 +40,6 @@ All parsed rates (both currencies):
 **Output Modalities:** text
 
 **Modality:** text->text
-
 
 ## Technical Details
 

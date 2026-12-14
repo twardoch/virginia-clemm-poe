@@ -12,19 +12,18 @@ this_file: src_docs/md/models/reka-flash.md
 
 ### Website Pricing
 
-| Type | Cost |
-|------|------|
+| Type       | Cost                           |
+| ---------- | ------------------------------ |
 | Total Cost | 27 ($0.00081) points / message |
 
 All parsed rates (both currencies):
 
-| Service | Currency | Amount | Per |
-|---|---|---|---|
-| Total Cost | USD | 0.00081 | 1 message |
-| Total Cost | POINTS | 27 | 1 message |
+| Service    | Currency | Amount  | Per       |
+| ---------- | -------- | ------- | --------- |
+| Total Cost | USD      | 0.00081 | 1 message |
+| Total Cost | POINTS   | 27      | 1 message |
 
 **Last Checked:** 2026-11-04T16:47:41.436051
-
 
 ## Bot Information
 
@@ -34,7 +33,6 @@ All parsed rates (both currencies):
 
 **Extra:** Powered by a server managed by @reka. Learn more
 
-
 ## Architecture
 
 **Input Modalities:** text
@@ -42,7 +40,6 @@ All parsed rates (both currencies):
 **Output Modalities:** text
 
 **Modality:** text->text
-
 
 ## Technical Details
 

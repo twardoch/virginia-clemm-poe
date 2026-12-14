@@ -12,19 +12,18 @@ this_file: src_docs/md/models/hailuo-ai.md
 
 ### Website Pricing
 
-| Type | Cost |
-|------|------|
+| Type         | Cost                           |
+| ------------ | ------------------------------ |
 | Video Output | 14167 points ($0.43) / message |
 
 All parsed rates (both currencies):
 
-| Service | Currency | Amount | Per |
-|---|---|---|---|
-| Video Output | USD | 0.43 | 1 message |
-| Video Output | POINTS | 14167 | 1 message |
+| Service      | Currency | Amount | Per       |
+| ------------ | -------- | ------ | --------- |
+| Video Output | USD      | 0.43   | 1 message |
+| Video Output | POINTS   | 14167  | 1 message |
 
 **Last Checked:** 2026-11-04T16:52:15.369278
-
 
 ## Bot Information
 
@@ -34,7 +33,6 @@ All parsed rates (both currencies):
 
 **Extra:** Powered by a server managed by @fal. Learn more
 
-
 ## Architecture
 
 **Input Modalities:** text
@@ -42,7 +40,6 @@ All parsed rates (both currencies):
 **Output Modalities:** video
 
 **Modality:** text->video
-
 
 ## Technical Details
 

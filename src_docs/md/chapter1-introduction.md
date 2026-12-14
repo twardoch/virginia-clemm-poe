@@ -21,10 +21,10 @@ The Poe.com platform hosts hundreds of AI models from various providers, each wi
 Virginia Clemm Poe addresses these limitations by:
 
 1. **Fetching Complete API Data**: Starting with the official Poe API to get the base model list
-2. **Intelligent Web Scraping**: Using Playwright to navigate to each model's page and extract missing information
-3. **Data Enrichment**: Combining API and scraped data into comprehensive model records
-4. **Local Caching**: Storing the enriched dataset locally for fast, offline access
-5. **Easy Access**: Providing both Python API and CLI interfaces for different use cases
+1. **Intelligent Web Scraping**: Using Playwright to navigate to each model's page and extract missing information
+1. **Data Enrichment**: Combining API and scraped data into comprehensive model records
+1. **Local Caching**: Storing the enriched dataset locally for fast, offline access
+1. **Easy Access**: Providing both Python API and CLI interfaces for different use cases
 
 ## Core Architecture
 
@@ -44,10 +44,10 @@ graph TD
 ### Key Components
 
 1. **API Client** (`api.py`): Handles communication with the Poe API
-2. **Web Scraper** (`updater.py`, `browser_manager.py`): Manages browser automation and data extraction
-3. **Data Models** (`models.py`): Pydantic models for type safety and validation
-4. **Local Storage**: JSON-based dataset with version control
-5. **User Interfaces**: Python API and CLI for different access patterns
+1. **Web Scraper** (`updater.py`, `browser_manager.py`): Manages browser automation and data extraction
+1. **Data Models** (`models.py`): Pydantic models for type safety and validation
+1. **Local Storage**: JSON-based dataset with version control
+1. **User Interfaces**: Python API and CLI for different access patterns
 
 ## Package Philosophy
 

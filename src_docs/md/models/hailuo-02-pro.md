@@ -12,19 +12,18 @@ this_file: src_docs/md/models/hailuo-02-pro.md
 
 ### Website Pricing
 
-| Type | Cost |
-|------|------|
+| Type         | Cost                          |
+| ------------ | ----------------------------- |
 | Video Output | 2667 points ($0.081) / second |
 
 All parsed rates (both currencies):
 
-| Service | Currency | Amount | Per |
-|---|---|---|---|
-| Video Output | USD | 0.081 | 1 second |
-| Video Output | POINTS | 2667 | 1 second |
+| Service      | Currency | Amount | Per      |
+| ------------ | -------- | ------ | -------- |
+| Video Output | USD      | 0.081  | 1 second |
+| Video Output | POINTS   | 2667   | 1 second |
 
 **Last Checked:** 2026-11-04T16:47:43.683817
-
 
 ## Bot Information
 
@@ -34,7 +33,6 @@ All parsed rates (both currencies):
 
 **Extra:** Powered by a server managed by @fal. Learn more
 
-
 ## Architecture
 
 **Input Modalities:** text
@@ -42,7 +40,6 @@ All parsed rates (both currencies):
 **Output Modalities:** video
 
 **Modality:** text->video
-
 
 ## Technical Details
 

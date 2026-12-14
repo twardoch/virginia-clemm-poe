@@ -12,32 +12,31 @@ this_file: src_docs/md/models/gpt-5.md
 
 ### API Pricing (USD)
 
-| Type | Cost |
-|------|------|
-| Prompt | $0.0000011364/token |
+| Type       | Cost                |
+| ---------- | ------------------- |
+| Prompt     | $0.0000011364/token |
 | Completion | $0.0000090909/token |
 
 ### Website Pricing
 
-| Type | Cost |
-|------|------|
-| Input Text | 38 points/1k tokens |
+| Type          | Cost                                   |
+| ------------- | -------------------------------------- |
+| Input Text    | 38 points/1k tokens                    |
 | Output (Text) | $9.09/1M tokens · 300 points/1k tokens |
-| Output | $0.0091/search · 300 points/search |
+| Output        | $0.0091/search · 300 points/search     |
 
 All parsed rates (both currencies):
 
-| Service | Currency | Amount | Per |
-|---|---|---|---|
-| Input | USD | 1.14 | 1000000 tokens |
-| Input | POINTS | 38 | 1000 tokens |
-| Output (text) | USD | 9.09 | 1000000 tokens |
-| Output (text) | POINTS | 300 | 1000 tokens |
-| Output | USD | 0.0091 | 1 search |
-| Output | POINTS | 300 | 1 search |
+| Service       | Currency | Amount | Per            |
+| ------------- | -------- | ------ | -------------- |
+| Input         | USD      | 1.14   | 1000000 tokens |
+| Input         | POINTS   | 38     | 1000 tokens    |
+| Output (text) | USD      | 9.09   | 1000000 tokens |
+| Output (text) | POINTS   | 300    | 1000 tokens    |
+| Output        | USD      | 0.0091 | 1 search       |
+| Output        | POINTS   | 300    | 1 search       |
 
 **Last Checked:** 2026-11-04T16:42:35.350093
-
 
 ## Bot Information
 
@@ -47,7 +46,6 @@ All parsed rates (both currencies):
 
 **Extra:** Powered by OpenAI: gpt-5-2025-08-07. Learn more
 
-
 ## Architecture
 
 **Input Modalities:** text, image
@@ -55,7 +53,6 @@ All parsed rates (both currencies):
 **Output Modalities:** text
 
 **Modality:** text,image->text
-
 
 ## Technical Details
 

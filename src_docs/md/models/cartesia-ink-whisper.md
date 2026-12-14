@@ -12,19 +12,18 @@ this_file: src_docs/md/models/cartesia-ink-whisper.md
 
 ### Website Pricing
 
-| Type | Cost |
-|------|------|
+| Type           | Cost                       |
+| -------------- | -------------------------- |
 | Output (Audio) | 4200 ($0.13) points / hour |
 
 All parsed rates (both currencies):
 
-| Service | Currency | Amount | Per |
-|---|---|---|---|
-| Output (audio) | USD | 0.13 | 1 hour |
-| Output (audio) | POINTS | 4200 | 1 hour |
+| Service        | Currency | Amount | Per    |
+| -------------- | -------- | ------ | ------ |
+| Output (audio) | USD      | 0.13   | 1 hour |
+| Output (audio) | POINTS   | 4200   | 1 hour |
 
 **Last Checked:** 2026-11-04T16:43:34.327442
-
 
 ## Bot Information
 
@@ -138,7 +137,6 @@ Cantonese (yue)
 
 **Extra:** Powered by a server managed by @cartesiateam. Learn more
 
-
 ## Architecture
 
 **Input Modalities:** text
@@ -146,7 +144,6 @@ Cantonese (yue)
 **Output Modalities:** text
 
 **Modality:** text->text
-
 
 ## Technical Details
 

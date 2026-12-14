@@ -12,19 +12,18 @@ this_file: src_docs/md/models/Z-Image-OSL.md
 
 ### Website Pricing
 
-| Type | Cost |
-|------|------|
+| Type       | Cost                               |
+| ---------- | ---------------------------------- |
 | Total Cost | $0.02 / image · 667 points / image |
 
 All parsed rates (both currencies):
 
-| Service | Currency | Amount | Per |
-|---|---|---|---|
-| Total Cost | USD | 0.02 | 1 image |
-| Total Cost | POINTS | 667 | 1 image |
+| Service    | Currency | Amount | Per     |
+| ---------- | -------- | ------ | ------- |
+| Total Cost | USD      | 0.02   | 1 image |
+| Total Cost | POINTS   | 667    | 1 image |
 
 **Last Checked:** 2026-11-04T16:36:02.658436
-
 
 ## Bot Information
 
@@ -34,7 +33,6 @@ All parsed rates (both currencies):
 
 **Extra:** Powered by a server managed by @OpenSourceLab. Learn more
 
-
 ## Architecture
 
 **Input Modalities:** Unknown
@@ -42,7 +40,6 @@ All parsed rates (both currencies):
 **Output Modalities:** image
 
 **Modality:** unknown->image
-
 
 ## Technical Details
 

@@ -12,25 +12,24 @@ this_file: src_docs/md/models/python.md
 
 ### API Pricing (USD)
 
-| Type | Cost |
-|------|------|
+| Type    | Cost              |
+| ------- | ----------------- |
 | Request | $0.000030/request |
 
 ### Website Pricing
 
-| Type | Cost |
-|------|------|
+| Type       | Cost              |
+| ---------- | ----------------- |
 | Total Cost | $0.000030/message |
 
 All parsed rates (both currencies):
 
-| Service | Currency | Amount | Per |
-|---|---|---|---|
-| Total cost | USD | 0.000030 | 1 message |
-| Total cost | POINTS | 1 | 1 message |
+| Service    | Currency | Amount   | Per       |
+| ---------- | -------- | -------- | --------- |
+| Total cost | USD      | 0.000030 | 1 message |
+| Total cost | POINTS   | 1        | 1 message |
 
 **Last Checked:** 2026-11-04T16:47:58.485550
-
 
 ## Bot Information
 
@@ -40,7 +39,6 @@ All parsed rates (both currencies):
 
 **Extra:** Powered by Poe and third party model providers. Learn more
 
-
 ## Architecture
 
 **Input Modalities:** text
@@ -48,7 +46,6 @@ All parsed rates (both currencies):
 **Output Modalities:** text
 
 **Modality:** text->text
-
 
 ## Technical Details
 

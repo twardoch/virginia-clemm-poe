@@ -38,7 +38,9 @@ def verify(
         assert page.evaluate("Boolean(window.FLTheme)"), "Shared CDN theme must initialize"
         width = page.locator(".poe-catalogue").bounding_box()
         assert width["x"] + width["width"] >= 1570, "Table must reach the right page edge"
-        report["checks"].append(f"{expected_count} models, shared theme without global chrome, wide iframe, no side ToC")
+        report["checks"].append(
+            f"{expected_count} models, shared theme without global chrome, wide iframe, no side ToC"
+        )
         inner = page.frames[1]
         assert inner.evaluate(
             "modelsData.every(m => JSON.stringify(m.point_estimate) === JSON.stringify(PoePrices.cost(m)) && m.pricing_tier === PoePrices.tier(m))"

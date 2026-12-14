@@ -12,32 +12,31 @@ this_file: src_docs/md/models/gemini-omni-1.1-flash.md
 
 ### API Pricing (USD)
 
-| Type | Cost |
-|------|------|
-| Prompt | $0.0000015152/token |
+| Type       | Cost                |
+| ---------- | ------------------- |
+| Prompt     | $0.0000015152/token |
 | Completion | $0.0000090909/token |
 
 ### Website Pricing
 
-| Type | Cost |
-|------|------|
-| Input Text | 50 points/1k tokens |
-| Output (Text) | $9.09/1M tokens · 300 points/1k tokens |
+| Type           | Cost                                    |
+| -------------- | --------------------------------------- |
+| Input Text     | 50 points/1k tokens                     |
+| Output (Text)  | $9.09/1M tokens · 300 points/1k tokens  |
 | Output (Video) | $17.68/1M tokens · 584 points/1k tokens |
 
 All parsed rates (both currencies):
 
-| Service | Currency | Amount | Per |
-|---|---|---|---|
-| Input | USD | 1.52 | 1000000 tokens |
-| Input | POINTS | 50 | 1000 tokens |
-| Output (text) | USD | 9.09 | 1000000 tokens |
-| Output (text) | POINTS | 300 | 1000 tokens |
-| Output (video) | USD | 17.68 | 1000000 tokens |
-| Output (video) | POINTS | 584 | 1000 tokens |
+| Service        | Currency | Amount | Per            |
+| -------------- | -------- | ------ | -------------- |
+| Input          | USD      | 1.52   | 1000000 tokens |
+| Input          | POINTS   | 50     | 1000 tokens    |
+| Output (text)  | USD      | 9.09   | 1000000 tokens |
+| Output (text)  | POINTS   | 300    | 1000 tokens    |
+| Output (video) | USD      | 17.68  | 1000000 tokens |
+| Output (video) | POINTS   | 584    | 1000 tokens    |
 
 **Last Checked:** 2026-11-04T16:45:03.633767
-
 
 ## Bot Information
 
@@ -47,7 +46,6 @@ All parsed rates (both currencies):
 
 **Extra:** Powered by a server managed by @google. Learn more
 
-
 ## Architecture
 
 **Input Modalities:** text, image, video
@@ -55,7 +53,6 @@ All parsed rates (both currencies):
 **Output Modalities:** video
 
 **Modality:** text,image,video->video
-
 
 ## Technical Details
 

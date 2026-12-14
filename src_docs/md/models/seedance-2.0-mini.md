@@ -12,26 +12,25 @@ this_file: src_docs/md/models/seedance-2.0-mini.md
 
 ### Website Pricing
 
-| Type | Cost |
-|------|------|
-| 480P | $0.167/sec · 5,567 pts/sec |
+| Type | Cost                        |
+| ---- | --------------------------- |
+| 480P | $0.167/sec · 5,567 pts/sec  |
 | 720P | $0.359/sec · 11,967 pts/sec |
 
 All parsed rates (both currencies):
 
-| Service | Currency | Amount | Per |
-|---|---|---|---|
-| 480P | USD | 0.070 | 1 second |
-| 480P | POINTS | 2333 | 1 second |
-| 720P | USD | 0.150 | 1 second |
-| 720P | POINTS | 5000 | 1 second |
-| 480P | USD | 0.167 | 1 second |
-| 480P | POINTS | 5567 | 1 second |
-| 720P | USD | 0.359 | 1 second |
-| 720P | POINTS | 11967 | 1 second |
+| Service | Currency | Amount | Per      |
+| ------- | -------- | ------ | -------- |
+| 480P    | USD      | 0.070  | 1 second |
+| 480P    | POINTS   | 2333   | 1 second |
+| 720P    | USD      | 0.150  | 1 second |
+| 720P    | POINTS   | 5000   | 1 second |
+| 480P    | USD      | 0.167  | 1 second |
+| 480P    | POINTS   | 5567   | 1 second |
+| 720P    | USD      | 0.359  | 1 second |
+| 720P    | POINTS   | 11967  | 1 second |
 
 **Last Checked:** 2026-11-04T16:49:08.088254
-
 
 ## Bot Information
 
@@ -43,7 +42,6 @@ This bot supports optional parameters for additional customization.
 
 **Extra:** Powered by a server managed by @empiriolabsai. Learn more
 
-
 ## Architecture
 
 **Input Modalities:** text
@@ -51,7 +49,6 @@ This bot supports optional parameters for additional customization.
 **Output Modalities:** text, video
 
 **Modality:** text->text+video
-
 
 ## Technical Details
 

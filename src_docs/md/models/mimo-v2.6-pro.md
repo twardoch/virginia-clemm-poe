@@ -12,22 +12,21 @@ this_file: src_docs/md/models/mimo-v2.6-pro.md
 
 ### Website Pricing
 
-| Type | Cost |
-|------|------|
-| Input Text | 13 points/1k tokens |
+| Type          | Cost                                  |
+| ------------- | ------------------------------------- |
+| Input Text    | 13 points/1k tokens                   |
 | Output (Text) | $0.79/1M tokens · 27 points/1k tokens |
 
 All parsed rates (both currencies):
 
-| Service | Currency | Amount | Per |
-|---|---|---|---|
-| Input | USD | 0.39 | 1000000 tokens |
-| Input | POINTS | 13 | 1000 tokens |
-| Output (text) | USD | 0.79 | 1000000 tokens |
-| Output (text) | POINTS | 27 | 1000 tokens |
+| Service       | Currency | Amount | Per            |
+| ------------- | -------- | ------ | -------------- |
+| Input         | USD      | 0.39   | 1000000 tokens |
+| Input         | POINTS   | 13     | 1000 tokens    |
+| Output (text) | USD      | 0.79   | 1000000 tokens |
+| Output (text) | POINTS   | 27     | 1000 tokens    |
 
 **Last Checked:** 2026-11-04T16:44:03.532495
-
 
 ## Bot Information
 
@@ -37,7 +36,6 @@ All parsed rates (both currencies):
 
 **Extra:** Powered by a server managed by @xiaomi. Learn more
 
-
 ## Architecture
 
 **Input Modalities:** text, image, video, audio
@@ -45,7 +43,6 @@ All parsed rates (both currencies):
 **Output Modalities:** text
 
 **Modality:** text,image,video,audio->text
-
 
 ## Technical Details
 

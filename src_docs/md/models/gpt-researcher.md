@@ -12,22 +12,21 @@ this_file: src_docs/md/models/gpt-researcher.md
 
 ### Website Pricing
 
-| Type | Cost |
-|------|------|
-| Text Input | 100 points / token |
+| Type              | Cost                  |
+| ----------------- | --------------------- |
+| Text Input        | 100 points / token    |
 | Research Analysis | 200 points / research |
 | Research Response | 150 points / research |
 
 All parsed rates (both currencies):
 
-| Service | Currency | Amount | Per |
-|---|---|---|---|
-| Text input | POINTS | 100 | 1 tokens |
-| Research analysis | POINTS | 200 | 1 search |
-| Research response | POINTS | 150 | 1 search |
+| Service           | Currency | Amount | Per      |
+| ----------------- | -------- | ------ | -------- |
+| Text input        | POINTS   | 100    | 1 tokens |
+| Research analysis | POINTS   | 200    | 1 search |
+| Research response | POINTS   | 150    | 1 search |
 
 **Last Checked:** 2026-11-04T16:43:51.504702
-
 
 ## Bot Information
 
@@ -39,7 +38,6 @@ GPTR is based on the popular open source project: https://github.com/assafelovic
 
 **Extra:** Powered by a server managed by @gptrdev. Learn more
 
-
 ## Architecture
 
 **Input Modalities:** text
@@ -47,7 +45,6 @@ GPTR is based on the popular open source project: https://github.com/assafelovic
 **Output Modalities:** text
 
 **Modality:** text->text
-
 
 ## Technical Details
 

@@ -11,13 +11,14 @@ Virginia Clemm Poe provides extensive configuration options for customizing beha
 Configuration is loaded in order of precedence:
 
 1. **Command-line arguments** (highest priority)
-2. **Environment variables**
-3. **Configuration files**
-4. **Default values** (lowest priority)
+1. **Environment variables**
+1. **Configuration files**
+1. **Default values** (lowest priority)
 
 ### Configuration File Locations
 
 **Linux/macOS:**
+
 ```bash
 # Primary config file
 ~/.config/virginia-clemm-poe/config.json
@@ -28,6 +29,7 @@ Configuration is loaded in order of precedence:
 ```
 
 **Windows:**
+
 ```cmd
 # Primary config file
 %APPDATA%\virginia-clemm-poe\config.json

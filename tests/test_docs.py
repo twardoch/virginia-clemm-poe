@@ -80,10 +80,14 @@ def test_explicit_saved_output_media_extends_filter_metadata():
 def test_database_status_uses_latest_saved_observation_in_utc():
     from src_docs.update_docs import render_database_status
 
-    status = render_database_status({"data": [
-        {"api_last_updated": "2026-10-22T16:10:00+02:00"},
-        {"pricing": {"scraped": {"checked_at": "2026-10-22 14:07:50.806556"}}},
-    ]})
+    status = render_database_status(
+        {
+            "data": [
+                {"api_last_updated": "2026-10-22T16:10:00+02:00"},
+                {"pricing": {"scraped": {"checked_at": "2026-10-22 14:07:50.806556"}}},
+            ]
+        }
+    )
     assert 'datetime="2026-10-22T14:10:00Z"' in status, "Compare actual instants across timestamp formats"
     assert "22 October 2026, 14:10 UTC" in status, "Display an explicit date and timezone"
     assert "2 bots" in status and "1 with website prices" in status, "Display saved catalogue coverage"

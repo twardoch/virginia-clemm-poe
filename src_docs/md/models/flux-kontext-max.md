@@ -12,31 +12,29 @@ this_file: src_docs/md/models/flux-kontext-max.md
 
 ### Website Pricing
 
-| Type | Cost |
-|------|------|
+| Type         | Cost                           |
+| ------------ | ------------------------------ |
 | Image Output | 2667 points ($0.081) / message |
 
 All parsed rates (both currencies):
 
-| Service | Currency | Amount | Per |
-|---|---|---|---|
-| Image Output | USD | 0.081 | 1 message |
-| Image Output | POINTS | 2667 | 1 message |
+| Service      | Currency | Amount | Per       |
+| ------------ | -------- | ------ | --------- |
+| Image Output | USD      | 0.081  | 1 message |
+| Image Output | POINTS   | 2667   | 1 message |
 
 **Last Checked:** 2026-11-04T16:50:22.600052
-
 
 ## Bot Information
 
 **Creator:** @fal
 
-**Description:** FLUX.1 Kontext \[max\] is a new premium model from Black Forest Labs that brings maximum performance across all aspects. Send a prompt to generate an image, or send an image along with an instruction to edit the image.  
+**Description:** FLUX.1 Kontext [max] is a new premium model from Black Forest Labs that brings maximum performance across all aspects. Send a prompt to generate an image, or send an image along with an instruction to edit the image.
 
 Optional parameters:
 Set the aspect ratio for text-to-image-generation. Available aspect ratio (21:9, 16:9, 4:3, 1:1, 3:4, 9:16, & 9:21)
 
 **Extra:** Powered by a server managed by @fal. Learn more
-
 
 ## Architecture
 
@@ -45,7 +43,6 @@ Set the aspect ratio for text-to-image-generation. Available aspect ratio (21:9,
 **Output Modalities:** image
 
 **Modality:** text,image->image
-
 
 ## Technical Details
 

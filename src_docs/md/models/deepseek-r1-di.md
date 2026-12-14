@@ -12,25 +12,24 @@ this_file: src_docs/md/models/deepseek-r1-di.md
 
 ### API Pricing (USD)
 
-| Type | Cost |
-|------|------|
+| Type    | Cost            |
+| ------- | --------------- |
 | Request | $0.0061/request |
 
 ### Website Pricing
 
-| Type | Cost |
-|------|------|
+| Type       | Cost               |
+| ---------- | ------------------ |
 | Total Cost | 200 points/message |
 
 All parsed rates (both currencies):
 
-| Service | Currency | Amount | Per |
-|---|---|---|---|
-| Total cost | USD | 0.0061 | 1 message |
-| Total cost | POINTS | 200 | 1 message |
+| Service    | Currency | Amount | Per       |
+| ---------- | -------- | ------ | --------- |
+| Total cost | USD      | 0.0061 | 1 message |
+| Total cost | POINTS   | 200    | 1 message |
 
 **Last Checked:** 2026-11-04T16:49:06.713154
-
 
 ## Bot Information
 
@@ -42,7 +41,6 @@ Supports 64k tokens of input context and 8k tokens of output context. Quantizati
 
 **Extra:** Powered by a server managed by @deepinfra. Learn more
 
-
 ## Architecture
 
 **Input Modalities:** text
@@ -50,7 +48,6 @@ Supports 64k tokens of input context and 8k tokens of output context. Quantizati
 **Output Modalities:** text
 
 **Modality:** text->text
-
 
 ## Technical Details
 

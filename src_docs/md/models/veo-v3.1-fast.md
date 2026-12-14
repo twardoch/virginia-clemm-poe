@@ -12,22 +12,21 @@ this_file: src_docs/md/models/veo-v3.1-fast.md
 
 ### Website Pricing
 
-| Type | Cost |
-|------|------|
-| Video Output | 3334 points ($0.10) / s |
+| Type                 | Cost                    |
+| -------------------- | ----------------------- |
+| Video Output         | 3334 points ($0.10) / s |
 | Audio + Video Output | 5000 points ($0.15) / s |
 
 All parsed rates (both currencies):
 
-| Service | Currency | Amount | Per |
-|---|---|---|---|
-| Video Output | USD | 0.10 | 1 second |
-| Video Output | POINTS | 3334 | 1 second |
-| Audio + Video Output | USD | 0.15 | 1 second |
-| Audio + Video Output | POINTS | 5000 | 1 second |
+| Service              | Currency | Amount | Per      |
+| -------------------- | -------- | ------ | -------- |
+| Video Output         | USD      | 0.10   | 1 second |
+| Video Output         | POINTS   | 3334   | 1 second |
+| Audio + Video Output | USD      | 0.15   | 1 second |
+| Audio + Video Output | POINTS   | 5000   | 1 second |
 
 **Last Checked:** 2026-11-04T16:47:59.958691
-
 
 ## Bot Information
 
@@ -45,7 +44,6 @@ Note: Pass a single image for image to video tasks. Pass two images for a first-
 
 **Extra:** Powered by a server managed by @fal. Learn more
 
-
 ## Architecture
 
 **Input Modalities:** text, image
@@ -53,7 +51,6 @@ Note: Pass a single image for image to video tasks. Pass two images for a first-
 **Output Modalities:** video
 
 **Modality:** text,image->video
-
 
 ## Technical Details
 

@@ -12,29 +12,28 @@ this_file: src_docs/md/models/qwen3.8-max-0902-el.md
 
 ### API Pricing (USD)
 
-| Type | Cost |
-|------|------|
-| Prompt | $0.0000020202/token |
+| Type       | Cost                |
+| ---------- | ------------------- |
+| Prompt     | $0.0000020202/token |
 | Completion | $0.0000060606/token |
 
 ### Website Pricing
 
-| Type | Cost |
-|------|------|
-| Input Text | 67 points/1k tokens |
+| Type          | Cost                                   |
+| ------------- | -------------------------------------- |
+| Input Text    | 67 points/1k tokens                    |
 | Output (Text) | $6.06/1M tokens · 200 points/1k tokens |
 
 All parsed rates (both currencies):
 
-| Service | Currency | Amount | Per |
-|---|---|---|---|
-| Input (text) | USD | 2.02 | 1000000 tokens |
-| Input (text) | POINTS | 67 | 1000 tokens |
-| Output (text) | USD | 6.06 | 1000000 tokens |
-| Output (text) | POINTS | 200 | 1000 tokens |
+| Service       | Currency | Amount | Per            |
+| ------------- | -------- | ------ | -------------- |
+| Input (text)  | USD      | 2.02   | 1000000 tokens |
+| Input (text)  | POINTS   | 67     | 1000 tokens    |
+| Output (text) | USD      | 6.06   | 1000000 tokens |
+| Output (text) | POINTS   | 200    | 1000 tokens    |
 
 **Last Checked:** 2026-11-04T16:52:20.402615
-
 
 ## Bot Information
 
@@ -46,7 +45,6 @@ This bot supports optional parameters for additional customization.
 
 **Extra:** Powered by a server managed by @empiriolabsai. Learn more
 
-
 ## Architecture
 
 **Input Modalities:** text, image, video
@@ -54,7 +52,6 @@ This bot supports optional parameters for additional customization.
 **Output Modalities:** text
 
 **Modality:** text,image,video->text
-
 
 ## Technical Details
 

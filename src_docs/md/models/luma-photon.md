@@ -12,33 +12,31 @@ this_file: src_docs/md/models/luma-photon.md
 
 ### Website Pricing
 
-| Type | Cost |
-|------|------|
+| Type         | Cost                          |
+| ------------ | ----------------------------- |
 | Image Output | 634 points ($0.019) / message |
 
 All parsed rates (both currencies):
 
-| Service | Currency | Amount | Per |
-|---|---|---|---|
-| Image Output | USD | 0.019 | 1 message |
-| Image Output | POINTS | 634 | 1 message |
+| Service      | Currency | Amount | Per       |
+| ------------ | -------- | ------ | --------- |
+| Image Output | USD      | 0.019  | 1 message |
+| Image Output | POINTS   | 634    | 1 message |
 
 **Last Checked:** 2026-11-04T16:48:16.281475
-
 
 ## Bot Information
 
 **Creator:** @fal
 
-**Description:** Luma Photon delivers industry-specific visual excellence, crafting images that align perfectly with professional standards - not just generic AI art. From marketing to creative design, each generation is purposefully tailored to your industry's unique requirements. 
+**Description:** Luma Photon delivers industry-specific visual excellence, crafting images that align perfectly with professional standards - not just generic AI art. From marketing to creative design, each generation is purposefully tailored to your industry's unique requirements.
 
 Optional parameters:
-Aspect ratio to change the aspect ratio of your generations (1:1, 16:9, 9:16, 4:3, 3:4, 21:9, 9:21 are supported). 
+Aspect ratio to change the aspect ratio of your generations (1:1, 16:9, 9:16, 4:3, 3:4, 21:9, 9:21 are supported).
 
 Note: Prompt input cannot exceed 5,000 characters.
 
 **Extra:** Powered by a server managed by @fal. Learn more
-
 
 ## Architecture
 
@@ -47,7 +45,6 @@ Note: Prompt input cannot exceed 5,000 characters.
 **Output Modalities:** image
 
 **Modality:** text->image
-
 
 ## Technical Details
 

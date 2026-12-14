@@ -12,31 +12,30 @@ this_file: src_docs/md/models/grok-imagine-image-2.md
 
 ### Website Pricing
 
-| Type | Cost |
-|------|------|
-| Low, 1K | $0.048/image · 1,600 pts/image |
-| Low, 2K | $0.072/image · 2,400 pts/image |
-| Medium, 1K | $0.072/image · 2,400 pts/image |
-| Medium, 2K | $0.096/image · 3,200 pts/image |
+| Type        | Cost                           |
+| ----------- | ------------------------------ |
+| Low, 1K     | $0.048/image · 1,600 pts/image |
+| Low, 2K     | $0.072/image · 2,400 pts/image |
+| Medium, 1K  | $0.072/image · 2,400 pts/image |
+| Medium, 2K  | $0.096/image · 3,200 pts/image |
 | Image Input | $0.050/image · 1,667 pts/image |
 
 All parsed rates (both currencies):
 
-| Service | Currency | Amount | Per |
-|---|---|---|---|
-| Low, 1K | USD | 0.048 | 1 image |
-| Low, 1K | POINTS | 1600 | 1 image |
-| Low, 2K | USD | 0.072 | 1 image |
-| Low, 2K | POINTS | 2400 | 1 image |
-| Medium, 1K | USD | 0.072 | 1 image |
-| Medium, 1K | POINTS | 2400 | 1 image |
-| Medium, 2K | USD | 0.096 | 1 image |
-| Medium, 2K | POINTS | 3200 | 1 image |
-| Image input | USD | 0.050 | 1 image |
-| Image input | POINTS | 1667 | 1 image |
+| Service     | Currency | Amount | Per     |
+| ----------- | -------- | ------ | ------- |
+| Low, 1K     | USD      | 0.048  | 1 image |
+| Low, 1K     | POINTS   | 1600   | 1 image |
+| Low, 2K     | USD      | 0.072  | 1 image |
+| Low, 2K     | POINTS   | 2400   | 1 image |
+| Medium, 1K  | USD      | 0.072  | 1 image |
+| Medium, 1K  | POINTS   | 2400   | 1 image |
+| Medium, 2K  | USD      | 0.096  | 1 image |
+| Medium, 2K  | POINTS   | 3200   | 1 image |
+| Image input | USD      | 0.050  | 1 image |
+| Image input | POINTS   | 1667   | 1 image |
 
 **Last Checked:** 2026-11-04T16:51:56.218482
-
 
 ## Bot Information
 
@@ -50,7 +49,6 @@ This bot supports optional parameters for additional customization.
 
 **Extra:** Powered by a server managed by @empiriolabsai. Learn more
 
-
 ## Architecture
 
 **Input Modalities:** text
@@ -58,7 +56,6 @@ This bot supports optional parameters for additional customization.
 **Output Modalities:** image, text
 
 **Modality:** text->image+text
-
 
 ## Technical Details
 

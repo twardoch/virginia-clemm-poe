@@ -12,19 +12,18 @@ this_file: src_docs/md/models/creative-upscaler.md
 
 ### Website Pricing
 
-| Type | Cost |
-|------|------|
+| Type         | Cost                           |
+| ------------ | ------------------------------ |
 | Image Output | 142 points ($0.0043) / message |
 
 All parsed rates (both currencies):
 
-| Service | Currency | Amount | Per |
-|---|---|---|---|
-| Image Output | USD | 0.0043 | 1 message |
-| Image Output | POINTS | 142 | 1 message |
+| Service      | Currency | Amount | Per       |
+| ------------ | -------- | ------ | --------- |
+| Image Output | USD      | 0.0043 | 1 message |
+| Image Output | POINTS   | 142    | 1 message |
 
 **Last Checked:** 2026-11-04T16:33:43.820636
-
 
 ## Bot Information
 
@@ -34,7 +33,6 @@ All parsed rates (both currencies):
 
 **Extra:** Powered by a server managed by @fal. Learn more
 
-
 ## Architecture
 
 **Input Modalities:** Unknown
@@ -42,7 +40,6 @@ All parsed rates (both currencies):
 **Output Modalities:** image
 
 **Modality:** unknown->image
-
 
 ## Technical Details
 

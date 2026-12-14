@@ -12,29 +12,28 @@ this_file: src_docs/md/models/qwen3.8-max-0902.md
 
 ### API Pricing (USD)
 
-| Type | Cost |
-|------|------|
-| Prompt | $0.0000020202/token |
+| Type       | Cost                |
+| ---------- | ------------------- |
+| Prompt     | $0.0000020202/token |
 | Completion | $0.0000060606/token |
 
 ### Website Pricing
 
-| Type | Cost |
-|------|------|
-| Input Text | 67 points/1k tokens |
+| Type          | Cost                                   |
+| ------------- | -------------------------------------- |
+| Input Text    | 67 points/1k tokens                    |
 | Output (Text) | $6.06/1M tokens · 200 points/1k tokens |
 
 All parsed rates (both currencies):
 
-| Service | Currency | Amount | Per |
-|---|---|---|---|
-| Input | USD | 2.02 | 1000000 tokens |
-| Input | POINTS | 67 | 1000 tokens |
-| Output (text) | USD | 6.06 | 1000000 tokens |
-| Output (text) | POINTS | 200 | 1000 tokens |
+| Service       | Currency | Amount | Per            |
+| ------------- | -------- | ------ | -------------- |
+| Input         | USD      | 2.02   | 1000000 tokens |
+| Input         | POINTS   | 67     | 1000 tokens    |
+| Output (text) | USD      | 6.06   | 1000000 tokens |
+| Output (text) | POINTS   | 200    | 1000 tokens    |
 
 **Last Checked:** 2026-11-04T16:43:28.410475
-
 
 ## Bot Information
 
@@ -44,7 +43,6 @@ All parsed rates (both currencies):
 
 **Extra:** Powered by a server managed by @alibaba. Learn more
 
-
 ## Architecture
 
 **Input Modalities:** text, image
@@ -52,7 +50,6 @@ All parsed rates (both currencies):
 **Output Modalities:** text
 
 **Modality:** text,image->text
-
 
 ## Technical Details
 

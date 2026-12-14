@@ -50,15 +50,14 @@ installations a clear ENGINE_UNAVAILABLE rather than opening headed fallback UI.
 
 - `.venv/bin/python -m pytest --no-cov`
 - `node --test tests/test_price_compare.cjs`
-- `.venv/bin/python -m pytest tests/test_vendors.py --override-ini addopts=
-  --cov=virginia_clemm_poe.vendors --cov-fail-under=85`
+- `.venv/bin/python -m pytest tests/test_vendors.py --override-ini addopts= --cov=virginia_clemm_poe.vendors --cov-fail-under=85`
 - `.venv/bin/python -m playwright install chromium firefox`
 - `.venv/bin/python scripts/verify_owned_pool.py --chrome-binary=PATH_TO_CFT`
 - Build both wheels, install them together in a fresh temporary environment, and
   import BrowserManager/BrowserSettings and AsyncBrowserSession.
 
 CLI help verifies browser_engine/profile/mode options on update/balance and
-engine/profile/executable options on login. Environment defaults use VCP_BROWSER_*
+engine/profile/executable options on login. Environment defaults use VCP_BROWSER\_\*
 variables. AUTO auth failures include the explicit profile's login command.
 
 ## Safety and failure checks

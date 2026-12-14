@@ -12,29 +12,28 @@ this_file: src_docs/md/models/nova-micro-1.0.md
 
 ### API Pricing (USD)
 
-| Type | Cost |
-|------|------|
-| Prompt | $4.04E-8/token |
+| Type       | Cost            |
+| ---------- | --------------- |
+| Prompt     | $4.04E-8/token  |
 | Completion | $1.616E-7/token |
 
 ### Website Pricing
 
-| Type | Cost |
-|------|------|
-| Input Text | 2 points/1k tokens |
+| Type          | Cost                                 |
+| ------------- | ------------------------------------ |
+| Input Text    | 2 points/1k tokens                   |
 | Output (Text) | $0.16/1M tokens · 6 points/1k tokens |
 
 All parsed rates (both currencies):
 
-| Service | Currency | Amount | Per |
-|---|---|---|---|
-| Input (text) | USD | 0.040 | 1000000 tokens |
-| Input (text) | POINTS | 2 | 1000 tokens |
-| Output (text) | USD | 0.16 | 1000000 tokens |
-| Output (text) | POINTS | 6 | 1000 tokens |
+| Service       | Currency | Amount | Per            |
+| ------------- | -------- | ------ | -------------- |
+| Input (text)  | USD      | 0.040  | 1000000 tokens |
+| Input (text)  | POINTS   | 2      | 1000 tokens    |
+| Output (text) | USD      | 0.16   | 1000000 tokens |
+| Output (text) | POINTS   | 6      | 1000 tokens    |
 
 **Last Checked:** 2026-11-04T16:44:51.860854
-
 
 ## Bot Information
 
@@ -44,7 +43,6 @@ All parsed rates (both currencies):
 
 **Extra:** Powered by a server managed by @empiriolabsai. Learn more
 
-
 ## Architecture
 
 **Input Modalities:** text
@@ -52,7 +50,6 @@ All parsed rates (both currencies):
 **Output Modalities:** text
 
 **Modality:** text->text
-
 
 ## Technical Details
 

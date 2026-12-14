@@ -24,14 +24,17 @@ collection = api.load_bots(force_reload=True)
 ```
 
 **Parameters:**
+
 - `force_reload` (bool): If True, bypasses cache and reloads from file
 
 **Returns:**
+
 - `BotCollection`: Container with all model data and search capabilities
 
 **Performance:**
+
 - First call: ~50-200ms (file I/O + JSON parsing)
-- Cached calls: <1ms (in-memory access)
+- Cached calls: \<1ms (in-memory access)
 - Memory usage: ~2-5MB for typical dataset
 
 #### `reload_bots() -> BotCollection`
@@ -65,6 +68,7 @@ for owner, owner_models in sorted(by_owner.items()):
 ```
 
 **Returns:**
+
 - `list[PoeBot]`: Complete list of models with full metadata
 
 #### `get_bot_by_id(model_id: str) -> PoeBot | None`
@@ -83,13 +87,16 @@ else:
 ```
 
 **Parameters:**
+
 - `model_id` (str): Exact model ID (case-sensitive)
 
 **Returns:**
+
 - `PoeBot | None`: The matching model or None if not found
 
 **Performance:**
-- Lookup time: <1ms (uses internal dictionary mapping)
+
+- Lookup time: \<1ms (uses internal dictionary mapping)
 
 ### Model Search and Filtering
 
@@ -108,9 +115,11 @@ coding_models = api.search_bots("code")
 ```
 
 **Parameters:**
+
 - `query` (str): Search term (case-insensitive)
 
 **Returns:**
+
 - `list[PoeBot]`: Matching models sorted by ID
 
 #### `get_bots_with_pricing() -> list[PoeBot]`
@@ -130,6 +139,7 @@ budget_models = [
 ```
 
 **Returns:**
+
 - `list[PoeBot]`: Models with valid pricing data
 
 #### `get_bots_needing_update() -> list[PoeBot]`
@@ -146,6 +156,7 @@ print(f"Data completion: {completion_rate:.1f}%")
 ```
 
 **Returns:**
+
 - `list[PoeBot]`: Models requiring data updates
 
 ## Data Models
@@ -168,6 +179,7 @@ if model:
 ```
 
 **Key Properties:**
+
 - `id: str` - Unique model identifier
 - `model_name: str` - Display name
 - `owned_by: str` - Model provider/owner
@@ -179,6 +191,7 @@ if model:
 - `pricing_error: str | None` - Error message if scraping failed
 
 **Utility Methods:**
+
 ```python
 # Check if model has pricing data
 if model.has_pricing():
@@ -206,10 +219,12 @@ if model.pricing:
 ```
 
 **Properties:**
+
 - `details: dict[str, str]` - Cost breakdown
 - `checked_at: datetime` - Last update timestamp
 
 **Common Pricing Fields:**
+
 - `"Input (text)"` - Cost per text input
 - `"Input (image)"` - Cost per image input
 - `"Bot message"` - Cost per output message
@@ -229,6 +244,7 @@ if model.bot_info:
 ```
 
 **Properties:**
+
 - `creator: str` - Bot creator handle
 - `description: str` - Main description
 - `description_extra: str | None` - Additional details
@@ -245,6 +261,7 @@ print(f"Modality: {arch.modality}")
 ```
 
 **Properties:**
+
 - `input_modalities: list[str]` - Supported inputs
 - `output_modalities: list[str]` - Supported outputs
 - `modality: str` - Primary mode description
@@ -462,21 +479,21 @@ print(f"Valid models: {len(valid_models)}/{len(models)}")
 ### Performance Optimization
 
 1. **Use Caching**: Don't call `reload_bots()` unnecessarily
-2. **Exact Lookups**: Use `get_bot_by_id()` for known IDs instead of search
-3. **Batch Operations**: Process multiple models in single loops
-4. **Filter Early**: Use specific functions like `get_bots_with_pricing()`
+1. **Exact Lookups**: Use `get_bot_by_id()` for known IDs instead of search
+1. **Batch Operations**: Process multiple models in single loops
+1. **Filter Early**: Use specific functions like `get_bots_with_pricing()`
 
 ### Data Freshness
 
 1. **Check Timestamps**: Monitor `pricing.checked_at` for data age
-2. **Reload After Updates**: Call `reload_bots()` after external updates
-3. **Monitor Coverage**: Use `get_bots_needing_update()` for quality checks
+1. **Reload After Updates**: Call `reload_bots()` after external updates
+1. **Monitor Coverage**: Use `get_bots_needing_update()` for quality checks
 
 ### Error Resilience
 
 1. **Check for None**: Always verify pricing and bot_info existence
-2. **Handle Missing Data**: Gracefully handle missing models
-3. **Validate Assumptions**: Don't assume specific pricing fields exist
+1. **Handle Missing Data**: Gracefully handle missing models
+1. **Validate Assumptions**: Don't assume specific pricing fields exist
 
 ## Integration Patterns
 

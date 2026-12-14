@@ -13,26 +13,25 @@ this_file: src_docs/md/models/grok-imagine-video.md
 ### API Pricing (USD)
 
 | Type | Cost |
-|------|------|
+| ---- | ---- |
 
 ### Website Pricing
 
-| Type | Cost |
-|------|------|
-| Input Image | 67 points/image |
+| Type           | Cost                               |
+| -------------- | ---------------------------------- |
+| Input Image    | 67 points/image                    |
 | Output (Video) | $0.051/second · 1667 points/second |
 
 All parsed rates (both currencies):
 
-| Service | Currency | Amount | Per |
-|---|---|---|---|
-| Input (image) | USD | 0.0020 | 1 image |
-| Input (image) | POINTS | 67 | 1 image |
-| Output (video) | USD | 0.051 | 1 second |
-| Output (video) | POINTS | 1667 | 1 second |
+| Service        | Currency | Amount | Per      |
+| -------------- | -------- | ------ | -------- |
+| Input (image)  | USD      | 0.0020 | 1 image  |
+| Input (image)  | POINTS   | 67     | 1 image  |
+| Output (video) | USD      | 0.051  | 1 second |
+| Output (video) | POINTS   | 1667   | 1 second |
 
 **Last Checked:** 2026-11-04T16:46:48.498816
-
 
 ## Bot Information
 
@@ -42,7 +41,6 @@ All parsed rates (both currencies):
 
 **Extra:** Powered by a server managed by @xAI. Learn more
 
-
 ## Architecture
 
 **Input Modalities:** text, image
@@ -50,7 +48,6 @@ All parsed rates (both currencies):
 **Output Modalities:** video
 
 **Modality:** text,image->video
-
 
 ## Technical Details
 

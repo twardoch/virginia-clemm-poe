@@ -12,25 +12,24 @@ this_file: src_docs/md/models/runway-gen-4.5.md
 
 ### Website Pricing
 
-| Type | Cost |
-|------|------|
-| 5 Seconds | $1.5 · 50000 points |
-| 8 Seconds | $2.4 · 80000 points |
+| Type       | Cost                 |
+| ---------- | -------------------- |
+| 5 Seconds  | $1.5 · 50000 points  |
+| 8 Seconds  | $2.4 · 80000 points  |
 | 10 Seconds | $3.0 · 100000 points |
 
 All parsed rates (both currencies):
 
-| Service | Currency | Amount | Per |
-|---|---|---|---|
-| 5 seconds | USD | 1.5 | 5 second |
-| 5 seconds | POINTS | 50000 | 5 second |
-| 8 seconds | USD | 2.4 | 8 second |
-| 8 seconds | POINTS | 80000 | 8 second |
-| 10 seconds | USD | 3.0 | 10 second |
-| 10 seconds | POINTS | 100000 | 10 second |
+| Service    | Currency | Amount | Per       |
+| ---------- | -------- | ------ | --------- |
+| 5 seconds  | USD      | 1.5    | 5 second  |
+| 5 seconds  | POINTS   | 50000  | 5 second  |
+| 8 seconds  | USD      | 2.4    | 8 second  |
+| 8 seconds  | POINTS   | 80000  | 8 second  |
+| 10 seconds | USD      | 3.0    | 10 second |
+| 10 seconds | POINTS   | 100000 | 10 second |
 
 **Last Checked:** 2026-11-04T16:41:45.724593
-
 
 ## Bot Information
 
@@ -44,7 +43,6 @@ Set Duration. Select from (5 seconds, 8 seconds, 10 seconds) to specify video le
 
 **Extra:** Powered by a server managed by @runwayml. Learn more
 
-
 ## Architecture
 
 **Input Modalities:** text
@@ -52,7 +50,6 @@ Set Duration. Select from (5 seconds, 8 seconds, 10 seconds) to specify video le
 **Output Modalities:** video
 
 **Modality:** text->video
-
 
 ## Technical Details
 

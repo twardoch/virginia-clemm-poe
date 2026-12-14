@@ -16,7 +16,6 @@ this_file: src_docs/md/models/code-editor.md
 
 **Extra:** Powered by Poe. Learn more
 
-
 ## Architecture
 
 **Input Modalities:** text
@@ -24,7 +23,6 @@ this_file: src_docs/md/models/code-editor.md
 **Output Modalities:** text
 
 **Modality:** text->text
-
 
 ## Technical Details
 

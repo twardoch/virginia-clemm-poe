@@ -12,29 +12,28 @@ this_file: src_docs/md/models/llama-4-maverick.md
 
 ### API Pricing (USD)
 
-| Type | Cost |
-|------|------|
-| Prompt | $2.424E-7/token |
+| Type       | Cost            |
+| ---------- | --------------- |
+| Prompt     | $2.424E-7/token |
 | Completion | $9.798E-7/token |
 
 ### Website Pricing
 
-| Type | Cost |
-|------|------|
-| Input Text | 8 points/1k tokens |
+| Type          | Cost                                  |
+| ------------- | ------------------------------------- |
+| Input Text    | 8 points/1k tokens                    |
 | Output (Text) | $0.98/1M tokens · 33 points/1k tokens |
 
 All parsed rates (both currencies):
 
-| Service | Currency | Amount | Per |
-|---|---|---|---|
-| Input | USD | 0.24 | 1000000 tokens |
-| Input | POINTS | 8 | 1000 tokens |
-| Output (text) | USD | 0.98 | 1000000 tokens |
-| Output (text) | POINTS | 33 | 1000 tokens |
+| Service       | Currency | Amount | Per            |
+| ------------- | -------- | ------ | -------------- |
+| Input         | USD      | 0.24   | 1000000 tokens |
+| Input         | POINTS   | 8      | 1000 tokens    |
+| Output (text) | USD      | 0.98   | 1000000 tokens |
+| Output (text) | POINTS   | 33     | 1000 tokens    |
 
 **Last Checked:** 2026-11-04T16:46:07.613459
-
 
 ## Bot Information
 
@@ -44,7 +43,6 @@ All parsed rates (both currencies):
 
 **Extra:** Powered by a server managed by @meta. Learn more
 
-
 ## Architecture
 
 **Input Modalities:** text, image
@@ -52,7 +50,6 @@ All parsed rates (both currencies):
 **Output Modalities:** text
 
 **Modality:** text,image->text
-
 
 ## Technical Details
 

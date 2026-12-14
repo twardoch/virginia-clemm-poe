@@ -5,13 +5,13 @@ This document describes the architecture of Virginia Clemm Poe, including module
 ## Table of Contents
 
 1. [Architecture Overview](#architecture-overview)
-2. [Module Relationships](#module-relationships)
-3. [Data Flow](#data-flow)
-4. [PlaywrightAuthor Integration](#playwrightauthor-integration)
-5. [Extension Points](#extension-points)
-6. [Architectural Decisions](#architectural-decisions)
-7. [Performance Architecture](#performance-architecture)
-8. [Future Architecture](#future-architecture)
+1. [Module Relationships](#module-relationships)
+1. [Data Flow](#data-flow)
+1. [PlaywrightAuthor Integration](#playwrightauthor-integration)
+1. [Extension Points](#extension-points)
+1. [Architectural Decisions](#architectural-decisions)
+1. [Performance Architecture](#performance-architecture)
+1. [Future Architecture](#future-architecture)
 
 ## Architecture Overview
 
@@ -42,9 +42,9 @@ Virginia Clemm Poe follows a layered architecture pattern optimized for maintain
 ### Key Principles
 
 1. **Separation of Concerns**: Each module has a single, well-defined responsibility
-2. **Dependency Inversion**: High-level modules don't depend on low-level details
-3. **Interface Segregation**: Minimal, focused interfaces between layers
-4. **Open/Closed**: Extensible for new features without modifying existing code
+1. **Dependency Inversion**: High-level modules don't depend on low-level details
+1. **Interface Segregation**: Minimal, focused interfaces between layers
+1. **Open/Closed**: Extensible for new features without modifying existing code
 
 ## Module Relationships
 
@@ -74,36 +74,42 @@ graph TD
 ### Module Responsibilities
 
 #### `__main__.py` - CLI Interface
+
 - User interaction and command parsing
 - Argument validation and help text
 - Output formatting with Rich
 - Delegates all logic to other modules
 
 #### `api.py` - Public API
+
 - Primary programmatic interface
 - Data access and search functionality
 - Caching layer for performance
 - Type-safe return values
 
 #### `models.py` - Data Models
+
 - Pydantic models for type safety
 - Data validation and serialization
 - Business logic methods (e.g., `get_primary_cost()`)
 - Schema versioning support
 
 #### `updater.py` - Update Logic
+
 - Orchestrates data fetching from Poe API
 - Manages web scraping operations
 - Handles incremental updates
 - Error recovery and retry logic
 
 #### `browser_manager.py` - Browser Control
+
 - Abstracts browser automation details
 - Integrates with PlaywrightAuthor
 - Manages CDP connections
 - Provides async context manager interface
 
 #### `browser_pool.py` - Connection Pooling
+
 - Maintains pool of browser connections
 - Health checks and connection validation
 - Resource lifecycle management
@@ -112,24 +118,28 @@ graph TD
 ### Utility Modules
 
 #### `utils/cache.py` - Caching System
+
 - TTL-based cache with LRU eviction
 - Multiple cache instances (API, Scraping, Global)
 - Statistics tracking for monitoring
 - Decorator-based integration
 
 #### `utils/memory.py` - Memory Management
+
 - Real-time memory monitoring
 - Automatic garbage collection triggers
 - Operation-scoped memory tracking
 - Configurable thresholds and alerts
 
 #### `utils/timeout.py` - Timeout Handling
+
 - Graceful timeout with cleanup
 - Retry logic with exponential backoff
 - Context managers and decorators
 - Configurable timeout values
 
 #### `utils/crash_recovery.py` - Crash Recovery
+
 - Browser crash detection (7 types)
 - Exponential backoff retry strategy
 - Crash history and statistics
@@ -176,14 +186,17 @@ User Query → CLI/API
 ### Caching Strategy
 
 1. **API Cache** (10 min TTL)
+
    - Poe API responses
    - Reduces API calls during updates
 
-2. **Scraping Cache** (1 hour TTL)
+1. **Scraping Cache** (1 hour TTL)
+
    - Web scraping results
    - Prevents redundant browser operations
 
-3. **Global Cache** (5 min TTL)
+1. **Global Cache** (5 min TTL)
+
    - Frequently accessed computed values
    - Cross-request optimization
 
@@ -214,16 +227,19 @@ class BrowserManager:
 ### Key Integration Points
 
 1. **Browser Installation**
+
    - `playwrightauthor.browser_manager.ensure_browser()`
    - Handles Chrome detection and installation
    - Cross-platform path management
 
-2. **Configuration**
+1. **Configuration**
+
    - Uses PlaywrightAuthor's data directory
    - Consistent browser flags and settings
    - Shared cache location
 
-3. **Error Handling**
+1. **Error Handling**
+
    - Leverages PlaywrightAuthor's robust error handling
    - Falls back gracefully on browser issues
    - Consistent error messages
@@ -231,9 +247,9 @@ class BrowserManager:
 ### Benefits of External Dependency
 
 1. **Reduced Maintenance**: ~500 lines of browser code eliminated
-2. **Battle-Tested**: Used across multiple projects
-3. **Regular Updates**: Browser compatibility maintained externally
-4. **Focused Development**: Core Poe functionality remains the priority
+1. **Battle-Tested**: Used across multiple projects
+1. **Regular Updates**: Browser compatibility maintained externally
+1. **Focused Development**: Core Poe functionality remains the priority
 
 ## Extension Points
 
@@ -322,12 +338,14 @@ results = api.search_bots_advanced(filters)
 **Decision**: Use external PlaywrightAuthor package instead of implementing browser management
 
 **Rationale**:
+
 - Reduces maintenance burden significantly
 - Leverages battle-tested browser automation
 - Allows focus on core business logic
 - Easier cross-platform support
 
 **Trade-offs**:
+
 - Additional dependency
 - Less control over browser behavior
 - Must follow PlaywrightAuthor conventions
@@ -337,12 +355,14 @@ results = api.search_bots_advanced(filters)
 **Decision**: Single JSON file for all model data
 
 **Rationale**:
+
 - Simple and portable
 - Human-readable for debugging
 - Fast loading with in-memory caching
 - No database dependencies
 
 **Trade-offs**:
+
 - Limited concurrent write safety
 - Full file rewrite on updates
 - Memory usage scales with data size
@@ -352,12 +372,14 @@ results = api.search_bots_advanced(filters)
 **Decision**: Async/await throughout for I/O operations
 
 **Rationale**:
+
 - Efficient browser automation
 - Concurrent API requests
 - Better resource utilization
 - Modern Python best practices
 
 **Trade-offs**:
+
 - More complex error handling
 - Requires understanding of asyncio
 - Some libraries may not support async
@@ -367,12 +389,14 @@ results = api.search_bots_advanced(filters)
 **Decision**: Comprehensive type hints with Pydantic models
 
 **Rationale**:
+
 - Runtime validation for external data
 - Excellent IDE support
 - Self-documenting code
 - Reduces bugs significantly
 
 **Trade-offs**:
+
 - Verbose type definitions
 - Learning curve for contributors
 - Pydantic dependency
@@ -382,12 +406,14 @@ results = api.search_bots_advanced(filters)
 **Decision**: Multi-level caching with different TTLs
 
 **Rationale**:
+
 - Dramatic performance improvement
 - Reduces API rate limit pressure
 - Better user experience
 - Configurable for different use cases
 
 **Trade-offs**:
+
 - Memory usage for cache storage
 - Cache invalidation complexity
 - Potential stale data issues
@@ -446,21 +472,25 @@ async def resilient_scrape():
 ### Planned Enhancements
 
 1. **Plugin System**
+
    - Dynamic loading of extensions
    - Hook system for customization
    - Third-party integrations
 
-2. **Distributed Updates**
+1. **Distributed Updates**
+
    - Parallel scraping across machines
    - Work queue for large updates
    - Progress synchronization
 
-3. **Real-time Updates**
+1. **Real-time Updates**
+
    - WebSocket integration for live data
    - Incremental updates via webhooks
    - Change notification system
 
-4. **Advanced Analytics**
+1. **Advanced Analytics**
+
    - Historical pricing trends
    - Model popularity tracking
    - Usage pattern analysis
@@ -468,24 +498,25 @@ async def resilient_scrape():
 ### Migration Path
 
 1. **Phase 1**: Current monolithic architecture
-2. **Phase 2**: Extract interfaces for extension points
-3. **Phase 3**: Implement plugin loading system
-4. **Phase 4**: Separate core from extensions
-5. **Phase 5**: Microservices for scalability
+1. **Phase 2**: Extract interfaces for extension points
+1. **Phase 3**: Implement plugin loading system
+1. **Phase 4**: Separate core from extensions
+1. **Phase 5**: Microservices for scalability
 
 ## Design Patterns Used
 
 1. **Repository Pattern**: `api.py` acts as data repository
-2. **Factory Pattern**: Browser connection creation
-3. **Observer Pattern**: Cache invalidation notifications
-4. **Decorator Pattern**: Timeout and retry handlers
-5. **Context Manager**: Resource lifecycle management
-6. **Strategy Pattern**: Different caching strategies
-7. **Template Method**: Update workflow in `updater.py`
+1. **Factory Pattern**: Browser connection creation
+1. **Observer Pattern**: Cache invalidation notifications
+1. **Decorator Pattern**: Timeout and retry handlers
+1. **Context Manager**: Resource lifecycle management
+1. **Strategy Pattern**: Different caching strategies
+1. **Template Method**: Update workflow in `updater.py`
 
 ## Conclusion
 
 Virginia Clemm Poe's architecture prioritizes:
+
 - **Simplicity**: Easy to understand and modify
 - **Performance**: Optimized for speed and efficiency
 - **Reliability**: Comprehensive error handling

@@ -12,18 +12,17 @@ this_file: src_docs/md/models/lyria.md
 
 ### Website Pricing
 
-| Type | Cost |
-|------|------|
+| Type       | Cost                           |
+| ---------- | ------------------------------ |
 | Input Text | 1400 points per generated song |
 
 All parsed rates (both currencies):
 
-| Service | Currency | Amount | Per |
-|---|---|---|---|
-| Input (text) | POINTS | 1400 | 1 generated song |
+| Service      | Currency | Amount | Per              |
+| ------------ | -------- | ------ | ---------------- |
+| Input (text) | POINTS   | 1400   | 1 generated song |
 
 **Last Checked:** 2026-11-04T16:47:54.704425
-
 
 ## Bot Information
 
@@ -32,16 +31,15 @@ All parsed rates (both currencies):
 **Description:** Google DeepMind's Lyria 2 delivers high-quality audio generation, capable of creating diverse soundscapes and musical pieces from text prompts.
 
 Optional parameters:
-Negative prompt. Allows users to specify elements to exclude in the audio. 
-Seed for deterministic generation. e.g. "An energetic electronic dance track `no vocals`, slow tempo 1seed 123`". 
+Negative prompt. Allows users to specify elements to exclude in the audio.
+Seed for deterministic generation. e.g. "An energetic electronic dance track `no vocals`, slow tempo 1seed 123\`".
 
-Notes: 
+Notes:
 Lyria blocks prompts that name specific artists or songs (artist-intent and recitation checks)
-This bot does not support attachments. 
+This bot does not support attachments.
 This bot accepts input prompts of up to 480 tokens.
 
 **Extra:** Powered by a server managed by @google. Learn more
-
 
 ## Architecture
 
@@ -50,7 +48,6 @@ This bot accepts input prompts of up to 480 tokens.
 **Output Modalities:** audio
 
 **Modality:** text->audio
-
 
 ## Technical Details
 

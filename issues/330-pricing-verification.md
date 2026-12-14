@@ -9,11 +9,11 @@ Evidence: [`330-pricing-evidence/`](330-pricing-evidence/), one JSON per bot wit
 the collection timestamp, public profile, rendered tables, and raw rate cards.
 All 501 pages were observed after retrying hidden rate triggers.
 
-| Measure | Before | After |
-|---|---:|---:|
-| Numeric prices displayed by table | 159 | 483 |
-| Missing numeric prices | 342 | 18 |
-| Zero-cost bots displayed correctly | Incorrectly sorted/omitted | 23 |
+| Measure                            |                     Before | After |
+| ---------------------------------- | -------------------------: | ----: |
+| Numeric prices displayed by table  |                        159 |   483 |
+| Missing numeric prices             |                        342 |    18 |
+| Zero-cost bots displayed correctly | Incorrectly sorted/omitted |    23 |
 
 Amounts and denominators are parsed with Decimal. Table rows, Markdown rate
 cards, prose fees, paired currencies, scientific notation, ranges, milli-cent

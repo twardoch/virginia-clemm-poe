@@ -34,18 +34,18 @@ not a quote for an arbitrary request.
   marks a minimum tier or partial cost. The conversion is an estimate, not a
   subscription exchange rate.
 
-| Tier | Point reference cost |
-|---|---|
-| 0 | Explicit 0 points **and** $0, without an estimated or partial reference |
-| 1 | Positive, up to 9 |
-| 2 | Above 9, up to 29 |
-| 3 | Above 29, up to 99 |
-| 4 | Above 99, up to 299 |
-| 5 | Above 299, up to 999 |
-| 6 | Above 999, up to 2,999 |
-| 7 | Above 2,999 |
-| 8 | Known different billing unit or variable chained-bot cost; also unconfirmed zero |
-| 9 | No numeric pricing disclosed |
+| Tier | Point reference cost                                                             |
+| ---- | -------------------------------------------------------------------------------- |
+| 0    | Explicit 0 points **and** $0, without an estimated or partial reference          |
+| 1    | Positive, up to 9                                                                |
+| 2    | Above 9, up to 29                                                                |
+| 3    | Above 29, up to 99                                                               |
+| 4    | Above 99, up to 299                                                              |
+| 5    | Above 299, up to 999                                                             |
+| 6    | Above 999, up to 2,999                                                           |
+| 7    | Above 2,999                                                                      |
+| 8    | Known different billing unit or variable chained-bot cost; also unconfirmed zero |
+| 9    | No numeric pricing disclosed                                                     |
 
 Tiers always use points, even when viewing USD. Filters combine output Modality,
 Creator and Tier. A multimodal bot appears in every applicable output filter.

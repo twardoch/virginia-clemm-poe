@@ -12,29 +12,28 @@ this_file: src_docs/md/models/glm-5.3-flash-el.md
 
 ### API Pricing (USD)
 
-| Type | Cost |
-|------|------|
-| Prompt | $7.58E-8/token |
+| Type       | Cost            |
+| ---------- | --------------- |
+| Prompt     | $7.58E-8/token  |
 | Completion | $2.525E-7/token |
 
 ### Website Pricing
 
-| Type | Cost |
-|------|------|
-| Input Text | 3 points/1k tokens |
+| Type          | Cost                                 |
+| ------------- | ------------------------------------ |
+| Input Text    | 3 points/1k tokens                   |
 | Output (Text) | $0.25/1M tokens · 9 points/1k tokens |
 
 All parsed rates (both currencies):
 
-| Service | Currency | Amount | Per |
-|---|---|---|---|
-| Input (text) | USD | 0.076 | 1000000 tokens |
-| Input (text) | POINTS | 3 | 1000 tokens |
-| Output (text) | USD | 0.25 | 1000000 tokens |
-| Output (text) | POINTS | 9 | 1000 tokens |
+| Service       | Currency | Amount | Per            |
+| ------------- | -------- | ------ | -------------- |
+| Input (text)  | USD      | 0.076  | 1000000 tokens |
+| Input (text)  | POINTS   | 3      | 1000 tokens    |
+| Output (text) | USD      | 0.25   | 1000000 tokens |
+| Output (text) | POINTS   | 9      | 1000 tokens    |
 
 **Last Checked:** 2026-11-04T16:51:00.502806
-
 
 ## Bot Information
 
@@ -46,7 +45,6 @@ This bot supports optional parameters for additional customization.
 
 **Extra:** Powered by a server managed by @empiriolabsai. Learn more
 
-
 ## Architecture
 
 **Input Modalities:** text, image, video
@@ -54,7 +52,6 @@ This bot supports optional parameters for additional customization.
 **Output Modalities:** text
 
 **Modality:** text,image,video->text
-
 
 ## Technical Details
 

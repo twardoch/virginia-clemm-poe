@@ -7,11 +7,13 @@ Virginia Clemm Poe provides a comprehensive command-line interface built with Py
 ## Command Structure
 
 All commands follow the pattern:
+
 ```bash
 virginia-clemm-poe <command> [options]
 ```
 
 Get help for any command:
+
 ```bash
 virginia-clemm-poe <command> --help
 ```
@@ -21,6 +23,7 @@ virginia-clemm-poe <command> --help
 ### Setup and Configuration
 
 #### `setup`
+
 Set up Chrome browser for web scraping - required before first update.
 
 ```bash
@@ -32,22 +35,26 @@ virginia-clemm-poe setup --verbose
 ```
 
 **What it does:**
+
 - Detects existing Chrome/Chromium installations
 - Downloads Chrome for Testing if needed (~200MB)
 - Configures browser automation with DevTools Protocol
 - Verifies browser can launch successfully
 
 **System requirements:**
+
 - Available disk space: ~200MB
 - Network access for browser download
 - Write permissions to cache directory
 
 **Installation locations:**
+
 - **macOS**: `~/Library/Caches/virginia-clemm-poe/`
 - **Linux**: `~/.cache/virginia-clemm-poe/`
 - **Windows**: `%LOCALAPPDATA%\virginia-clemm-poe\`
 
 #### `status`
+
 Check system health and data freshness.
 
 ```bash
@@ -59,12 +66,14 @@ virginia-clemm-poe status --verbose
 ```
 
 **Checks performed:**
+
 - ✅ Browser installation and accessibility
 - ✅ Model dataset existence and freshness
 - ✅ POE_API_KEY environment variable
 - ✅ System dependencies
 
 **Sample output:**
+
 ```
 Virginia Clemm Poe Status
 
@@ -86,6 +95,7 @@ API Key Status:
 ```
 
 #### `doctor`
+
 Comprehensive diagnostic tool for troubleshooting.
 
 ```bash
@@ -97,20 +107,23 @@ virginia-clemm-poe doctor --verbose
 ```
 
 **Diagnostic checks:**
+
 1. **Python Version**: Ensures Python 3.12+ compatibility
-2. **API Key**: Validates POE_API_KEY and tests connectivity
-3. **Browser**: Verifies browser installation and launch capability
-4. **Network**: Tests connectivity to poe.com
-5. **Dependencies**: Checks all required packages
-6. **Data File**: Validates JSON structure and content
+1. **API Key**: Validates POE_API_KEY and tests connectivity
+1. **Browser**: Verifies browser installation and launch capability
+1. **Network**: Tests connectivity to poe.com
+1. **Dependencies**: Checks all required packages
+1. **Data File**: Validates JSON structure and content
 
 **Exit codes:**
+
 - `0`: All checks passed
 - `1`: Issues found that need attention
 
 ### Data Management
 
 #### `update`
+
 Fetch latest model data from Poe - run weekly or when new models appear.
 
 ```bash
@@ -137,14 +150,16 @@ virginia-clemm-poe update --verbose
 ```
 
 **Update process:**
+
 1. Fetches all models from Poe API
-2. Launches Chrome for web scraping
-3. Visits each model's page to extract pricing and metadata
-4. Saves enriched dataset to local JSON file
+1. Launches Chrome for web scraping
+1. Visits each model's page to extract pricing and metadata
+1. Saves enriched dataset to local JSON file
 
 **Parameters:**
+
 - `--info`: Update only bot information
-- `--pricing`: Update only pricing information  
+- `--pricing`: Update only pricing information
 - `--all`: Update both (default)
 - `--force`: Update even models with existing data
 - `--api_key`: Override POE_API_KEY environment variable
@@ -152,11 +167,13 @@ virginia-clemm-poe update --verbose
 - `--verbose`: Enable detailed logging
 
 **Performance:**
+
 - Full update: 5-15 minutes for ~240 models
 - Partial updates: 1-5 minutes depending on changes
 - Incremental: Only updates models missing data
 
 #### `clear-cache`
+
 Clear cache and stored data.
 
 ```bash
@@ -174,10 +191,12 @@ virginia-clemm-poe clear-cache --verbose
 ```
 
 **Cache types:**
+
 - **Model data**: Local JSON dataset
 - **Browser cache**: Chrome user data and profiles
 
 #### `cache`
+
 Monitor cache performance and statistics.
 
 ```bash
@@ -192,6 +211,7 @@ virginia-clemm-poe cache --verbose
 ```
 
 **Statistics shown:**
+
 - Cache hit rates and miss rates
 - Total requests and performance
 - Memory usage and evictions
@@ -200,6 +220,7 @@ virginia-clemm-poe cache --verbose
 ### Data Query Commands
 
 #### `search`
+
 Find models by name or ID - primary discovery command.
 
 ```bash
@@ -217,18 +238,21 @@ virginia-clemm-poe search claude --verbose
 ```
 
 **Search features:**
+
 - Case-insensitive substring matching
 - Searches both model IDs and names
 - Fuzzy matching for partial terms
 - Formatted table output with Rich
 
 **Parameters:**
+
 - `query`: Search term (required)
 - `--show_pricing`: Display pricing columns (default: True)
 - `--show_bot_info`: Include creator and description (default: False)
 - `--verbose`: Enable detailed logging
 
 **Sample output:**
+
 ```
                 Models matching 'claude'                
 ┏━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━┳━━━━━━━┳━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━┓
@@ -241,6 +265,7 @@ Found 2 models
 ```
 
 #### `list`
+
 List all available models with summary statistics.
 
 ```bash
@@ -258,11 +283,13 @@ virginia-clemm-poe list --verbose
 ```
 
 **Parameters:**
+
 - `--with_pricing`: Filter to models with pricing data
 - `--limit`: Maximum number of models to show
 - `--verbose`: Enable detailed logging
 
 **Sample output:**
+
 ```
           Poe Models Summary           
 ┏━━━━━━━━━━━━━━┳━━━━━━━━━━━━━┳━━━━━━━━━━━━━┓
@@ -282,15 +309,16 @@ Showing 244 models:
 
 The CLI respects these environment variables:
 
-| Variable | Description | Default |
-|----------|-------------|---------|
-| `POE_API_KEY` | Your Poe API key (required) | None |
-| `VCP_HEADLESS` | Run browser in headless mode | `true` |
-| `VCP_TIMEOUT` | Browser timeout in milliseconds | `30000` |
-| `VCP_LOG_LEVEL` | Logging level (DEBUG, INFO, WARNING, ERROR) | `INFO` |
-| `VCP_CACHE_DIR` | Cache directory location | Platform default |
+| Variable        | Description                                 | Default          |
+| --------------- | ------------------------------------------- | ---------------- |
+| `POE_API_KEY`   | Your Poe API key (required)                 | None             |
+| `VCP_HEADLESS`  | Run browser in headless mode                | `true`           |
+| `VCP_TIMEOUT`   | Browser timeout in milliseconds             | `30000`          |
+| `VCP_LOG_LEVEL` | Logging level (DEBUG, INFO, WARNING, ERROR) | `INFO`           |
+| `VCP_CACHE_DIR` | Cache directory location                    | Platform default |
 
 Example configuration:
+
 ```bash
 export POE_API_KEY="your_poe_api_key_here"
 export VCP_LOG_LEVEL="DEBUG"
@@ -380,18 +408,21 @@ virginia-clemm-poe cache
 The CLI uses Rich for beautiful terminal output:
 
 ### Table Formatting
+
 - **Borders**: Unicode box-drawing characters
 - **Colors**: Syntax highlighting for different data types
 - **Alignment**: Smart column alignment based on content
 - **Wrapping**: Automatic text wrapping for long descriptions
 
 ### Status Indicators
+
 - ✅ **Green checkmark**: Success/available
-- ❌ **Red X**: Error/unavailable  
+- ❌ **Red X**: Error/unavailable
 - ⚠️ **Yellow warning**: Caution/needs attention
 - 🔄 **Blue info**: Processing/informational
 
 ### Progress Indicators
+
 - Spinner animations for long operations
 - Progress bars for batch updates
 - Real-time status updates during scraping
@@ -401,6 +432,7 @@ The CLI uses Rich for beautiful terminal output:
 ### Exit Codes
 
 Commands return standard exit codes for automation:
+
 - `0`: Success
 - `1`: Error or failure
 - `2`: Invalid arguments
@@ -473,9 +505,9 @@ jobs:
 ### Optimization Strategies
 
 1. **Selective Updates**: Use `--pricing` or `--info` for faster updates
-2. **Cache Management**: Monitor cache hit rates with `cache` command
-3. **Incremental Updates**: Avoid `--force` unless necessary
-4. **Network Optimization**: Increase timeout for slow connections
+1. **Cache Management**: Monitor cache hit rates with `cache` command
+1. **Incremental Updates**: Avoid `--force` unless necessary
+1. **Network Optimization**: Increase timeout for slow connections
 
 ### Resource Management
 
@@ -524,12 +556,14 @@ exit 1
 The CLI stores configuration in platform-appropriate locations:
 
 **Linux/macOS:**
+
 - Config: `~/.config/virginia-clemm-poe/config.json`
 - Data: `~/.local/share/virginia-clemm-poe/`
 - Cache: `~/.cache/virginia-clemm-poe/`
 - Logs: `~/.local/share/virginia-clemm-poe/logs/`
 
 **Windows:**
+
 - Config: `%APPDATA%\virginia-clemm-poe\config.json`
 - Data: `%LOCALAPPDATA%\virginia-clemm-poe\`
 - Cache: `%LOCALAPPDATA%\virginia-clemm-poe\cache\`

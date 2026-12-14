@@ -12,20 +12,19 @@ this_file: src_docs/md/models/elevenlabs-music.md
 
 ### Website Pricing
 
-| Type | Cost |
-|------|------|
+| Type       | Cost                  |
+| ---------- | --------------------- |
 | Total Cost | 47,334 points/message |
 
 All parsed rates (both currencies):
 
-| Service | Currency | Amount | Per |
-|---|---|---|---|
-| Total cost | USD | 3.55 | 1 message |
-| Total cost | USD | 1.42 | 1 message |
-| Total cost | POINTS | 47334 | 1 message |
+| Service    | Currency | Amount | Per       |
+| ---------- | -------- | ------ | --------- |
+| Total cost | USD      | 3.55   | 1 message |
+| Total cost | USD      | 1.42   | 1 message |
+| Total cost | POINTS   | 47334  | 1 message |
 
 **Last Checked:** 2026-11-04T16:44:13.351125
-
 
 ## Bot Information
 
@@ -40,7 +39,6 @@ Note: Prompt input cannot exceed 2,000 characters.
 
 **Extra:** Powered by a server managed by @elevenlabsco. Learn more
 
-
 ## Architecture
 
 **Input Modalities:** text
@@ -48,7 +46,6 @@ Note: Prompt input cannot exceed 2,000 characters.
 **Output Modalities:** text
 
 **Modality:** text->text
-
 
 ## Technical Details
 

@@ -12,19 +12,18 @@ this_file: src_docs/md/models/wan-animate.md
 
 ### Website Pricing
 
-| Type | Cost |
-|------|------|
+| Type             | Cost                          |
+| ---------------- | ----------------------------- |
 | Video Generation | 2500 points ($0.076) / second |
 
 All parsed rates (both currencies):
 
-| Service | Currency | Amount | Per |
-|---|---|---|---|
-| Video Generation | USD | 0.076 | 1 second |
-| Video Generation | POINTS | 2500 | 1 second |
+| Service          | Currency | Amount | Per      |
+| ---------------- | -------- | ------ | -------- |
+| Video Generation | USD      | 0.076  | 1 second |
+| Video Generation | POINTS   | 2500   | 1 second |
 
 **Last Checked:** 2026-11-04T16:50:28.453044
-
 
 ## Bot Information
 
@@ -35,7 +34,6 @@ The bot supports only four file types: JPEG, PNG, WebP, and MP4
 
 **Extra:** Powered by a server managed by @fal. Learn more
 
-
 ## Architecture
 
 **Input Modalities:** text
@@ -43,7 +41,6 @@ The bot supports only four file types: JPEG, PNG, WebP, and MP4
 **Output Modalities:** video
 
 **Modality:** text->video
-
 
 ## Technical Details
 

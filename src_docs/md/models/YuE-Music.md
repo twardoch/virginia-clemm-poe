@@ -12,19 +12,18 @@ this_file: src_docs/md/models/YuE-Music.md
 
 ### Website Pricing
 
-| Type | Cost |
-|------|------|
+| Type         | Cost                           |
+| ------------ | ------------------------------ |
 | Music Output | 50000 points ($1.52) / message |
 
 All parsed rates (both currencies):
 
-| Service | Currency | Amount | Per |
-|---|---|---|---|
-| Music Output | USD | 1.52 | 1 message |
-| Music Output | POINTS | 50000 | 1 message |
+| Service      | Currency | Amount | Per       |
+| ------------ | -------- | ------ | --------- |
+| Music Output | USD      | 1.52   | 1 message |
+| Music Output | POINTS   | 50000  | 1 message |
 
 **Last Checked:** 2026-11-04T16:33:38.909295
-
 
 ## Bot Information
 
@@ -33,6 +32,7 @@ All parsed rates (both currencies):
 **Description:** YuE is a groundbreaking series of open-source foundation models designed for music generation, specifically for transforming lyrics into full songs (lyrics2song). It can generate a complete song, that includes both a catchy vocal track and accompaniment track.
 
 Please include both verses and chorus in your videos, like below:
+
 ```
 \[verse\]
 line 1
@@ -43,10 +43,10 @@ line 1
 line 2
 -
 ```
+
 You can control genre/ song voices, etc. by describing it with --genres.
 
 **Extra:** Powered by a server managed by @fal. Learn more
-
 
 ## Architecture
 
@@ -55,7 +55,6 @@ You can control genre/ song voices, etc. by describing it with --genres.
 **Output Modalities:** Unknown
 
 **Modality:** unknown
-
 
 ## Technical Details
 

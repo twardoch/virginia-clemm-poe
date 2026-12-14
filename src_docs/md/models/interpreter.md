@@ -12,18 +12,17 @@ this_file: src_docs/md/models/interpreter.md
 
 ### Website Pricing
 
-| Type | Cost |
-|------|------|
+| Type         | Cost                                                                              |
+| ------------ | --------------------------------------------------------------------------------- |
 | Message Cost | Interpreter costs 1 point per message, plus the rates of any other bots it calls. |
 
 All parsed rates (both currencies):
 
-| Service | Currency | Amount | Per |
-|---|---|---|---|
-| Message cost | POINTS | From 1 | 1 message |
+| Service      | Currency | Amount | Per       |
+| ------------ | -------- | ------ | --------- |
+| Message cost | POINTS   | From 1 | 1 message |
 
 **Last Checked:** 2026-11-04T16:48:27.770460
-
 
 ## Bot Information
 
@@ -33,7 +32,6 @@ All parsed rates (both currencies):
 
 **Extra:** Runs inside Poe's protected environment. Learn more
 
-
 ## Architecture
 
 **Input Modalities:** text, image, video, audio
@@ -41,7 +39,6 @@ All parsed rates (both currencies):
 **Output Modalities:** text
 
 **Modality:** text,image,video,audio->text
-
 
 ## Technical Details
 

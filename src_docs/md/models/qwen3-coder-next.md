@@ -12,29 +12,28 @@ this_file: src_docs/md/models/qwen3-coder-next.md
 
 ### API Pricing (USD)
 
-| Type | Cost |
-|------|------|
-| Prompt | $5.051E-7/token |
+| Type       | Cost                |
+| ---------- | ------------------- |
+| Prompt     | $5.051E-7/token     |
 | Completion | $0.0000012121/token |
 
 ### Website Pricing
 
-| Type | Cost |
-|------|------|
-| Input Text | 17 points/1k tokens |
+| Type          | Cost                                  |
+| ------------- | ------------------------------------- |
+| Input Text    | 17 points/1k tokens                   |
 | Output (Text) | $1.21/1M tokens · 40 points/1k tokens |
 
 All parsed rates (both currencies):
 
-| Service | Currency | Amount | Per |
-|---|---|---|---|
-| Input (text) | USD | 0.51 | 1000000 tokens |
-| Input (text) | POINTS | 17 | 1000 tokens |
-| Output (text) | USD | 1.21 | 1000000 tokens |
-| Output (text) | POINTS | 40 | 1000 tokens |
+| Service       | Currency | Amount | Per            |
+| ------------- | -------- | ------ | -------------- |
+| Input (text)  | USD      | 0.51   | 1000000 tokens |
+| Input (text)  | POINTS   | 17     | 1000 tokens    |
+| Output (text) | USD      | 1.21   | 1000000 tokens |
+| Output (text) | POINTS   | 40     | 1000 tokens    |
 
 **Last Checked:** 2026-11-04T16:45:51.810454
-
 
 ## Bot Information
 
@@ -44,7 +43,6 @@ All parsed rates (both currencies):
 
 **Extra:** Powered by a server managed by @alibaba. Learn more
 
-
 ## Architecture
 
 **Input Modalities:** text
@@ -52,7 +50,6 @@ All parsed rates (both currencies):
 **Output Modalities:** text
 
 **Modality:** text->text
-
 
 ## Technical Details
 

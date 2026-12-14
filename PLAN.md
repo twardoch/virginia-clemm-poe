@@ -27,6 +27,7 @@ screenshots. Reject unsupported capabilities explicitly. Hidden/background modes
 are deferred: true headless is the only default promising no visible UI.
 
 Official API references consulted:
+
 - https://developer.chrome.com/docs/automation-and-testing/headless
 - https://playwright.dev/python/docs/api/class-browsertype
 - https://playwright.dev/python/docs/auth
@@ -72,7 +73,7 @@ parity, additional provider methods, Intel hardware, typed-text delivery and Sta
 Manager remain documented follow-up coverage rather than inferred successes.
 Verified issue 340 implementation tasks are recorded in CHANGELOG.md.
 
----
+______________________________________________________________________
 
 # Virginia Clemm Poe - Development Plan
 
@@ -105,12 +106,15 @@ The Poe API has introduced native pricing information in a new format, requiring
 ## Phase 9: Dual Pricing Model Support (IN PROGRESS - Started 2025-10-15)
 
 ### Objective
+
 Refactor the entire pricing system to support both the new API pricing format (dollars per token) and the existing scraped pricing format (points per message), with API pricing as the authoritative source.
 
 ### Context & Analysis
 
 #### New API Pricing Format
+
 The Poe API now returns pricing information directly:
+
 ```json
 "pricing": {
   "prompt": "0.0000011",      // dollars per input token
@@ -121,7 +125,9 @@ The Poe API now returns pricing information directly:
 ```
 
 #### Existing Scraped Pricing Format
+
 Our current scraped pricing provides different metrics:
+
 ```json
 "pricing": {
   "checked_at": "2025-09-20 12:03:46",
@@ -150,52 +156,63 @@ UnifiedPricing      # Container for both pricing types
 ```
 
 Key design principles:
+
 1. **API First**: API pricing is the single source of truth when available
-2. **Graceful Fallback**: Use scraped pricing when API pricing unavailable
-3. **Dual Display**: Show both pricing types when both exist
-4. **Backward Compatible**: Support models with only scraped pricing
+1. **Graceful Fallback**: Use scraped pricing when API pricing unavailable
+1. **Dual Display**: Show both pricing types when both exist
+1. **Backward Compatible**: Support models with only scraped pricing
 
 #### 9.2 Implementation Strategy
 
 ##### Phase 9.2.1: Data Model Refactoring
+
 1. Create new pricing models:
+
    - `ApiPricing`: For dollar-based API pricing
    - `ScrapedPricingDetails`: Renamed from current `PricingDetails`
    - `ScrapedPricing`: Renamed from current `Pricing`
    - `UnifiedPricing`: New container model
 
-2. Update `PoeBot`:
+1. Update `PoeBot`:
+
    - Replace `pricing: Pricing` with `pricing: UnifiedPricing`
    - Add migration logic for existing data
    - Implement conversion utilities
 
 ##### Phase 9.2.2: Updater Refactoring
+
 1. Parse API pricing into `ApiPricing` model
-2. Keep scraping logic for `ScrapedPricing`
-3. Merge both into `UnifiedPricing`
-4. Implement intelligent update strategy:
+1. Keep scraping logic for `ScrapedPricing`
+1. Merge both into `UnifiedPricing`
+1. Implement intelligent update strategy:
    - Always update API pricing from API
    - Only scrape if missing scraped pricing or force flag
    - Preserve existing scraped data when updating API data
 
 ##### Phase 9.2.3: Display & CLI Updates
+
 1. Unified pricing display logic:
+
    - Primary line: API pricing in $/token
    - Secondary line: Scraped pricing in points
    - Smart formatting based on available data
 
-2. Enhanced CLI commands:
+1. Enhanced CLI commands:
+
    - `--show-pricing`: Display detailed pricing breakdown
    - `--pricing-format`: Choose display format (api/scraped/both)
    - Cost calculator updates for dual pricing
 
 ##### Phase 9.2.4: Migration & Compatibility
+
 1. Data migration script:
+
    - Convert existing `Pricing` to `ScrapedPricing`
    - Wrap in `UnifiedPricing` container
    - Preserve all existing data
 
-2. Backward compatibility:
+1. Backward compatibility:
+
    - Support old JSON format on load
    - Auto-migrate on first update
    - Version field in JSON for format detection
@@ -296,31 +313,34 @@ async def update_model_pricing(model: PoeBot, api_data: dict, force_scrape: bool
 ### Success Metrics
 
 1. **Data Integrity**: 100% of models with API pricing properly stored
-2. **Backward Compatibility**: Zero data loss during migration
-3. **Performance**: <10% increase in update time despite dual sources
-4. **User Experience**: Clear, unified pricing display in all commands
-5. **Test Coverage**: >95% coverage for pricing-related code
+1. **Backward Compatibility**: Zero data loss during migration
+1. **Performance**: \<10% increase in update time despite dual sources
+1. **User Experience**: Clear, unified pricing display in all commands
+1. **Test Coverage**: >95% coverage for pricing-related code
 
 ### Risk Mitigation
 
 1. **API Changes**: Abstract pricing parsers for easy updates
-2. **Data Loss**: Comprehensive backup before migration
-3. **Performance**: Parallel processing for API and scraping
-4. **User Confusion**: Clear documentation and help text
+1. **Data Loss**: Comprehensive backup before migration
+1. **Performance**: Parallel processing for API and scraping
+1. **User Confusion**: Clear documentation and help text
 
 ### Testing Strategy
 
 1. **Unit Tests**:
+
    - Model validation with various pricing combinations
    - Migration logic with edge cases
    - Display formatting with all scenarios
 
-2. **Integration Tests**:
+1. **Integration Tests**:
+
    - Full update cycle with both pricing sources
    - CLI commands with unified pricing
    - Data persistence and loading
 
-3. **Regression Tests**:
+1. **Regression Tests**:
+
    - Existing functionality remains intact
    - Old data formats still loadable
    - Performance benchmarks maintained
@@ -328,18 +348,21 @@ async def update_model_pricing(model: PoeBot, api_data: dict, force_scrape: bool
 ## Phase 10: Future Enhancements (After Phase 9)
 
 ### 10.1 Advanced Pricing Analytics
+
 - Historical pricing tracking with trends
 - Cost optimization recommendations
 - Price-performance analysis
 - Usage-based cost projections
 
 ### 10.2 Enhanced Data Export
+
 - Export both pricing formats
 - Custom export templates
 - Pricing comparison reports
 - Bulk pricing updates via CSV
 
 ### 10.3 Real-time Pricing Updates
+
 - Webhook support for API pricing changes
 - Automatic background updates
 - Price change notifications
@@ -348,6 +371,7 @@ async def update_model_pricing(model: PoeBot, api_data: dict, force_scrape: bool
 ## Implementation Timeline
 
 ### Week 1 (2025-10-15 to 2025-10-22)
+
 - [x] Analyze new API format
 - [x] Design unified pricing model
 - [ ] Implement new model classes
@@ -355,6 +379,7 @@ async def update_model_pricing(model: PoeBot, api_data: dict, force_scrape: bool
 - [ ] Update data persistence
 
 ### Week 2 (2025-10-23 to 2025-10-29)
+
 - [ ] Refactor updater for dual sources
 - [ ] Implement parallel update strategy
 - [ ] Update CLI display logic
@@ -362,6 +387,7 @@ async def update_model_pricing(model: PoeBot, api_data: dict, force_scrape: bool
 - [ ] Comprehensive testing
 
 ### Week 3 (2025-10-30 to 2025-11-05)
+
 - [ ] Performance optimization
 - [ ] Documentation updates
 - [ ] User migration guide
@@ -371,11 +397,13 @@ async def update_model_pricing(model: PoeBot, api_data: dict, force_scrape: bool
 ## Long-term Vision
 
 Transform Virginia Clemm Poe into the definitive Poe.com model intelligence platform with:
+
 - **Comprehensive Pricing Intelligence**: Complete understanding of all pricing models
 - **Real-time Market Analysis**: Track pricing trends across all providers
 - **Cost Optimization Engine**: Recommend best models for specific use cases
 - **Enterprise Integration**: API endpoints for programmatic access
 - **Predictive Analytics**: Forecast pricing changes and model availability
+
 ## Issue 330
 
 - [x] Package all 28 vendor handles and discover complete Created lists.

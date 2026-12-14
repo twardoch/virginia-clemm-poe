@@ -12,22 +12,21 @@ this_file: src_docs/md/models/wan2.7-image.md
 
 ### Website Pricing
 
-| Type | Cost |
-|------|------|
-| Wan 2.7 Image | $0.030/img · 1,000 pts/img |
+| Type              | Cost                       |
+| ----------------- | -------------------------- |
+| Wan 2.7 Image     | $0.030/img · 1,000 pts/img |
 | Wan 2.7 Image Pro | $0.075/img · 2,500 pts/img |
 
 All parsed rates (both currencies):
 
-| Service | Currency | Amount | Per |
-|---|---|---|---|
-| Wan 2.7 Image | USD | 0.030 | 1 image |
-| Wan 2.7 Image | POINTS | 1000 | 1 image |
-| Wan 2.7 Image Pro | USD | 0.075 | 1 image |
-| Wan 2.7 Image Pro | POINTS | 2500 | 1 image |
+| Service           | Currency | Amount | Per     |
+| ----------------- | -------- | ------ | ------- |
+| Wan 2.7 Image     | USD      | 0.030  | 1 image |
+| Wan 2.7 Image     | POINTS   | 1000   | 1 image |
+| Wan 2.7 Image Pro | USD      | 0.075  | 1 image |
+| Wan 2.7 Image Pro | POINTS   | 2500   | 1 image |
 
 **Last Checked:** 2026-11-04T16:47:13.982441
-
 
 ## Bot Information
 
@@ -36,12 +35,14 @@ All parsed rates (both currencies):
 **Description:** Wan2.7 Image is Alibaba's Wan 2.7 series image generation and editing model, supporting text-to-image, image editing, interactive editing with bounding boxes, and cohesive image set generation from a single prompt. The Pro variant supports up to 4K output resolution with enhanced quality, while the Standard variant offers faster generation at lower cost.
 
 Notes:
+
 - This model is served from the Singapore region.
 - Upload 1-9 images to enable image editing mode. Without images, the bot operates in text-to-image generation mode.
 - Responses may take 10-60 seconds depending on resolution, number of images, model variant, and whether thinking mode is enabled.
 - Prompt has a max of 5,000 characters.
 
 Attachments (Image Editing Mode):
+
 - Attach 1-9 images (JPEG, PNG, BMP, WEBP) with a text instruction to edit them.
 - Input image resolution must be between 240-8000 pixels per side with an aspect ratio between 1:8 and 8:1.
 - Maximum file size per image: 20 MB.
@@ -53,7 +54,6 @@ This bot supports optional parameters for additional customization.
 
 **Extra:** Powered by a server managed by @empiriolabsai. Learn more
 
-
 ## Architecture
 
 **Input Modalities:** text
@@ -61,7 +61,6 @@ This bot supports optional parameters for additional customization.
 **Output Modalities:** image
 
 **Modality:** text->image
-
 
 ## Technical Details
 

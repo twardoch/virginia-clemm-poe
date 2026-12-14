@@ -12,22 +12,21 @@ this_file: src_docs/md/models/lyria-3.md
 
 ### Website Pricing
 
-| Type | Cost |
-|------|------|
-| Base | $0.04/message · 1,334 points/message |
+| Type      | Cost                                 |
+| --------- | ------------------------------------ |
+| Base      | $0.04/message · 1,334 points/message |
 | Full Song | $0.08/message · 2,667 points/message |
 
 All parsed rates (both currencies):
 
-| Service | Currency | Amount | Per |
-|---|---|---|---|
-| Base | USD | 0.04 | 1 message |
-| Base | POINTS | 1334 | 1 message |
-| Full song | USD | 0.08 | 1 message |
-| Full song | POINTS | 2667 | 1 message |
+| Service   | Currency | Amount | Per       |
+| --------- | -------- | ------ | --------- |
+| Base      | USD      | 0.04   | 1 message |
+| Base      | POINTS   | 1334   | 1 message |
+| Full song | USD      | 0.08   | 1 message |
+| Full song | POINTS   | 2667   | 1 message |
 
 **Last Checked:** 2026-11-04T16:46:00.452870
-
 
 ## Bot Information
 
@@ -43,7 +42,6 @@ Lyria blocks prompts that name specific artists or songs (artist-intent and reci
 
 **Extra:** Powered by a server managed by @google. Learn more
 
-
 ## Architecture
 
 **Input Modalities:** text
@@ -51,7 +49,6 @@ Lyria blocks prompts that name specific artists or songs (artist-intent and reci
 **Output Modalities:** audio
 
 **Modality:** text->audio
-
 
 ## Technical Details
 

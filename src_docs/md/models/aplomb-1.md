@@ -13,7 +13,7 @@ this_file: src_docs/md/models/aplomb-1.md
 ### API Pricing (USD)
 
 | Type | Cost |
-|------|------|
+| ---- | ---- |
 
 ## Bot Information
 
@@ -27,7 +27,6 @@ This bot supports optional parameters for additional customization.
 
 **Extra:** Powered by a server managed by @empiriolabsai. Learn more
 
-
 ## Architecture
 
 **Input Modalities:** text, image, video
@@ -35,7 +34,6 @@ This bot supports optional parameters for additional customization.
 **Output Modalities:** text
 
 **Modality:** text,image,video->text
-
 
 ## Technical Details
 

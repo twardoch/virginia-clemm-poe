@@ -12,32 +12,31 @@ this_file: src_docs/md/models/gpt-image-2.md
 
 ### API Pricing (USD)
 
-| Type | Cost |
-|------|------|
-| Prompt | $0.0000050505/token |
-| Completion | $0.000030303/token |
+| Type       | Cost                |
+| ---------- | ------------------- |
+| Prompt     | $0.0000050505/token |
+| Completion | $0.000030303/token  |
 
 ### Website Pricing
 
-| Type | Cost |
-|------|------|
-| Input Text | 167 points/1k tokens |
-| Input Image | 267 points/1k tokens |
+| Type          | Cost                                     |
+| ------------- | ---------------------------------------- |
+| Input Text    | 167 points/1k tokens                     |
+| Input Image   | 267 points/1k tokens                     |
 | Output (Text) | $30.30/1M tokens · 1000 points/1k tokens |
 
 All parsed rates (both currencies):
 
-| Service | Currency | Amount | Per |
-|---|---|---|---|
-| Input (text) | USD | 5.05 | 1000000 tokens |
-| Input (text) | POINTS | 167 | 1000 tokens |
-| Input (image) | USD | 8.08 | 1000000 tokens |
-| Input (image) | POINTS | 267 | 1000 tokens |
-| Output (text) | USD | 30.30 | 1000000 tokens |
-| Output (text) | POINTS | 1000 | 1000 tokens |
+| Service       | Currency | Amount | Per            |
+| ------------- | -------- | ------ | -------------- |
+| Input (text)  | USD      | 5.05   | 1000000 tokens |
+| Input (text)  | POINTS   | 167    | 1000 tokens    |
+| Input (image) | USD      | 8.08   | 1000000 tokens |
+| Input (image) | POINTS   | 267    | 1000 tokens    |
+| Output (text) | USD      | 30.30  | 1000000 tokens |
+| Output (text) | POINTS   | 1000   | 1000 tokens    |
 
 **Last Checked:** 2026-11-04T16:40:25.370373
-
 
 ## Bot Information
 
@@ -53,7 +52,6 @@ Enable use mask by toggling it on or by typing use_mask in the prompt. This opti
 
 **Extra:** Powered by a server managed by @openai. Learn more
 
-
 ## Architecture
 
 **Input Modalities:** text, image
@@ -61,7 +59,6 @@ Enable use mask by toggling it on or by typing use_mask in the prompt. This opti
 **Output Modalities:** image
 
 **Modality:** text,image->image
-
 
 ## Technical Details
 

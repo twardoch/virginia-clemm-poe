@@ -30,43 +30,43 @@ Published v1.0.39 and verified all 540 live files plus the normal public catalog
 
 ## Removed or consolidated handles
 
-| Previous handle | Result |
-|---|---|
-| DeepSeek-V3.2-Exp | Private/inaccessible |
-| DeepSeek-V4-Pro-N | Private/inaccessible |
-| Kimi-K2-Instruct-N | Private/inaccessible |
-| MiMo-V2-Flash | Private/inaccessible |
-| Muse-Spark-1.1 | Alias of muse-spark-1-1 |
-| Qwen-V3.8-Max | Private/inaccessible |
-| Qwen3-235B-0527-T | Alias of Qwen-3-235B-2507-T |
-| Qwen3-Coder-Next-N | Private/inaccessible |
-| Search-OSL | Private/inaccessible |
-| Wan-2.6-N | Private/inaccessible |
-| amazon-nova-reel-1.1 | Private/inaccessible |
-| deepseek-v4-0731 | Private/inaccessible |
-| deepseek-v4-pro-0813-ds | Deleted/unavailable |
-| deepseek-v4.1-1017 | Private/inaccessible |
-| deepseek-vision-exp | Private/inaccessible |
-| ds-v4.1-flash-el | Private/inaccessible |
-| gemma-4-31b-n | Private/inaccessible |
-| glm-4.6v-n | Private/inaccessible |
-| glm-5.2-n | Private/inaccessible |
-| gpt-oss-20b-n | Private/inaccessible |
-| hy3-n | Private/inaccessible |
-| kimi-k2.7-code-n | Private/inaccessible |
-| mimo-v2.6-flash-xiaomi | Deleted/unavailable |
-| minimax-speech-2.8 | Private/inaccessible |
-| qwen3-235b-a22b-n | Private/inaccessible |
-| qwen3-coder-480b-n | Private/inaccessible |
-| qwen3-max-n | Private/inaccessible |
-| qwen3-next-80b | Private/inaccessible |
-| qwen3-next-80b-think | Private/inaccessible |
-| qwen3-vl-235b-a22b-i | Private/inaccessible |
-| qwen3-vl-235b-a22b-t | Private/inaccessible |
-| qwen3.8-2.4t-a95b-n | Private/inaccessible |
-| qwen3.8-27b-alibaba | Deleted/unavailable |
-| z9340pub | Deleted/unavailable |
-| ztest-9233 | Deleted/unavailable |
+| Previous handle         | Result                      |
+| ----------------------- | --------------------------- |
+| DeepSeek-V3.2-Exp       | Private/inaccessible        |
+| DeepSeek-V4-Pro-N       | Private/inaccessible        |
+| Kimi-K2-Instruct-N      | Private/inaccessible        |
+| MiMo-V2-Flash           | Private/inaccessible        |
+| Muse-Spark-1.1          | Alias of muse-spark-1-1     |
+| Qwen-V3.8-Max           | Private/inaccessible        |
+| Qwen3-235B-0527-T       | Alias of Qwen-3-235B-2507-T |
+| Qwen3-Coder-Next-N      | Private/inaccessible        |
+| Search-OSL              | Private/inaccessible        |
+| Wan-2.6-N               | Private/inaccessible        |
+| amazon-nova-reel-1.1    | Private/inaccessible        |
+| deepseek-v4-0731        | Private/inaccessible        |
+| deepseek-v4-pro-0813-ds | Deleted/unavailable         |
+| deepseek-v4.1-1017      | Private/inaccessible        |
+| deepseek-vision-exp     | Private/inaccessible        |
+| ds-v4.1-flash-el        | Private/inaccessible        |
+| gemma-4-31b-n           | Private/inaccessible        |
+| glm-4.6v-n              | Private/inaccessible        |
+| glm-5.2-n               | Private/inaccessible        |
+| gpt-oss-20b-n           | Private/inaccessible        |
+| hy3-n                   | Private/inaccessible        |
+| kimi-k2.7-code-n        | Private/inaccessible        |
+| mimo-v2.6-flash-xiaomi  | Deleted/unavailable         |
+| minimax-speech-2.8      | Private/inaccessible        |
+| qwen3-235b-a22b-n       | Private/inaccessible        |
+| qwen3-coder-480b-n      | Private/inaccessible        |
+| qwen3-max-n             | Private/inaccessible        |
+| qwen3-next-80b          | Private/inaccessible        |
+| qwen3-next-80b-think    | Private/inaccessible        |
+| qwen3-vl-235b-a22b-i    | Private/inaccessible        |
+| qwen3-vl-235b-a22b-t    | Private/inaccessible        |
+| qwen3.8-2.4t-a95b-n     | Private/inaccessible        |
+| qwen3.8-27b-alibaba     | Deleted/unavailable         |
+| z9340pub                | Deleted/unavailable         |
+| ztest-9233              | Deleted/unavailable         |
 
 ## Added handles
 

@@ -12,31 +12,29 @@ this_file: src_docs/md/models/stablediffusion3.5-l.md
 
 ### Website Pricing
 
-| Type | Cost |
-|------|------|
+| Type         | Cost                           |
+| ------------ | ------------------------------ |
 | Image Output | 1842 points ($0.056) / message |
 
 All parsed rates (both currencies):
 
-| Service | Currency | Amount | Per |
-|---|---|---|---|
-| Image Output | USD | 0.056 | 1 message |
-| Image Output | POINTS | 1842 | 1 message |
+| Service      | Currency | Amount | Per       |
+| ------------ | -------- | ------ | --------- |
+| Image Output | USD      | 0.056  | 1 message |
+| Image Output | POINTS   | 1842   | 1 message |
 
 **Last Checked:** 2026-11-04T16:47:26.079489
-
 
 ## Bot Information
 
 **Creator:** @fal
 
-**Description:** Stability.ai's StableDiffusion3.5 Large, hosted by @fal, is the Stable Diffusion family's most powerful image generation model both in terms of image quality and prompt adherence. 
+**Description:** Stability.ai's StableDiffusion3.5 Large, hosted by @fal, is the Stable Diffusion family's most powerful image generation model both in terms of image quality and prompt adherence.
 
 Optional parameters:
 Aspect to select an aspect ratio. Valid aspect ratios are 16:9, 4:3, 1:1, 3:4, 9:16.
 
 **Extra:** Powered by a server managed by @fal. Learn more
-
 
 ## Architecture
 
@@ -45,7 +43,6 @@ Aspect to select an aspect ratio. Valid aspect ratios are 16:9, 4:3, 1:1, 3:4, 9
 **Output Modalities:** image
 
 **Modality:** text->image
-
 
 ## Technical Details
 

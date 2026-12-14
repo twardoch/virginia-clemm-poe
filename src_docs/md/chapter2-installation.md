@@ -3,15 +3,18 @@
 ## System Requirements
 
 ### Python Version
+
 - **Python 3.12+** is required
 - The package uses modern Python features and type hints
 
 ### Operating System
+
 - **Linux** (recommended for production)
 - **macOS** (fully supported)
 - **Windows** (supported with some limitations)
 
 ### Browser Requirements
+
 - **Chrome or Chromium** browser must be installed
 - The package uses Playwright for web scraping, which requires a Chromium-based browser
 - Browser installation is handled automatically by the package
@@ -59,13 +62,14 @@ virginia-clemm-poe setup
 ```
 
 This command will:
+
 - Download and configure Playwright
 - Install necessary browser dependencies
 - Verify browser functionality
 - Create initial configuration files
 
 !!! note "Browser Setup"
-    The setup process downloads a Chromium browser (~100MB) that's isolated from your system browser. This ensures consistent scraping behavior across different environments.
+The setup process downloads a Chromium browser (~100MB) that's isolated from your system browser. This ensures consistent scraping behavior across different environments.
 
 ### 2. API Key Configuration
 
@@ -74,26 +78,29 @@ To use the full functionality, you need a Poe API key:
 #### Getting a Poe API Key
 
 1. Visit [Poe.com](https://poe.com)
-2. Sign in to your account
-3. Navigate to API settings
-4. Generate a new API key
-5. Copy the key for configuration
+1. Sign in to your account
+1. Navigate to API settings
+1. Generate a new API key
+1. Copy the key for configuration
 
 #### Setting the API Key
 
 You can provide the API key in several ways:
 
 **Option 1: Environment Variable (Recommended)**
+
 ```bash
 export POE_API_KEY="your_api_key_here"
 ```
 
 **Option 2: Configuration File**
+
 ```bash
 virginia-clemm-poe config set-api-key your_api_key_here
 ```
 
 **Option 3: Runtime Parameter**
+
 ```bash
 virginia-clemm-poe update --api-key your_api_key_here
 ```
@@ -118,6 +125,7 @@ virginia-clemm-poe diagnose
 ### Configuration File Location
 
 The package stores configuration in:
+
 - **Linux/macOS**: `~/.config/virginia-clemm-poe/config.json`
 - **Windows**: `%APPDATA%\virginia-clemm-poe\config.json`
 
@@ -146,13 +154,13 @@ The package stores configuration in:
 
 The package respects these environment variables:
 
-| Variable | Description | Default |
-|----------|-------------|---------|
-| `POE_API_KEY` | Your Poe API key | None (required) |
-| `VCP_HEADLESS` | Run browser in headless mode | `true` |
-| `VCP_TIMEOUT` | Browser timeout in milliseconds | `30000` |
-| `VCP_LOG_LEVEL` | Logging level | `INFO` |
-| `VCP_CACHE_DIR` | Cache directory location | Platform default |
+| Variable        | Description                     | Default          |
+| --------------- | ------------------------------- | ---------------- |
+| `POE_API_KEY`   | Your Poe API key                | None (required)  |
+| `VCP_HEADLESS`  | Run browser in headless mode    | `true`           |
+| `VCP_TIMEOUT`   | Browser timeout in milliseconds | `30000`          |
+| `VCP_LOG_LEVEL` | Logging level                   | `INFO`           |
+| `VCP_CACHE_DIR` | Cache directory location        | Platform default |
 
 ## Data Storage
 
@@ -161,12 +169,14 @@ The package respects these environment variables:
 The package stores data in platform-appropriate locations:
 
 **Linux/macOS:**
+
 - **Data**: `~/.local/share/virginia-clemm-poe/`
 - **Config**: `~/.config/virginia-clemm-poe/`
 - **Cache**: `~/.cache/virginia-clemm-poe/`
 - **Logs**: `~/.local/share/virginia-clemm-poe/logs/`
 
 **Windows:**
+
 - **Data**: `%LOCALAPPDATA%\virginia-clemm-poe\`
 - **Config**: `%APPDATA%\virginia-clemm-poe\`
 - **Cache**: `%LOCALAPPDATA%\virginia-clemm-poe\cache\`
@@ -175,6 +185,7 @@ The package stores data in platform-appropriate locations:
 ### Dataset Location
 
 The main model dataset is stored as a JSON file:
+
 ```
 ~/.local/share/virginia-clemm-poe/poe_bots.json
 ```
@@ -184,34 +195,45 @@ The main model dataset is stored as a JSON file:
 ### Common Issues
 
 #### 1. Python Version Error
+
 ```
 ERROR: Package requires Python 3.12+
 ```
+
 **Solution**: Upgrade your Python installation or use a version manager like `pyenv`.
 
 #### 2. Browser Setup Fails
+
 ```
 ERROR: Failed to install browser dependencies
 ```
+
 **Solutions**:
+
 - Ensure you have internet connectivity
 - Run with elevated permissions if needed
 - Check disk space (browser download requires ~100MB)
 
 #### 3. Permission Errors
+
 ```
 ERROR: Permission denied writing to config directory
 ```
+
 **Solutions**:
+
 - Check file permissions on config directories
 - Run installation with appropriate user permissions
 - Manually create config directories if needed
 
 #### 4. Network Issues
+
 ```
 ERROR: Unable to connect to Poe API
 ```
+
 **Solutions**:
+
 - Check internet connectivity
 - Verify API key is correct
 - Check if your network blocks API requests
@@ -281,11 +303,9 @@ rm -rf ~/.cache/virginia-clemm-poe
 With the package installed and configured, you're ready to:
 
 1. Follow the [Quick Start Guide](chapter3-quickstart.md) for basic usage
-2. Learn about the [Python API](chapter4-api.md) for programmatic access
-3. Explore [CLI Commands](chapter5-cli.md) for command-line usage
+1. Learn about the [Python API](chapter4-api.md) for programmatic access
+1. Explore [CLI Commands](chapter5-cli.md) for command-line usage
 
 !!! tip "Performance Optimization"
-    For best performance, consider running the initial data update during off-peak hours as it involves scraping hundreds of model pages:
-    ```bash
-    POE_API_KEY=your_key virginia-clemm-poe update --all
-    ```
+For best performance, consider running the initial data update during off-peak hours as it involves scraping hundreds of model pages:
+`bash     POE_API_KEY=your_key virginia-clemm-poe update --all     `

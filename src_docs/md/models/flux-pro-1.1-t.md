@@ -12,25 +12,24 @@ this_file: src_docs/md/models/flux-pro-1.1-t.md
 
 ### API Pricing (USD)
 
-| Type | Cost |
-|------|------|
+| Type    | Cost           |
+| ------- | -------------- |
 | Request | $0.030/request |
 
 ### Website Pricing
 
-| Type | Cost |
-|------|------|
+| Type       | Cost                |
+| ---------- | ------------------- |
 | Total Cost | 1000 points/message |
 
 All parsed rates (both currencies):
 
-| Service | Currency | Amount | Per |
-|---|---|---|---|
-| Total cost | USD | 0.030 | 1 message |
-| Total cost | POINTS | 1000 | 1 message |
+| Service    | Currency | Amount | Per       |
+| ---------- | -------- | ------ | --------- |
+| Total cost | USD      | 0.030  | 1 message |
+| Total cost | POINTS   | 1000   | 1 message |
 
 **Last Checked:** 2026-11-04T16:53:13.355315
-
 
 ## Bot Information
 
@@ -40,7 +39,6 @@ All parsed rates (both currencies):
 
 **Extra:** Powered by a server managed by @togetherai. Learn more
 
-
 ## Architecture
 
 **Input Modalities:** text, image
@@ -48,7 +46,6 @@ All parsed rates (both currencies):
 **Output Modalities:** image
 
 **Modality:** text,image->image
-
 
 ## Technical Details
 

@@ -12,25 +12,24 @@ this_file: src_docs/md/models/mistral-7b-v0.3-di.md
 
 ### API Pricing (USD)
 
-| Type | Cost |
-|------|------|
+| Type    | Cost             |
+| ------- | ---------------- |
 | Request | $0.00015/request |
 
 ### Website Pricing
 
-| Type | Cost |
-|------|------|
+| Type       | Cost             |
+| ---------- | ---------------- |
 | Total Cost | 5 points/message |
 
 All parsed rates (both currencies):
 
-| Service | Currency | Amount | Per |
-|---|---|---|---|
-| Total cost | USD | 0.00015 | 1 message |
-| Total cost | POINTS | 5 | 1 message |
+| Service    | Currency | Amount  | Per       |
+| ---------- | -------- | ------- | --------- |
+| Total cost | USD      | 0.00015 | 1 message |
+| Total cost | POINTS   | 5       | 1 message |
 
 **Last Checked:** 2026-11-04T16:49:00.134684
-
 
 ## Bot Information
 
@@ -44,7 +43,6 @@ Supports 32k tokens of input context and 8k tokens of output context. Quantizati
 
 **Extra:** Powered by a server managed by @deepinfra. Learn more
 
-
 ## Architecture
 
 **Input Modalities:** text
@@ -52,7 +50,6 @@ Supports 32k tokens of input context and 8k tokens of output context. Quantizati
 **Output Modalities:** text
 
 **Modality:** text->text
-
 
 ## Technical Details
 

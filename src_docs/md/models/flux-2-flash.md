@@ -12,22 +12,21 @@ this_file: src_docs/md/models/flux-2-flash.md
 
 ### Website Pricing
 
-| Type | Cost |
-|------|------|
-| Image Output | 167 points ($0.0051) / image |
-| Image Input | 167 points ($0.0051) / image input |
+| Type         | Cost                               |
+| ------------ | ---------------------------------- |
+| Image Output | 167 points ($0.0051) / image       |
+| Image Input  | 167 points ($0.0051) / image input |
 
 All parsed rates (both currencies):
 
-| Service | Currency | Amount | Per |
-|---|---|---|---|
-| Image Input | USD | 0.0051 | 1 image |
-| Image Input | POINTS | 167 | 1 image |
-| Image Output | USD | 0.0051 | 1 image |
-| Image Output | POINTS | 167 | 1 image |
+| Service      | Currency | Amount | Per     |
+| ------------ | -------- | ------ | ------- |
+| Image Input  | USD      | 0.0051 | 1 image |
+| Image Input  | POINTS   | 167    | 1 image |
+| Image Output | USD      | 0.0051 | 1 image |
+| Image Output | POINTS   | 167    | 1 image |
 
 **Last Checked:** 2026-11-04T16:44:52.151773
-
 
 ## Bot Information
 
@@ -40,7 +39,6 @@ Set aspect ratio: 16:9, 4:3, 1:1, 3:4, 9:16
 
 **Extra:** Powered by a server managed by @fal. Learn more
 
-
 ## Architecture
 
 **Input Modalities:** text
@@ -48,7 +46,6 @@ Set aspect ratio: 16:9, 4:3, 1:1, 3:4, 9:16
 **Output Modalities:** image
 
 **Modality:** text->image
-
 
 ## Technical Details
 

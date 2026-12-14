@@ -12,25 +12,24 @@ this_file: src_docs/md/models/gemma-4-31b.md
 
 ### API Pricing (USD)
 
-| Type | Cost |
-|------|------|
+| Type    | Cost          |
+| ------- | ------------- |
 | Request | $0.00/request |
 
 ### Website Pricing
 
-| Type | Cost |
-|------|------|
+| Type       | Cost             |
+| ---------- | ---------------- |
 | Total Cost | 0 points/message |
 
 All parsed rates (both currencies):
 
-| Service | Currency | Amount | Per |
-|---|---|---|---|
-| Total cost | USD | 0.00 | 1 message |
-| Total cost | POINTS | 0 | 1 message |
+| Service    | Currency | Amount | Per       |
+| ---------- | -------- | ------ | --------- |
+| Total cost | USD      | 0.00   | 1 message |
+| Total cost | POINTS   | 0      | 1 message |
 
 **Last Checked:** 2026-11-04T16:40:50.918575
-
 
 ## Bot Information
 
@@ -40,7 +39,6 @@ All parsed rates (both currencies):
 
 **Extra:** Powered by Google: gemma-4-31b-it. Learn more
 
-
 ## Architecture
 
 **Input Modalities:** text, image
@@ -48,7 +46,6 @@ All parsed rates (both currencies):
 **Output Modalities:** text
 
 **Modality:** text,image->text
-
 
 ## Technical Details
 
